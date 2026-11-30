@@ -16,6 +16,8 @@ Many precision transmission projects do not start with a catalog model.
 
 They start with a practical engineering problem:
 
+> **“I have an idea, but no finished transmission design.”**
+
 > **“Here is my motor.”**
 
 > **“Here is our drawing.”**
@@ -30,6 +32,23 @@ SigGear is a precision transmission manufacturer focused on **custom engineering
 
 [**Email SigGear Directly**](mailto:luffy@siggear.com?subject=SigGear%20Engineering%20Inquiry){ .md-button .md-button--primary }
 [**Custom Manufacturing & Volume Production**](custom-transmission-manufacturing.md){ .md-button }
+
+## I Have an Idea or Motion Requirement
+
+You can begin an engineering discussion before the motor, gear structure, reduction ratio or final drawing has been selected.
+
+Start with whatever you know about the application:
+
+- what the mechanism needs to move
+- available installation space
+- desired motion, speed, load or force, if known
+- duty cycle or operating environment, if known
+- prototype quantity and potential production volume, if known
+
+A non-confidential application description or simple sketch is sufficient for an initial discussion. SigGear can help identify missing requirements and evaluate whether a suitable transmission concept or existing reference platform is worth developing. Final design, performance and commercial feasibility remain subject to engineering review.
+
+[**Discuss Your Application**](mailto:luffy@siggear.com?subject=SigGear%20Engineering%20Inquiry%20-%20New%20Concept){ .md-button .md-button--primary }
+[Confidential Engineering & NDA](confidential-engineering.md){ .md-button }
 
 ## “Here Is My Motor.”
 
@@ -139,6 +158,8 @@ If an NDA is required before detailed drawings are shared, the first discussion 
 - confidentiality requirement
 
 Detailed STEP models, drawings and project files can be exchanged after the appropriate confidentiality process is agreed.
+
+[Read about confidential engineering and NDA-protected development](confidential-engineering.md).
 
 ## What SigGear Can Develop or Review
 

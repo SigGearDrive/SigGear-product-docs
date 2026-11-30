@@ -189,6 +189,7 @@ nav:
       - Start Your Project:
           - Start With Your Motor / Drawing / Problem: custom-engineering/start-with-your-problem.md
           - Custom Gearbox From Drawing / STEP: custom-engineering/custom-gearbox-from-drawing-cad.md
+          - Confidential Engineering & NDA: custom-engineering/confidential-engineering.md
       - Gearhead Design & Redesign:
           - Custom Planetary Gearbox: custom-engineering/custom-planetary-gearbox.md
           - Existing Gearbox Replacement & Redesign: custom-engineering/replacement-planetary-gearhead.md

@@ -3,14 +3,21 @@ title: "Custom Gearbox & Precision Transmission Manufacturer | SigGear"
 description: "SigGear is a custom gearbox and precision transmission manufacturer for OEM projects. Start from an existing motor, customer drawing, existing gearbox replacement / redesign, robot joint requirement or prototype-to-volume production plan."
 ---
 
-# SigGear | Custom Precision Transmission Manufacturing
+# SigGear | Precision Transmission Engineering & Manufacturing
 
 <p class="siggear-home-contact">Engineering inquiries: <a href="mailto:luffy@siggear.com?subject=SigGear%20Engineering%20Inquiry"><strong>luffy@siggear.com</strong></a></p>
 
 [**Email Luffy Wang Directly**](mailto:luffy@siggear.com?subject=SigGear%20Engineering%20Inquiry){ .md-button .md-button--primary }
 
 
-**SigGear develops and manufactures custom compact transmission solutions for engineering teams that need more than a catalog product.**
+**From individual gears to complete drive systems. From your concept to volume production.**
+
+SigGear is a precision transmission engineering and manufacturing company. We evaluate customer-specific projects from precision gears and gearheads to motor + gearhead assemblies, robot joint actuators and application-specific drive systems. The appropriate scope depends on the application and engineering feasibility.
+
+[**Discuss Your Application**](mailto:luffy@siggear.com?subject=SigGear%20Engineering%20Inquiry){ .md-button .md-button--primary }
+[**Explore Standard Products**](products/index.md){ .md-button }
+
+**You don't need a finished design to start working with SigGear.**
 
 The standard products published on this site are **public reference platforms**. They show real transmission architectures, manufacturing scope, technical data and design-in resources that can be shared openly. They represent only the part of SigGear's work that can be published.
 
@@ -18,6 +25,7 @@ A significant part of SigGear's engineering and manufacturing work is **customer
 
 SigGear's core capability is therefore broader than the public catalog:
 
+- precision gear manufacturing and transmission components
 - custom planetary gearboxes and compact reducers
 - custom cycloidal transmissions and robot joint modules
 - motor + gearbox integration around a customer-selected motor
@@ -37,6 +45,7 @@ SigGear's core capability is therefore broader than the public catalog:
 
 | What you already have | Start here |
 | --- | --- |
+| **An idea or application requirement, without a finished design** | [Start With Your Problem](custom-engineering/start-with-your-problem.md#i-have-an-idea-or-motion-requirement) |
 | **An existing motor** | [Custom Gearbox for an Existing Motor](custom-engineering/custom-planetary-gearbox.md) |
 | **A drawing / STEP model / physical sample** | [Custom Gearbox From Drawing / STEP](custom-engineering/custom-gearbox-from-drawing-cad.md) |
 | **An existing gearbox that needs replacement / redesign** | [Existing Gearbox Replacement & Redesign](custom-engineering/replacement-planetary-gearhead.md) |
@@ -45,6 +54,18 @@ SigGear's core capability is therefore broader than the public catalog:
 A project does not need to match a catalog model before SigGear can review it.
 [**Manufacturing & Quality Evidence**](company/manufacturing-and-quality-evidence.md){ .md-button }
 [**Prototype → Production**](custom-engineering/prototype-to-production.md){ .md-button }
+
+## Engineering & Manufacturing Evidence
+
+Evaluate SigGear through publicly released company information, real manufacturing photographs, inspection equipment and test records rather than confidential customer designs.
+
+- [Gear manufacturing, machining and inspection capabilities](company/manufacturing-equipment-inspection-capability.md)
+- [Manufacturing and quality evidence](company/manufacturing-and-quality-evidence.md)
+- [Testing, metrology and validation evidence](engineering-center/testing-and-validation-evidence.md)
+- [Source-backed manufacturing facts](company/source-backed-manufacturing-facts.md)
+- [Confidential engineering & NDA-protected development](custom-engineering/confidential-engineering.md)
+
+Equipment availability, technical feasibility and test requirements are evaluated for each project. Public test records apply to the documented model and conditions.
 
 ## Standard Products Are Public Engineering References
 

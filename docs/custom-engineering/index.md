@@ -24,6 +24,7 @@ SigGear's core capability is to take a transmission requirement from **engineeri
 [OEM Volume Manufacturing & Delivery](oem-volume-manufacturing-delivery.md){ .md-button }
 [Custom Manufacturing & Volume Production](custom-transmission-manufacturing.md){ .md-button }
 [Prototype → Design-In → Production](prototype-to-production.md){ .md-button }
+[Confidential Engineering & NDA](confidential-engineering.md){ .md-button }
 
 ## Start With the Motion Problem, Not the Catalog
 
