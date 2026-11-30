@@ -28,3 +28,12 @@ description: "SigGear supplies DC/BLDC motors, planetary gearheads and motor + g
 [Motor PDFs](../engineering-resources/motors/index.md) · [Gearhead CAD](../engineering-resources/planetary-gearboxes/public-cad-release-v1.md) · [Motor + Gearhead](../custom-engineering/motor-gearbox-integration.md) · [Selector](../selection-guides/planetary-gearhead-quick-selector.md) · [Contact](mailto:luffy@siggear.com?subject=SigGear%20Engineering%20Inquiry)
 
 **Related:** [Hub Gear Motor Models](../products/hub-gear-motors/index.md)
+
+## Custom Integrated Wheel Drive Motor — OEM Review
+
+For a mobile robot or equipment OEM that needs a dedicated integrated wheel drive, SigGear can review the available wheel envelope, hub interface, wheel diameter, required traction torque and speed, vehicle mass, slope, duty cycle, radial / axial loads, supply voltage, feedback and control requirements. The published [SG-2877 and SG-2878 hub gear motor platforms](../products/hub-gear-motors/index.md) integrate a BLDC motor and planetary reduction and are public reference platforms for engineering evaluation.
+
+A customized wheel drive requires project-specific feasibility, mechanical and load review, controller compatibility and validation. A standard hub motor is not a certified axle or complete control system; a controller is not included unless explicitly agreed. Confirm model-specific drawings and CAD release status before integration.
+
+[Manufacturing & Inspection Evidence](../company/manufacturing-equipment-inspection-capability.md) · [OEM Volume Manufacturing & Delivery](../custom-engineering/oem-volume-manufacturing-delivery.md) · [Discuss a Custom Wheel Drive](mailto:luffy@siggear.com?subject=Custom%20Integrated%20Wheel%20Drive%20Review)
+
