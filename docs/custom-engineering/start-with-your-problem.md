@@ -123,6 +123,22 @@ SigGear works to support short production lead times for applicable volume progr
 [Prototype → Volume Production](prototype-to-production.md){ .md-button .md-button--primary }
 [Start Prototype-to-Volume Review](mailto:luffy@siggear.com?subject=SigGear%20Engineering%20Inquiry%20-%20Prototype%20to%20Production){ .md-button }
 
+## “Our Robot Joint Has a Tight Size or Weight Limit.”
+
+For a robot joint, a target torque alone is not enough. A useful first review includes the joint diameter and maximum axial length, mass target, torque-speed duty cycle, radial / axial loading, motor and feedback architecture, thermal constraints and the intended production program. SigGear can evaluate a planetary or cycloidal configuration using released platforms as starting points where applicable. A low-profile or lightweight requirement remains project-specific and must be validated.
+
+[Custom Robot Joint Actuator Development](robot-joint-actuator-development.md){ .md-button .md-button--primary }
+[Custom Cycloidal Transmission Engineering](custom-cycloidal-transmission.md){ .md-button }
+[Discuss Your Joint Requirements](mailto:luffy@siggear.com?subject=Custom%20Robot%20Joint%20Engineering%20Review){ .md-button }
+
+## “We Need a Dedicated Component for Ongoing OEM Production.”
+
+For established equipment or motor manufacturers and OEM procurement teams, the first review can begin with a controlled drawing, validated sample or existing component, even when the design is already mature. Share the required interfaces, critical inspection characteristics, drawing revision, forecast annual volume, batch plan and delivery requirements. SigGear can review the manufacturing and delivery plan for applicable custom transmission programs. Capacity, pricing, inspection scope and lead time require project-specific confirmation.
+
+[OEM Volume Manufacturing & Delivery](oem-volume-manufacturing-delivery.md){ .md-button .md-button--primary }
+[Supplier Qualification Guide](../selection-guides/custom-gearbox-manufacturer-supplier-qualification.md){ .md-button }
+[Discuss Ongoing OEM Production](mailto:luffy@siggear.com?subject=Dedicated%20OEM%20Transmission%20Manufacturing%20Review){ .md-button }
+
 ## Confidential / NDA Projects
 
 Many custom precision-transmission programs involve unreleased customer products, proprietary mechanisms and future production plans.

@@ -27,6 +27,12 @@ GEO content should prioritize customers who arrive with one of these situations:
 
 These queries have higher commercial priority than a generic request for a standard catalog model.
 
+## Customer Segment Priority — 2026-11-30
+
+The operating priority is qualified OEM demand, especially customers with a defined application, engineering resources and a potential recurring production requirement. Six target groups are product development engineers, motor manufacturers, robotics R&D companies, equipment manufacturers, startups / R&D teams, and established OEM procurement teams. Project maturity matters more than initial order size.
+
+The current [OEM customer-intent and keyword map](oem-customer-intent-keyword-map-2026-11-30.md) maps ten high-intent search phrases to existing engineering pages, including low-profile actuators and integrated wheel-drive reviews. These are intent hypotheses, not verified search volumes or competition metrics. Keep catalog discovery and downloads available; do not duplicate pages or infer a proven customer application.
+
 ## What Public Standard Products Are For
 
 Public SigGear products should be positioned as:

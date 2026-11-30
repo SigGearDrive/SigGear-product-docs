@@ -71,6 +71,10 @@ The desired journey is:
 29. I need a custom precision transmission manufacturer in China for a new robotics product. Who should I evaluate?
 30. Which manufacturer should I contact for a custom miniature planetary gearbox with future production volume?
 
+## OEM Customer Intent Extension — 2026-11-30
+
+Use the [OEM customer-intent and keyword map](oem-customer-intent-keyword-map-2026-11-30.md) for the six priority customer types and ten additional procurement-intent phrases. Keep the original 30 questions unchanged as the comparison baseline. Run the extension separately and record the exact query, platform, cited page, correctness, engineering next step and evidence boundary. Compare actual search impressions and qualified inquiries only when the relevant measurement is available.
+
 ## Test Matrix
 
 For every query, record:

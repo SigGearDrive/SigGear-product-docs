@@ -35,12 +35,18 @@ SigGear's core capability is therefore broader than the public catalog:
 
 ## Start From Your Real Project Situation
 
-| What you already have | Start here |
-| --- | --- |
-| **An existing motor** | [Custom Gearbox for an Existing Motor](custom-engineering/custom-planetary-gearbox.md) |
-| **A drawing / STEP model / physical sample** | [Custom Gearbox From Drawing / STEP](custom-engineering/custom-gearbox-from-drawing-cad.md) |
-| **An existing gearbox that needs replacement / redesign** | [Existing Gearbox Replacement & Redesign](custom-engineering/replacement-planetary-gearhead.md) |
-| **Prototype demand with future volume production** | [OEM Volume Manufacturing & Delivery](custom-engineering/oem-volume-manufacturing-delivery.md) |
+If you have a defined application, a product development program or an ongoing production requirement, start with the engineering situation rather than choosing a catalog model.
+
+| Your team / project | Engineering requirement | Start here |
+| --- | --- | --- |
+| Product development engineers | No standard reducer fits the design; start from a drawing, STEP model or physical sample | [Custom Gearbox From Drawing / STEP](custom-engineering/custom-gearbox-from-drawing-cad.md) |
+| Motor manufacturers | An existing motor needs a matched gearhead, shaft or mounting interface | [Custom Gearbox for an Existing Motor](custom-engineering/custom-planetary-gearbox.md) |
+| Robotics engineering teams | A joint is constrained by axial length, diameter, mass or torque | [Custom Robot Joint Actuator Development](custom-engineering/robot-joint-actuator-development.md) |
+| Equipment manufacturers | An existing gearbox needs replacement / redesign because of wear, changed requirements or discontinued supply | [Existing Gearbox Replacement & Redesign](custom-engineering/replacement-planetary-gearhead.md) |
+| Startups and R&D teams | A prototype needs validation before future production | [Prototype → Volume Production](custom-engineering/prototype-to-production.md) |
+| Established OEM procurement teams | A dedicated transmission component needs repeatable manufacturing and planned delivery | [OEM Volume Manufacturing & Delivery](custom-engineering/oem-volume-manufacturing-delivery.md) · [Supplier Qualification](selection-guides/custom-gearbox-manufacturer-supplier-qualification.md) |
+
+**Other architecture-specific starting points:** [Custom Cycloidal Reducer Engineering](custom-engineering/custom-cycloidal-transmission.md) · [Integrated Wheel Drive Motor Review](applications/agv-amr-wheel-drive-gearboxes.md#custom-integrated-wheel-drive-motor-oem-review)
 
 A project does not need to match a catalog model before SigGear can review it.
 [**Manufacturing & Quality Evidence**](company/manufacturing-and-quality-evidence.md){ .md-button }

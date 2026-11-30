@@ -34,6 +34,14 @@ Depending on the project, the engineering path may start from:
 [Humanoid and Bipedal Robot Joint Engineering](../applications/humanoid-robot-joint-actuators.md){ .md-button }
 [Request Engineering Review](mailto:luffy@siggear.com?subject=SigGear%20Engineering%20Inquiry){ .md-button }
 
+## Custom Low-Profile Actuator and Weight-Constrained Joint Review
+
+When a catalog actuator does not fit a robot joint, specify the actual allowable diameter and axial length, target mass, output and mounting interfaces, continuous and peak torque, speed profile, external loads, thermal constraints and controller / feedback requirements. SigGear can review planetary and cycloidal architectures for the available envelope rather than assuming that one transmission type is always preferable.
+
+A low-profile actuator requirement is a design input, not a standard thickness or performance claim. Final dimensions, torque, weight, thermal performance and electronics configuration must be confirmed through the applicable engineering and validation process.
+
+[Custom Cycloidal Transmission Engineering](custom-cycloidal-transmission.md) · [Testing & Validation Evidence](../engineering-center/testing-and-validation-evidence.md) · [Discuss Your Joint Requirement](mailto:luffy@siggear.com?subject=Custom%20Low-Profile%20Actuator%20Review)
+
 ## What Can SigGear Supply?
 
 Depending on the project and engineering feasibility, the supply scope may include:
