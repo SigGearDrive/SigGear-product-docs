@@ -14,28 +14,11 @@ description: "SigGear 14P (14 mm) micro planetary gearhead/gearbox: ratio 3.75:1
 
 ![Authentic SigGear 14P 14 mm planetary gearhead, photographed with digital caliper](../../assets/images/products/planetary-gearboxes/14p/14p-real-product-evidence.png){ width="520" loading="lazy" }
 
-**Engineering data reference:** Use the current [14P Datasheet PDF](../../assets/downloads/14p/14P_Planetary_Gearhead_Datasheet_Rev1.0.pdf) for published input-speed conditions, ratio/stage, rated load and dimensions. Images here show real products only; if a web summary and the downloadable Datasheet differ, verify the latest controlled revision with SigGear engineering.
+**Engineering reference:** [14P Datasheet PDF](../../assets/downloads/14p/14P_Planetary_Gearhead_Datasheet_Rev1.0.pdf) — confirm input speed, stage, load and dimensions against the controlled revision.
 
 | Ø Diameter | Reduction ratios | Gearhead body length | Rated allowable torque | Backlash |
 | --- | --- | --- | --- | --- |
 | **14 mm** | **3.75:1–443.3:1** | **15.2–26.6 mm** | **343.2–588.4 mN·m** | **≤ 1.5°** |
-
-**Custom 14P interface or motor fit?** [Match my motor](mailto:luffy@siggear.com?subject=SigGear%20Engineering%20Inquiry%20-%2014P%20-%20Existing%20Motor) · [Review my drawing / STEP](mailto:luffy@siggear.com?subject=SigGear%20Engineering%20Inquiry%20-%2014P%20-%20Drawing%20or%20STEP) · [Replace / redesign existing gearbox](mailto:luffy@siggear.com?subject=SigGear%20Engineering%20Inquiry%20-%2014P%20-%20Replacement%20Gearhead) · [Prototype → volume](mailto:luffy@siggear.com?subject=SigGear%20Engineering%20Inquiry%20-%2014P%20-%20Prototype%20to%20Production)
-
-**More:** [Stage-by-stage ratios](#stage-ratio-and-performance-table) · [Online technical specifications](../../engineering-resources/14p/datasheet.md) · [Official 2D Drawing PDF](../../assets/downloads/14p/14P_2D_Drawing.pdf) · [Motor-only datasheets](../../engineering-resources/motors/index.md#14-mm-dc-motors) · [All 12 models](8-42mm-planetary-gear-reducer.md)
-
-
-## Product Identity
-
-| Item | Description |
-| --- | --- |
-| Model | 14P |
-| Product type | Micro precision planetary gearhead (planetary gearbox) |
-| Nominal outer diameter | 14 mm |
-| Number of stages | 1 to 4 |
-| Housing material | Steel |
-| Gearwheel material | Steel |
-| Output bearing | Ball Bearing |
 
 ## Key Specifications
 
@@ -62,7 +45,6 @@ Maximum momentary torque is not a continuous working rating.
 | 3 | 22.8 mm | 52.7 / 61.6 / 65.5 / 71.9 / 76.5 / 81.4 / 84 / 89.4 / 95.1 / 101.2 | 490.3 mN·m | 980.7 mN·m | 73% |
 | 4 | 26.6 mm | 197.75 / 231 / 245.74 / 269.8 / 287 / 305.4 / 315.1 / 335.25 / 356.7 / 368 / 379.5 / 391.6 / 416.6 / 443.3 | 588.4 mN·m | 1176.8 mN·m | 66% |
 
-
 ## Shaft and Load Limits
 
 | Parameter | Published value |
@@ -72,20 +54,35 @@ Maximum momentary torque is not a continuous working rating.
 | Radial shaft play | ≤ 0.04 mm |
 | Thrust shaft play | ≤ 0.2 mm |
 
+## Dimensions and Interface
+
+The published drawing shows a 14 mm body, a 10.0 mm output-shaft extension and stage-dependent gearhead lengths of 15.2, 19.0, 22.8 and 26.6 mm. See the official **2D Drawing PDF** for complete interfaces and tolerances.
+
+## Product Identity
+
+| Item | Description |
+| --- | --- |
+| Model | 14P |
+| Product type | Micro precision planetary gearhead (planetary gearbox) |
+| Nominal outer diameter | 14 mm |
+| Number of stages | 1 to 4 |
+| Housing material | Steel |
+| Gearwheel material | Steel |
+| Output bearing | Ball Bearing |
 
 ## Motor Compatibility
 
-For **motor + gearhead matching**, use the downloadable [gearhead Datasheet](../../assets/downloads/14p/14P_Planetary_Gearhead_Datasheet_Rev1.0.pdf) and the [motor Datasheet library](../../engineering-resources/motors/index.md). Motor voltage/power, shaft/pinion, pilot, mounting, input speed and duty-cycle compatibility must be confirmed for the exact combination; older marketing charts are not a technical specification.
-
-
-## Dimensions and Interface
-
-The published drawing shows a 14 mm body, a 10.0 mm output-shaft extension and stage-dependent gearhead lengths of 15.2, 19.0, 22.8 and 26.6 mm. Download the official **2D Drawing PDF** above for the complete shaft, mounting, input-interface and tolerance notation.
-
+[gearhead Datasheet](../../assets/downloads/14p/14P_Planetary_Gearhead_Datasheet_Rev1.0.pdf) · [motor Datasheet library](../../engineering-resources/motors/index.md). Confirm voltage/power, shaft/pinion, pilot, mounting, input speed and duty cycle for the actual assembly; older marketing charts are not specifications.
 
 ## STEP Notes
 
-The Full Assembly STEP is the original Creo assembly export for 14P, now available for direct download. The separate Simplified STEP is a 4-stage reference model for preliminary packaging. For dimensional verification, use the downloadable **2D Drawing PDF** and confirm its controlled production revision.
+**Full Assembly STEP:** original 14P Creo export. **Simplified STEP:** 4-stage packaging reference. Verify dimensions and controlled revision using the **2D Drawing PDF**.
+
+## Custom Engineering & Related Resources
+
+**Custom 14P interface or motor fit?** [Match my motor](mailto:luffy@siggear.com?subject=SigGear%20Engineering%20Inquiry%20-%2014P%20-%20Existing%20Motor) · [Review my drawing / STEP](mailto:luffy@siggear.com?subject=SigGear%20Engineering%20Inquiry%20-%2014P%20-%20Drawing%20or%20STEP) · [Replace / redesign existing gearbox](mailto:luffy@siggear.com?subject=SigGear%20Engineering%20Inquiry%20-%2014P%20-%20Replacement%20Gearhead) · [Prototype → volume](mailto:luffy@siggear.com?subject=SigGear%20Engineering%20Inquiry%20-%2014P%20-%20Prototype%20to%20Production)
+
+**More:** [Stage-by-stage ratios](#stage-ratio-and-performance-table) · [Online technical specifications](../../engineering-resources/14p/datasheet.md) · [Motor-only datasheets](../../engineering-resources/motors/index.md#14-mm-dc-motors)
 
 [Back to the 8–42 mm product catalogue](8-42mm-planetary-gear-reducer.md)
 

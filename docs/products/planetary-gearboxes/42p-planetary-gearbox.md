@@ -18,21 +18,6 @@ description: "SigGear 42P Ø42 mm compact planetary gearhead: ratios 3.8:1–660
 | --- | --- | --- | --- | --- |
 | **42 mm** | **3.8:1–660.7:1** | **35.6–69.5 mm** | **7845.3–14710.0 mN·m** | **≤ 1.2°** |
 
-**Custom 42P interface or motor fit?** [Match my motor](mailto:luffy@siggear.com?subject=SigGear%20Engineering%20Inquiry%20-%2042P%20-%20Existing%20Motor) · [Review my drawing / STEP](mailto:luffy@siggear.com?subject=SigGear%20Engineering%20Inquiry%20-%2042P%20-%20Drawing%20or%20STEP) · [Replace / redesign existing gearbox](mailto:luffy@siggear.com?subject=SigGear%20Engineering%20Inquiry%20-%2042P%20-%20Replacement%20Gearhead) · [Prototype → volume](mailto:luffy@siggear.com?subject=SigGear%20Engineering%20Inquiry%20-%2042P%20-%20Prototype%20to%20Production)
-
-**More:** [Stage-by-stage ratios](#stage-ratio-and-performance-table) · [Online technical specifications](../../engineering-resources/42p/datasheet.md) · [Mechanical drawing preview](../../engineering-resources/42p/mechanical-interface.md) · [All 12 models](8-42mm-planetary-gear-reducer.md)
-
-
-## Product Identity
-
-| Item | Description |
-| --- | --- |
-| Model | 42P |
-| Product type | Compact precision planetary gearhead (planetary gearbox) |
-| Nominal outer diameter | 42 mm |
-| Number of stages | 1 to 4 |
-| Manufacturing process | Machining |
-
 ## Key Specifications
 
 | Parameter | Published value |
@@ -68,23 +53,35 @@ Maximum momentary torque is not a continuous working rating.
 | 3 | 58.2 mm | 54.4 / 61.9 / 70.4 / 72.8 / 80.1 / 82.8 / 94.2 / 97.4 / 110.8 / 130.3 | 11768.0 mN·m | 23536.0 mN·m | 73% |
 | 4 | 69.5 mm | 206.4 / 234.6 / 266.8 / 276 / 303.5 / 313.9 / 345 / 357 / 369.2 / 406 / 419.9 / 477.5 / 493.93 / 561.70 / 660.7 | 14710.0 mN·m | 29420.0 mN·m | 66% |
 
-## Motor Compatibility
-
-The adapted-motor sheet identifies DC motors with a nominal voltage of **3–48 VDC** and power **below 200 W**. If the motor cannot meet the gearhead installation requirements, the motor and gearhead interface details need to be negotiated separately.
-
-These are adapted-motor conditions, not an electrical voltage or power rating for the mechanical gearhead itself. Confirm the motor shaft, mounting interface, input speed, duty cycle and operating point for the selected gearhead ratio.
-
 ## Dimensions and Interface
 
-The published drawing shows a 42 mm body diameter and stage-dependent gearhead lengths of 35.6, 46.9, 58.2 and 69.5 mm. Use the approved drawing for shaft geometry, mounting holes, input-interface details and tolerance notation.
+The published drawing shows a 42 mm body diameter and stage-dependent gearhead lengths of 35.6, 46.9, 58.2 and 69.5 mm. See the approved **2D Drawing PDF** for interfaces and tolerances.
 
-The current 42P specification sheet confirms steel housing and gears, Ball Bearing at the output, a radial load limit of **≤ 16.0 kgf measured 10 mm from the flange**, a shaft axial load limit of **≤ 8.0 kgf**, radial shaft play of **≤ 0.04 mm**, thrust shaft play of **≤ 0.3 mm**, continuous permissible input speed of **Motor/configuration dependent; confirm selected operating point**, and an operating temperature range of **−40 to 120 °C**.
+Check application load direction, duty, motor operating point and selected stage/ratio against the specification table.
 
-These are published gearhead limits. The actual application load direction, duty cycle, motor operating point and selected stage / ratio still need to be checked before final selection.
+## Product Identity
+
+| Item | Description |
+| --- | --- |
+| Model | 42P |
+| Product type | Compact precision planetary gearhead (planetary gearbox) |
+| Nominal outer diameter | 42 mm |
+| Number of stages | 1 to 4 |
+| Manufacturing process | Machining |
+
+## Motor Compatibility
+
+**Adapted DC motor:** **3–48 VDC**; **below 200 W**. Motor conditions, not gearhead electrical ratings. Confirm shaft, mounting, input speed, duty and operating point for the selected ratio.
 
 ## STEP Notes
 
-The **Full Assembly STEP** is the published original Creo assembly. The **Simplified STEP** is a separate 4-stage reference for preliminary mechanical packaging. The [42P 2D outline drawing](../../assets/downloads/42p/42P_2D_Drawing.pdf) is the original **SG01PD42** interface reference. The body length **L ±0.3 mm** is configuration-dependent; confirm stage, ratio and motor mating dimensions before production.
+**Full Assembly STEP:** original Creo assembly. **Simplified STEP:** 4-stage packaging reference. [42P 2D outline drawing](../../assets/downloads/42p/42P_2D_Drawing.pdf) — **SG01PD42**; body length **L ±0.3 mm** is configuration-dependent. Confirm stage, ratio and motor interface before production.
+
+## Custom Engineering & Related Resources
+
+**Custom 42P interface or motor fit?** [Match my motor](mailto:luffy@siggear.com?subject=SigGear%20Engineering%20Inquiry%20-%2042P%20-%20Existing%20Motor) · [Review my drawing / STEP](mailto:luffy@siggear.com?subject=SigGear%20Engineering%20Inquiry%20-%2042P%20-%20Drawing%20or%20STEP) · [Replace / redesign existing gearbox](mailto:luffy@siggear.com?subject=SigGear%20Engineering%20Inquiry%20-%2042P%20-%20Replacement%20Gearhead) · [Prototype → volume](mailto:luffy@siggear.com?subject=SigGear%20Engineering%20Inquiry%20-%2042P%20-%20Prototype%20to%20Production)
+
+**More:** [Stage-by-stage ratios](#stage-ratio-and-performance-table) · [Online technical specifications](../../engineering-resources/42p/datasheet.md) · [Mechanical drawing preview](../../engineering-resources/42p/mechanical-interface.md)
 
 [Back to the 8–42 mm product catalogue](8-42mm-planetary-gear-reducer.md)
 

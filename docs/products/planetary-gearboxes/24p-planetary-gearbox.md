@@ -18,23 +18,6 @@ description: "SigGear 24P (24 mm) miniature planetary gearhead/gearbox: ratio 3.
 | --- | --- | --- | --- | --- |
 | **24 mm** | **3.83:1–759.7:1** | **24.6–42.0 mm** | **980.7–2942.0 mN·m** | **≤ 1.2°** |
 
-**Custom 24P interface or motor fit?** [Match my motor](mailto:luffy@siggear.com?subject=SigGear%20Engineering%20Inquiry%20-%2024P%20-%20Existing%20Motor) · [Review my drawing / STEP](mailto:luffy@siggear.com?subject=SigGear%20Engineering%20Inquiry%20-%2024P%20-%20Drawing%20or%20STEP) · [Replace / redesign existing gearbox](mailto:luffy@siggear.com?subject=SigGear%20Engineering%20Inquiry%20-%2024P%20-%20Replacement%20Gearhead) · [Prototype → volume](mailto:luffy@siggear.com?subject=SigGear%20Engineering%20Inquiry%20-%2024P%20-%20Prototype%20to%20Production)
-
-**More:** [Stage-by-stage ratios](#stage-ratio-and-performance-table) · [Online technical specifications](../../engineering-resources/24p/datasheet.md) · [Mechanical drawing preview](../../engineering-resources/24p/mechanical-interface.md) · [Motor-only datasheets](../../engineering-resources/motors/index.md#24-mm-bldc-motor) · [All 12 models](8-42mm-planetary-gear-reducer.md)
-
-
-## Product Identity
-
-| Item | Description |
-| --- | --- |
-| Model | 24P |
-| Product type | Miniature precision planetary gearhead (planetary gearbox) |
-| Nominal outer diameter | 24 mm |
-| Number of stages | 1 to 4 |
-| Housing material | Steel |
-| Gearwheel material | Steel |
-| Output bearing | Ball Bearing |
-
 ## Key Specifications
 
 | Parameter | Published value |
@@ -75,19 +58,35 @@ Maximum momentary torque is not a continuous working rating.
 | Maximum permissible speed, continuous operation | Motor/configuration dependent; confirm selected operating point |
 | Operating temperature | −40 to 120 °C |
 
-## Motor Compatibility
-
-The adapted-motor sheet identifies DC motors with a nominal voltage of **3–36 VDC** and power **below 28 W**. If a motor cannot meet the gearhead installation requirements, details need to be negotiated separately.
-
-These are adapted-motor conditions, not an electrical voltage or power rating for the mechanical gearhead itself. Confirm the motor shaft, mounting interface, input speed, duty cycle and operating point for the selected gearhead ratio.
-
 ## Dimensions and Interface
 
-The published drawing shows a 24 mm body and stage-dependent gearhead lengths of 24.6, 30.4, 36.2 and 42.0 mm. Use the approved drawing for the complete shaft, mounting, input-interface and tolerance notation.
+The published drawing shows a 24 mm body and stage-dependent gearhead lengths of 24.6, 30.4, 36.2 and 42.0 mm. See the approved **2D Drawing PDF** for interfaces and tolerances.
+
+## Product Identity
+
+| Item | Description |
+| --- | --- |
+| Model | 24P |
+| Product type | Miniature precision planetary gearhead (planetary gearbox) |
+| Nominal outer diameter | 24 mm |
+| Number of stages | 1 to 4 |
+| Housing material | Steel |
+| Gearwheel material | Steel |
+| Output bearing | Ball Bearing |
+
+## Motor Compatibility
+
+**Adapted DC motor:** **3–36 VDC**; **below 28 W**. Motor conditions, not gearhead electrical ratings. Confirm shaft, mounting, input speed, duty and operating point for the selected ratio.
 
 ## STEP Notes
 
-The **Full Assembly STEP** is the published original Creo assembly. The **Simplified STEP** is a separate 4-stage reference for preliminary mechanical packaging. The [24P 2D outline drawing](../../assets/downloads/24p/24P_2D_Drawing.pdf) is the original **SG01PD24** interface reference. The body length **L ±0.3 mm** is configuration-dependent; confirm stage, ratio and motor mating dimensions before production.
+**Full Assembly STEP:** original Creo assembly. **Simplified STEP:** 4-stage packaging reference. [24P 2D outline drawing](../../assets/downloads/24p/24P_2D_Drawing.pdf) — **SG01PD24**; body length **L ±0.3 mm** is configuration-dependent. Confirm stage, ratio and motor interface before production.
+
+## Custom Engineering & Related Resources
+
+**Custom 24P interface or motor fit?** [Match my motor](mailto:luffy@siggear.com?subject=SigGear%20Engineering%20Inquiry%20-%2024P%20-%20Existing%20Motor) · [Review my drawing / STEP](mailto:luffy@siggear.com?subject=SigGear%20Engineering%20Inquiry%20-%2024P%20-%20Drawing%20or%20STEP) · [Replace / redesign existing gearbox](mailto:luffy@siggear.com?subject=SigGear%20Engineering%20Inquiry%20-%2024P%20-%20Replacement%20Gearhead) · [Prototype → volume](mailto:luffy@siggear.com?subject=SigGear%20Engineering%20Inquiry%20-%2024P%20-%20Prototype%20to%20Production)
+
+**More:** [Stage-by-stage ratios](#stage-ratio-and-performance-table) · [Online technical specifications](../../engineering-resources/24p/datasheet.md) · [Mechanical drawing preview](../../engineering-resources/24p/mechanical-interface.md) · [Motor-only datasheets](../../engineering-resources/motors/index.md#24-mm-bldc-motor)
 
 [Back to the 8–42 mm product catalogue](8-42mm-planetary-gear-reducer.md)
 

@@ -18,24 +18,6 @@ description: "SigGear 36P (36 mm) compact planetary gearhead/gearbox: ratio 3.66
 | --- | --- | --- | --- | --- |
 | **36 mm** | **3.66:1–625:1** | **30.6–61.5 mm** | **3922.7–9806.6 mN·m** | **≤ 1.2°** |
 
-**Custom 36P interface or motor fit?** [Match my motor](mailto:luffy@siggear.com?subject=SigGear%20Engineering%20Inquiry%20-%2036P%20-%20Existing%20Motor) · [Review my drawing / STEP](mailto:luffy@siggear.com?subject=SigGear%20Engineering%20Inquiry%20-%2036P%20-%20Drawing%20or%20STEP) · [Replace / redesign existing gearbox](mailto:luffy@siggear.com?subject=SigGear%20Engineering%20Inquiry%20-%2036P%20-%20Replacement%20Gearhead) · [Prototype → volume](mailto:luffy@siggear.com?subject=SigGear%20Engineering%20Inquiry%20-%2036P%20-%20Prototype%20to%20Production)
-
-**More:** [Stage-by-stage ratios](#stage-ratio-and-performance-table) · [Online technical specifications](../../engineering-resources/36p/datasheet.md) · [Mechanical drawing preview](../../engineering-resources/36p/mechanical-interface.md) · [All 12 models](8-42mm-planetary-gear-reducer.md)
-
-
-## Product Identity
-
-| Item | Description |
-| --- | --- |
-| Model | 36P |
-| Product type | Compact precision planetary gearhead (planetary gearbox) |
-| Nominal outer diameter | 36 mm |
-| Number of stages | 1 to 4 |
-| Housing material | Steel |
-| Gear material | Steel |
-| Output bearing | Ball Bearing |
-| Manufacturing process | Machining |
-
 ## Key Specifications
 
 | Parameter | Published value |
@@ -78,19 +60,36 @@ Maximum momentary torque is not a continuous working rating.
 | Maximum permissible speed, continuous operation | Motor/configuration dependent; confirm selected operating point |
 | Operating temperature | −40 to 120 °C |
 
-## Motor Compatibility
-
-The adapted-motor sheet identifies DC motors with a nominal voltage of **3–48 VDC** and power **below 150 W**. If the motor cannot meet the gearhead installation requirements, the motor and gearhead interface details need to be negotiated separately.
-
-These are adapted-motor conditions, not an electrical voltage or power rating for the mechanical gearhead itself. Confirm the motor shaft, mounting interface, input speed, duty cycle and operating point for the selected gearhead ratio.
-
 ## Dimensions and Interface
 
-The published drawing shows a 36 mm body diameter and stage-dependent gearhead lengths of 30.6, 40.9, 51.2 and 61.5 mm. Use the approved drawing for shaft geometry, mounting holes, input-interface details and tolerance notation.
+The published drawing shows a 36 mm body diameter and stage-dependent gearhead lengths of 30.6, 40.9, 51.2 and 61.5 mm. See the approved **2D Drawing PDF** for interfaces and tolerances.
+
+## Product Identity
+
+| Item | Description |
+| --- | --- |
+| Model | 36P |
+| Product type | Compact precision planetary gearhead (planetary gearbox) |
+| Nominal outer diameter | 36 mm |
+| Number of stages | 1 to 4 |
+| Housing material | Steel |
+| Gear material | Steel |
+| Output bearing | Ball Bearing |
+| Manufacturing process | Machining |
+
+## Motor Compatibility
+
+**Adapted DC motor:** **3–48 VDC**; **below 150 W**. Motor conditions, not gearhead electrical ratings. Confirm shaft, mounting, input speed, duty and operating point for the selected ratio.
 
 ## STEP Notes
 
-The **Full Assembly STEP** is the published original Creo assembly. The **Simplified STEP** is a separate 4-stage reference for preliminary mechanical packaging. The [36P 2D outline drawing](../../assets/downloads/36p/36P_2D_Drawing.pdf) is the original **SG01PD36** interface reference. The body length **L ±0.3 mm** is configuration-dependent; confirm stage, ratio and motor mating dimensions before production.
+**Full Assembly STEP:** original Creo assembly. **Simplified STEP:** 4-stage packaging reference. [36P 2D outline drawing](../../assets/downloads/36p/36P_2D_Drawing.pdf) — **SG01PD36**; body length **L ±0.3 mm** is configuration-dependent. Confirm stage, ratio and motor interface before production.
+
+## Custom Engineering & Related Resources
+
+**Custom 36P interface or motor fit?** [Match my motor](mailto:luffy@siggear.com?subject=SigGear%20Engineering%20Inquiry%20-%2036P%20-%20Existing%20Motor) · [Review my drawing / STEP](mailto:luffy@siggear.com?subject=SigGear%20Engineering%20Inquiry%20-%2036P%20-%20Drawing%20or%20STEP) · [Replace / redesign existing gearbox](mailto:luffy@siggear.com?subject=SigGear%20Engineering%20Inquiry%20-%2036P%20-%20Replacement%20Gearhead) · [Prototype → volume](mailto:luffy@siggear.com?subject=SigGear%20Engineering%20Inquiry%20-%2036P%20-%20Prototype%20to%20Production)
+
+**More:** [Stage-by-stage ratios](#stage-ratio-and-performance-table) · [Online technical specifications](../../engineering-resources/36p/datasheet.md) · [Mechanical drawing preview](../../engineering-resources/36p/mechanical-interface.md)
 
 [Back to the 8–42 mm product catalogue](8-42mm-planetary-gear-reducer.md)
 
