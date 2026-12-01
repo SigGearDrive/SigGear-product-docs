@@ -17,9 +17,9 @@ description: Compare SigGear SG-2877 and SG-2878 hub gear motors for AGV, AMR an
   <figure><a href="/SigGear-product-docs/products/hub-gear-motors/sg2878/" aria-label="View SG-2878 main image"><img src="/SigGear-product-docs/assets/images/products/hub-gear-motors/sg2878/sg2878-main-reference.webp" width="480" height="480" alt="SG-2878 wheel hub gear motor external product rendering" loading="lazy" decoding="async"></a><figcaption>SG-2878 · Exterior view · Owner-supplied rendering</figcaption></figure>
 </div>
 
-SigGear hub gear motors integrate BLDC motors and planetary reduction mechanisms for mobile robotics, intelligent vehicles and compact automation platforms.
+24 VDC BLDC motor with planetary reduction for compact mobile wheel drives.
 
-**CAD / drawing status:** Supplied source 2D PDFs are dated 2025-07-04 (Rev A); 3D files are Parasolid `.x_t`, not verified STEP exports. Refer to the model page and request engineering approval before using dimensional data for final integration. **SG-2878 has a 125 mm catalogue vs 127 +/-0.5 mm drawing length discrepancy.**
+**CAD status:** Source 2D: 2025-07-04 Rev A; Parasolid `.x_t`, not verified STEP. Confirm controlled dimensions before integration. **SG-2878: catalogue 125 mm vs drawing 127 +/-0.5 mm.**
 
 ## Published Models
 
@@ -28,16 +28,11 @@ SigGear hub gear motors integrate BLDC motors and planetary reduction mechanisms
 | [SG-2877](sg2877.md) | 99 mm | 3 Nm | 10 Nm | 130 rpm ±10% | 24 VDC |
 | [SG-2878](sg2878.md) | 99 mm | 6 Nm | 18 Nm | 110 rpm ±10% | 24 VDC |
 
-Both catalog models use planetary reduction structures and Hall sensors. An external motor controller is required unless a controller is explicitly included in the quotation.
+Both models use planetary reduction and Hall sensors; external controller required unless included in the quotation.
 
 ## Typical Applications
 
-- AGV and AMR drive systems
-- Rehabilitation mobile robots
-- Mobile service robots
-- Inspection platforms
-- Compact transport mechanisms
-- Custom wheel-drive solutions
+AGV/AMR, rehabilitation and service robots, inspection platforms and compact transport mechanisms.
 
 ## Related AGV and AMR Resources
 
@@ -46,8 +41,6 @@ Both catalog models use planetary reduction structures and Hall sensors. An exte
 
 ## Selection Support
 
-For selection, provide vehicle weight, wheel diameter, number of driven wheels, target travelling speed, required gradeability, operating voltage, duty cycle, installation limits and estimated quantity.
-
-Public-reference datasheets are available above without an inquiry. Source 2D drawings, configuration-matched 3D CAD, cable definitions and manufacturing-controlled mounting documents require engineering review.
+Send vehicle weight, wheel diameter, driven-wheel count, speed, gradeability, voltage, duty, envelope and quantity. Configuration-matched 2D/3D CAD, cable definitions and controlled mounting drawings require engineering review.
 
 [Contact Luffy Wang](../../contact.md)

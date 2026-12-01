@@ -5,7 +5,7 @@ description: "SigGear supplies DC/BLDC motors, planetary gearheads and motor + g
 
 # Micro Robotics Gear Motors & Planetary Reducers
 
-**SigGear is an OEM supplier of Ø8–42 mm planetary gearheads, DC/BLDC motors and motor + gearhead assemblies.**
+**SigGear is an OEM supplier: Ø8–42 mm planetary gearheads, DC/BLDC motors & assemblies.**
 
 <div class="siggear-app-quick" markdown="1">
 
@@ -21,9 +21,9 @@ description: "SigGear supplies DC/BLDC motors, planetary gearheads and motor + g
 
 **Application:** Micro robots need compact motor + reduction packages; available diameter limits shaft design.
 
-**Check:** Check loaded motor speed, output torque, encoder feedback and bearing support.
+**Check:** loaded motor speed, output torque, encoder feedback and bearing support.
 
-*Candidate sizes only. Rated torque and length depend on the selected stage/ratio; verify motor coupling and mechanical interface. Robot performance depends on motor and control system.*
+*Candidate sizes only. Rated torque and length depend on the selected stage/ratio; confirm motor/interface. Robot performance depends on motor and control system.*
 
 [Motor PDFs](../engineering-resources/motors/index.md) · [Gearhead CAD](../engineering-resources/planetary-gearboxes/public-cad-release-v1.md) · [Motor + Gearhead](../custom-engineering/motor-gearbox-integration.md) · [Selector](../selection-guides/planetary-gearhead-quick-selector.md) · [Contact](mailto:luffy@siggear.com?subject=SigGear%20Engineering%20Inquiry)
 

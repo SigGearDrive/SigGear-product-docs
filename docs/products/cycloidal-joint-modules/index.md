@@ -23,16 +23,15 @@ description: Compare CPM-78-39, CPM-80-25 and CPM-100-25 by size, ratio, rated t
   <figure><a href="/SigGear-product-docs/products/cycloidal-joint-modules/cpm100-25/" aria-label="Open CPM-100-25 product"><img src="/SigGear-product-docs/assets/images/products/cycloidal-joint-modules/cpm100-25/cpm100-25-no-driver-output-angle.webp" alt="CPM-100-25: standard no-driver reference image" loading="lazy" decoding="async"></a><figcaption><strong>CPM-100-25</strong> · Standard no-driver reference image</figcaption></figure>
 </div>
 
-**These cycloidal modules are public reference platforms for engineering evaluation.** Custom ratios, interfaces, packaging and integrated joint configurations can require a separate engineering review, and confidential customer programs may not be shown publicly.
+**Public reference models.** Custom ratios, interfaces, packaging and integrated configurations require engineering review; confidential projects are not published.
 
 [**Custom Cycloidal Transmission Engineering**](../../custom-engineering/custom-cycloidal-transmission.md){ .md-button .md-button--primary }
 [**Custom Manufacturing & Volume Production**](../../custom-engineering/custom-transmission-manufacturing.md){ .md-button }
 
-**Choose a public configuration and download PDF / 2D / original STEP directly.** Driver and encoder variants have different mounting envelopes.
+Driver and encoder variants have different mounting envelopes.
 
 [**All 6 Robot Joint Datasheets, 2D & STEP**](../../engineering-resources/robot-joint-actuators/quick-downloads.md){ .md-button .md-button--primary }
 [**Supplier Evaluation Checklist**](../../selection-guides/robot-joint-supplier-evaluation.md){ .md-button }
 [**Planetary vs Cycloidal**](../../selection-guides/planetary-vs-cycloidal-robot-joint.md){ .md-button }
-
 
 <small>**2D source release:** The PDFs above are engineering-reference drawings, **not approved manufacturing-controlled drawings**. CPM-78-39 / SG2368B correspondence remains unconfirmed. CPM-80-25 has 29.7 mm (without driver) and 41.2 mm (with driver) variants. The 48 mm SG2556D dual-encoder model must not be used as the standard CPM-100-25 (29.5 mm) installation reference. [Planetary joint actuators](../robot-joint-actuators/index.md).</small>

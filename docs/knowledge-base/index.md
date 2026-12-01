@@ -1,6 +1,6 @@
 # SigGear Knowledge Base
 
-This knowledge base is the controlled public information layer for SigGear products, applications, selection guidance and company information. It is designed for customers, distributors, sales staff, engineers and AI-assisted retrieval.
+Public reference for products, engineering downloads, application selection and verified company evidence.
 
 ## Find Information Quickly
 
@@ -23,36 +23,18 @@ This knowledge base is the controlled public information layer for SigGear produ
 
 ## Recommended Search Method
 
-Use the search box with the most specific identifier available:
+Search by model (SG-6010D, CPM-80-25, SG-2878), family, application or requirement (rated torque, radial load, CAN, backdrivability). If values conflict, confirm the controlled source.
 
-- Model number, such as `SG-6010D`, `CPM-80-25` or `SG-2878`
-- Product family, such as `cycloidal joint module` or `planetary gearbox`
-- Application, such as `humanoid knee`, `robot gripper` or `AGV wheel drive`
-- Requirement, such as `rated torque`, `radial load`, `CAN` or `backdrivability`
-
-Search results should lead to a canonical product page, application guide, selection guide or controlled FAQ answer. When two pages appear to conflict, do not select the more favorable value. Follow the conflict process in the [documentation policy](documentation-policy.md).
+[documentation policy](documentation-policy.md)
 
 ## Source-of-Truth Boundaries
 
-- A canonical product page is the authoritative **public** page for one published model or series.
-- A controlled engineering drawing, released specification or approved test record remains the technical source behind the public page.
-- A quotation and technical agreement define the configuration supplied to a specific customer.
-- Product-family and application pages provide navigation and selection guidance; they do not override a model page.
+Canonical product page = public reference; controlled drawing, released specification and approved test record = technical authority; quotation/technical agreement = ordered configuration. Family/application guidance cannot override model-specific data.
 
 ## Public Repository Boundary
 
-This repository is public. It must not contain customer identities, customer drawings, private quotations, internal costs, supplier details, credentials, unreleased product data, NDA material or restricted test records. Store those materials only in an approved private system.
+No customer identities, drawings, private quotations, costs, supplier details, credentials, unreleased data, NDA material or restricted test records. Use an approved private system.
 
 ## Current Coverage
 
-The knowledge base currently covers:
-
-- Integrated planetary robot joint actuators
-- Integrated cycloidal joint modules
-- Planetary gearheads from 8 mm to 42 mm
-- Micro gear motor solution families
-- Flat BLDC motor and joint-drive solution families
-- Hub gear motors
-- Robotics, medical, laboratory, instrument and automation applications
-
-Coverage will expand only after the corresponding technical data and public claims have been reviewed.
+Planetary gearheads Ø8–42 mm, planetary/cycloidal joint modules, micro gear motors, flat BLDC/joint drives and hub gear motors. Applications: robotics, medical, laboratory, instruments and automation. Expand only after technical/public-claim review.

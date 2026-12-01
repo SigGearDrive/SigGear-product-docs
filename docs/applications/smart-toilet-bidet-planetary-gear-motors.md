@@ -5,7 +5,7 @@ description: "Find candidate SigGear 10P–20P miniature gearheads for automatic
 
 # Smart Toilet & Bidet Miniature Gear Motors
 
-**SigGear is an OEM supplier of Ø8–42 mm planetary gearheads, DC/BLDC motors and motor + gearhead assemblies.**
+**SigGear is an OEM supplier: Ø8–42 mm planetary gearheads, DC/BLDC motors & assemblies.**
 
 <div class="siggear-app-quick" markdown="1">
 
@@ -22,9 +22,9 @@ description: "Find candidate SigGear 10P–20P miniature gearheads for automatic
 
 **Application:** A toilet lid needs hinge torque; a bidet nozzle needs linear stroke; a diverter needs end-stop torque.
 
-**Check:** Check quiet travel, pinch limits and the moisture barrier of the final enclosure.
+**Check:** quiet travel, pinch limits and the moisture barrier of the final enclosure.
 
-*Candidate sizes only. Rated torque and length depend on the selected stage/ratio; verify motor coupling and mechanical interface. No wet-area or completed smart-toilet certification.*
+*Candidate sizes only. Rated torque and length depend on the selected stage/ratio; confirm motor/interface. No wet-area or completed smart-toilet certification.*
 
 [Motor PDFs](../engineering-resources/motors/index.md) · [Gearhead CAD](../engineering-resources/planetary-gearboxes/public-cad-release-v1.md) · [Motor + Gearhead](../custom-engineering/motor-gearbox-integration.md) · [Selector](../selection-guides/planetary-gearhead-quick-selector.md?app=smart_toilet_bidet#preliminary-ratio-stage-finder) · [Contact](mailto:luffy@siggear.com?subject=SigGear%20Engineering%20Inquiry)
 

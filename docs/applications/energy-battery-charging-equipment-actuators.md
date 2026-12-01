@@ -5,7 +5,7 @@ description: "16P, 24P and 32P planetary gearheads for charging port flaps and b
 
 # EV Charge Flap & Battery Latch Gearheads
 
-**SigGear is an OEM supplier of Ø8–42 mm planetary gearheads, DC/BLDC motors and motor + gearhead assemblies.**
+**SigGear is an OEM supplier: Ø8–42 mm planetary gearheads, DC/BLDC motors & assemblies.**
 
 <div class="siggear-app-quick" markdown="1">
 
@@ -21,8 +21,8 @@ description: "16P, 24P and 32P planetary gearheads for charging port flaps and b
 
 **Application:** Charging-port flaps rotate; battery latches must release safely under load.
 
-**Check:** Check opening torque and emergency release; no EV electrical safety approval.
+**Check:** opening torque and emergency release; no EV electrical safety approval.
 
-*Candidate sizes only. Rated torque and length depend on the selected stage/ratio; verify the motor and mechanical interface.*
+*Candidate sizes only. Rated torque and length depend on the selected stage/ratio; confirm motor/interface.*
 
 [Motor PDFs](../engineering-resources/motors/index.md) · [Gearhead CAD](../engineering-resources/planetary-gearboxes/public-cad-release-v1.md) · [Motor + Gearhead](../custom-engineering/motor-gearbox-integration.md) · [Selector](../selection-guides/planetary-gearhead-quick-selector.md) · [Contact](mailto:luffy@siggear.com?subject=SigGear%20Engineering%20Inquiry)

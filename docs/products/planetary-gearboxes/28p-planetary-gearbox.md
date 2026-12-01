@@ -18,21 +18,6 @@ description: "SigGear 28P (28 mm) miniature planetary gearhead/gearbox: ratio 3.
 | --- | --- | --- | --- | --- |
 | **28 mm** | **3.83:1–759.7:1** | **25.6–44.5 mm** | **1961.3–4903.3 mN·m** | **≤ 1.2°** |
 
-**Custom 28P interface or motor fit?** [Match my motor](mailto:luffy@siggear.com?subject=SigGear%20Engineering%20Inquiry%20-%2028P%20-%20Existing%20Motor) · [Review my drawing / STEP](mailto:luffy@siggear.com?subject=SigGear%20Engineering%20Inquiry%20-%2028P%20-%20Drawing%20or%20STEP) · [Replace / redesign existing gearbox](mailto:luffy@siggear.com?subject=SigGear%20Engineering%20Inquiry%20-%2028P%20-%20Replacement%20Gearhead) · [Prototype → volume](mailto:luffy@siggear.com?subject=SigGear%20Engineering%20Inquiry%20-%2028P%20-%20Prototype%20to%20Production)
-
-**More:** [Stage-by-stage ratios](#stage-ratio-and-performance-table) · [Online technical specifications](../../engineering-resources/28p/datasheet.md) · [Mechanical drawing preview](../../engineering-resources/28p/mechanical-interface.md) · [Motor-only datasheets](../../engineering-resources/motors/index.md#28-mm-dc-motors) · [All 12 models](8-42mm-planetary-gear-reducer.md)
-
-
-## Product Identity
-
-| Item | Description |
-| --- | --- |
-| Model | 28P |
-| Product type | Miniature precision planetary gearhead (planetary gearbox) |
-| Nominal outer diameter | 28 mm |
-| Number of stages | 1 to 4 |
-| Manufacturing process | Machining |
-
 ## Key Specifications
 
 | Parameter | Published value |
@@ -59,19 +44,33 @@ Maximum momentary torque is not a continuous working rating.
 | 3 | 38.2 mm | 56.2 / 64.5 / 74.1 / 77 / 85.2 / 88.5 / 101.6 / 105.6 / 121.3 / 144.7 | 3432.3 mN·m | 6864.7 mN·m | 73% |
 | 4 | 44.5 mm | 215.2 / 247.2 / 284 / 294.9 / 326.2 / 338.8 / 374.8 / 389.3 / 404.3 / 447.2 / 464.5 / 533.6 / 554.2 / 636.7 / 759.7 | 4903.3 mN·m | 9806.6 mN·m | 66% |
 
-## Motor Compatibility
-
-The adapted-motor sheet identifies DC motors with a nominal voltage of **3–36 VDC** and power **below 30 W**. If the motor cannot meet the gearhead installation requirements, the motor and gearhead interface details need to be negotiated separately.
-
-These are adapted-motor conditions, not an electrical voltage or power rating for the mechanical gearhead itself. Confirm the motor shaft, mounting interface, input speed, duty cycle and operating point for the selected gearhead ratio.
-
 ## Dimensions and Interface
 
-The published drawing shows a 28 mm body diameter, a 20 mm output shaft reference length and stage-dependent gearhead lengths of 25.6, 31.9, 38.2 and 44.5 mm. Use the approved drawing for shaft geometry, mounting holes, input-interface details and tolerance notation.
+The published drawing shows a 28 mm body diameter, a 20 mm output shaft reference length and stage-dependent gearhead lengths of 25.6, 31.9, 38.2 and 44.5 mm. See the approved **2D Drawing PDF** for interfaces and tolerances.
+
+## Product Identity
+
+| Item | Description |
+| --- | --- |
+| Model | 28P |
+| Product type | Miniature precision planetary gearhead (planetary gearbox) |
+| Nominal outer diameter | 28 mm |
+| Number of stages | 1 to 4 |
+| Manufacturing process | Machining |
+
+## Motor Compatibility
+
+**Adapted DC motor:** **3–36 VDC**; **below 30 W**. Motor conditions, not gearhead electrical ratings. Confirm shaft, mounting, input speed, duty and operating point for the selected ratio.
 
 ## STEP Notes
 
-The **Full Assembly STEP** is the published original Creo assembly. The **Simplified STEP** is a separate 4-stage reference for preliminary mechanical packaging. The [28P 2D outline drawing](../../assets/downloads/28p/28P_2D_Drawing.pdf) is the original **SG01PD28** interface reference. The body length **L ±0.3 mm** is configuration-dependent; confirm stage, ratio and motor mating dimensions before production.
+**Full Assembly STEP:** original Creo assembly. **Simplified STEP:** 4-stage packaging reference. [28P 2D outline drawing](../../assets/downloads/28p/28P_2D_Drawing.pdf) — **SG01PD28**; body length **L ±0.3 mm** is configuration-dependent. Confirm stage, ratio and motor interface before production.
+
+## Custom Engineering & Related Resources
+
+**Custom 28P interface or motor fit?** [Match my motor](mailto:luffy@siggear.com?subject=SigGear%20Engineering%20Inquiry%20-%2028P%20-%20Existing%20Motor) · [Review my drawing / STEP](mailto:luffy@siggear.com?subject=SigGear%20Engineering%20Inquiry%20-%2028P%20-%20Drawing%20or%20STEP) · [Replace / redesign existing gearbox](mailto:luffy@siggear.com?subject=SigGear%20Engineering%20Inquiry%20-%2028P%20-%20Replacement%20Gearhead) · [Prototype → volume](mailto:luffy@siggear.com?subject=SigGear%20Engineering%20Inquiry%20-%2028P%20-%20Prototype%20to%20Production)
+
+**More:** [Stage-by-stage ratios](#stage-ratio-and-performance-table) · [Online technical specifications](../../engineering-resources/28p/datasheet.md) · [Mechanical drawing preview](../../engineering-resources/28p/mechanical-interface.md) · [Motor-only datasheets](../../engineering-resources/motors/index.md#28-mm-dc-motors)
 
 [Back to the 8–42 mm product catalogue](8-42mm-planetary-gear-reducer.md)
 

@@ -29,44 +29,27 @@ Product records are stored in `data/products/`. One YAML file represents one pub
 
 ## Status Meanings
 
-`public_page_status: published` means the canonical page is publicly available. It does not replace a quotation or technical agreement.
-
-`record_status: published_inventory` means the YAML record mirrors the current public page. It does not independently certify the engineering value.
-
-`technical_source_status: not_recorded_in_public_repository` means drawings, test records or internal approvals are intentionally not stored in this public repository. It does not mean that no technical source exists.
+`public_page_status: published` = public canonical page. `record_status: published_inventory` = mirrors public claims, not engineering certification. `technical_source_status: not_recorded_in_public_repository` = controlled evidence kept private, not absent.
 
 ## Exact-String Rule
 
-Values in `published_specifications` preserve the text shown on the canonical page, including ranges, tolerances and units. For example, `24–48 VDC` must not be silently changed to `48 V` or converted into a different rating.
-
-The automated validator checks that every recorded value still appears on its canonical page. If a page specification changes, the corresponding YAML record must change in the same pull request.
+Preserve exact `published_specifications` strings and units (e.g. `24–48 VDC`, not `48 V`). Update canonical page and YAML together; the validator checks exact values.
 
 ## Configuration Boundaries
 
-The product record must not turn an optional function into a standard claim. Driver, encoder, brake, CAN, RS485, EtherCAT and control-mode availability remain configuration-specific unless the canonical model page explicitly states otherwise.
-
-The `sales_usage` block identifies what may be used for preliminary selection and which topics must be confirmed before quotation or final model approval. A prohibited item is a shortcut that must never be taken, such as treating peak torque as continuous torque or promising an optional interface as standard.
+Driver, encoder, brake, CAN, RS485, EtherCAT and control modes are configuration-specific unless explicitly standard. `sales_usage` records permitted, confirmation-required and prohibited claims; peak torque is not continuous.
 
 ## Technical Review Boundary
 
-`technical_review.public_inventory_status: complete` means the current public page has been inventoried into the YAML record. It does not mean that this GitHub review performed engineering approval.
-
-Controlled source documents, approval records and reviewer identities remain outside the public repository unless SigGear explicitly approves a non-sensitive reference code for publication. A product record may store that approved reference code and the review date without publishing the underlying controlled drawing. `next_internal_action` describes the reconciliation or revision-control work that remains.
+`technical_review.public_inventory_status: complete` confirms public inventory, not engineering approval. Controlled sources/reviewer identities remain private; approved non-sensitive reference codes/review dates may be published. `next_internal_action` records remaining reconciliation or revision work.
 
 ## CAD Control Boundary
 
-When `cad_control` is present:
-
-- `controlled_2d_drawing` records only the approved non-sensitive drawing identifier.
-- `full_assembly_step_status` records whether detailed assembly CAD has been reviewed and how it may be supplied.
-- `public_raw_assembly_step: false` means the full internal assembly is not a public download.
-- `public_raw_assembly_step: true` means a full-assembly STEP is published at `public_full_assembly_step_path`; its source revision and engineering approval remain separate review records.
-
-The structured record does not contain the controlled drawing or full assembly CAD itself.
+`controlled_2d_drawing`: approved non-sensitive identifier. `full_assembly_step_status`: review/supply status. `public_raw_assembly_step: false`: no public full assembly; `true`: release at `public_full_assembly_step_path`. Source revision/approval remains separate; records contain no controlled CAD itself.
 
 ## Source Boundary
 
-These records contain public product data and non-sensitive source-control metadata only. Customer files, prices, internal costs, supplier information, unreleased products, private drawings, restricted test reports and NDA material must not be added.
+Public data and approved non-sensitive metadata only. No customer files, prices/costs, supplier details, unreleased products, private drawings, restricted tests or NDA material.
 
 ## Validation
 

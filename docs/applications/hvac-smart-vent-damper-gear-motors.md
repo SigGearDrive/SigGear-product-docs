@@ -5,7 +5,7 @@ description: "Compare SigGear 10P, 16P and 22P gearheads for HVAC smart vents, a
 
 # HVAC Damper & Smart Vent Gearhead Selection
 
-**SigGear is an OEM supplier of Ø8–42 mm planetary gearheads, DC/BLDC motors and motor + gearhead assemblies.**
+**SigGear is an OEM supplier: Ø8–42 mm planetary gearheads, DC/BLDC motors & assemblies.**
 
 <div class="siggear-app-quick" markdown="1">
 
@@ -21,9 +21,9 @@ description: "Compare SigGear 10P, 16P and 22P gearheads for HVAC smart vents, a
 
 **Application:** An air damper rotates against seal contact and pressure.
 
-**Check:** Check breakaway torque, end stops, fail-state and fire/smoke approvals separately.
+**Check:** breakaway torque, end stops, fail-state and fire/smoke approvals separately.
 
-*Candidate sizes only. Rated torque and length depend on the selected stage/ratio; verify motor coupling and mechanical interface. No application certification is implied.*
+*Candidate sizes only. Rated torque and length depend on the selected stage/ratio; confirm motor/interface. No application certification is implied.*
 
 [Motor PDFs](../engineering-resources/motors/index.md) · [Gearhead CAD](../engineering-resources/planetary-gearboxes/public-cad-release-v1.md) · [Motor + Gearhead](../custom-engineering/motor-gearbox-integration.md) · [Selector](../selection-guides/planetary-gearhead-quick-selector.md) · [Contact](mailto:luffy@siggear.com?subject=SigGear%20Engineering%20Inquiry)
 

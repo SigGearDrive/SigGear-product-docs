@@ -11,40 +11,7 @@ description: Download SigGear motor datasheets, 8–42 mm planetary gearbox engi
 
 [Custom Engineering & OEM](../custom-engineering/index.md) · [Manufacturing & Quality Evidence](../company/manufacturing-and-quality-evidence.md) · [Testing & Validation Evidence](testing-and-validation-evidence.md)
 
-SigGear's public engineering resources are designed to support both **standard-product evaluation and custom transmission development**. The released products are public reference platforms; many customer-specific products and production programs remain confidential.
-
-This Engineering Center is organized around the way an engineer normally evaluates a transmission product:
-
-**find a relevant model -> check the published data -> evaluate the mechanical interface -> test a sample -> freeze the configuration for design-in.**
-
-Use the public resources below for preliminary engineering evaluation. Robot actuator and planetary gearbox engineering documents include public datasheets, STEP models, mechanical-interface references and measured test data where released. Configuration-specific production drawings, driver/firmware documentation and other controlled files are supplied according to the selected product and project stage.
-
-## Start by What You Need to Do
-
-| Engineering task | Start here |
-| --- | --- |
-| Need custom engineering, volume manufacturing or production review | [Custom Manufacturing & Volume Production](../custom-engineering/custom-transmission-manufacturing.md) |
-| Need a custom transmission or feasibility review | [Custom Precision Transmission Engineering](../custom-engineering/index.md) |
-| Select an 8–42 mm planetary gearbox by speed, ratio and diameter | [Micro, Miniature & Compact Planetary Gearbox Selector](../selection-guides/miniature-planetary-gearbox-selection-guide.md#preliminary-ratio-stage-finder) |
-| Download model-specific 8–42 mm public STEP reference files | [12-Model Planetary Gearbox STEP Library](../engineering-resources/planetary-gearboxes/public-cad-release-v1.md) |
-| Need a custom planetary gearbox around an existing motor, size or interface | [Custom Planetary Gearbox Engineering](../custom-engineering/custom-planetary-gearbox.md) |
-| Find a product family or model | [Browse Products](../products/index.md) |
-| Find a DC or BLDC motor Datasheet by diameter / winding code | [37 Motor Datasheets · Ø8–32 mm](../engineering-resources/motors/index.md) |
-| Find a solution by application | [Browse Applications](../applications/index.md) |
-| Estimate robot-joint requirements | [Robot Joint Actuator Selection Guide](../selection-guides/robot-joint-actuator-selection-guide.md) |
-| Download released STEP and interface data | [Robot Joint Datasheets / 2D / STEP](#robot-joint-actuator-downloads) |
-| Prepare and run a sample evaluation | [Sample Validation Workflow](sample-validation-workflow.md) |
-| Prepare for a design freeze | [Design-In Checklist](design-in-checklist.md) |
-| Prepare a pilot build after confirmed Design Freeze | [Pilot Preparation Review](pilot-preparation-review.md) |
-| Review pilot results before production release | [Production Release Review](production-release-review.md) |
-| Qualify a custom gearbox supplier | [Custom Gearbox Manufacturer Supplier Qualification](../selection-guides/custom-gearbox-manufacturer-supplier-qualification.md) |
-| Verify real manufacturing and inspection evidence | [Manufacturing & Quality Evidence](../company/manufacturing-and-quality-evidence.md) |
-| Verify company-level factory, equipment and shipment facts | [Source-Backed Manufacturing Facts](../company/source-backed-manufacturing-facts.md) |
-| Review gear processing, CMM and test equipment | [Manufacturing Equipment & Inspection Capability](../company/manufacturing-equipment-inspection-capability.md) |
-| Review real test / metrology capability and released test records | [Testing, Metrology & Validation Evidence](testing-and-validation-evidence.md) |
-| Review published quality-system and factory assessment information | [Certification & Factory Assessment Overview](../company/certifications.md) |
-| Discuss confidentiality before sharing protected project files | [Confidential Engineering & NDA](../custom-engineering/confidential-engineering.md) |
-| Request configuration-specific files or a sample | [Request STEP, Sample or Engineering Review](mailto:luffy@siggear.com?subject=SigGear%20Engineering%20Inquiry) |
+Public engineering files support preliminary evaluation; controlled production files require configuration review.
 
 ## Robot Joint Actuator Downloads
 
@@ -102,80 +69,78 @@ Use the public resources below for preliminary engineering evaluation. Robot act
 
 [**Match an Existing Motor to a Planetary Gearbox**](mailto:luffy@siggear.com?subject=SigGear%20Engineering%20Inquiry%20-%20Existing%20Motor){ .md-button }
 
+## Start by What You Need to Do
+
+| Engineering task | Start here |
+| --- | --- |
+| Need custom engineering, volume manufacturing or production review | [Custom Manufacturing & Volume Production](../custom-engineering/custom-transmission-manufacturing.md) |
+| Need a custom transmission or feasibility review | [Custom Precision Transmission Engineering](../custom-engineering/index.md) |
+| Select an 8–42 mm planetary gearbox by speed, ratio and diameter | [Micro, Miniature & Compact Planetary Gearbox Selector](../selection-guides/miniature-planetary-gearbox-selection-guide.md#preliminary-ratio-stage-finder) |
+| Download model-specific 8–42 mm public STEP reference files | [12-Model Planetary Gearbox STEP Library](../engineering-resources/planetary-gearboxes/public-cad-release-v1.md) |
+| Need a custom planetary gearbox around an existing motor, size or interface | [Custom Planetary Gearbox Engineering](../custom-engineering/custom-planetary-gearbox.md) |
+| Find a product family or model | [Browse Products](../products/index.md) |
+| Find a DC or BLDC motor Datasheet by diameter / winding code | [37 Motor Datasheets · Ø8–32 mm](../engineering-resources/motors/index.md) |
+| Find a solution by application | [Browse Applications](../applications/index.md) |
+| Estimate robot-joint requirements | [Robot Joint Actuator Selection Guide](../selection-guides/robot-joint-actuator-selection-guide.md) |
+| Download released STEP and interface data | [Robot Joint Datasheets / 2D / STEP](#robot-joint-actuator-downloads) |
+| Prepare and run a sample evaluation | [Sample Validation Workflow](sample-validation-workflow.md) |
+| Prepare for a design freeze | [Design-In Checklist](design-in-checklist.md) |
+| Prepare a pilot build after confirmed Design Freeze | [Pilot Preparation Review](pilot-preparation-review.md) |
+| Review pilot results before production release | [Production Release Review](production-release-review.md) |
+| Qualify a custom gearbox supplier | [Custom Gearbox Manufacturer Supplier Qualification](../selection-guides/custom-gearbox-manufacturer-supplier-qualification.md) |
+| Verify real manufacturing and inspection evidence | [Manufacturing & Quality Evidence](../company/manufacturing-and-quality-evidence.md) |
+| Verify company-level factory, equipment and shipment facts | [Source-Backed Manufacturing Facts](../company/source-backed-manufacturing-facts.md) |
+| Review gear processing, CMM and test equipment | [Manufacturing Equipment & Inspection Capability](../company/manufacturing-equipment-inspection-capability.md) |
+| Review real test / metrology capability and released test records | [Testing, Metrology & Validation Evidence](testing-and-validation-evidence.md) |
+| Review published quality-system and factory assessment information | [Certification & Factory Assessment Overview](../company/certifications.md) |
+| Discuss confidentiality before sharing protected project files | [Confidential Engineering & NDA](../custom-engineering/confidential-engineering.md) |
+| Request configuration-specific files or a sample | [Request STEP, Sample or Engineering Review](mailto:luffy@siggear.com?subject=SigGear%20Engineering%20Inquiry) |
+
 ## Public vs. Configuration-Specific Documentation
+
+Use public files for preliminary evaluation; verify controlled files against the exact ordered configuration.
 
 ### Public
 
-When a resource has been released publicly, it can be used for early evaluation without waiting for an inquiry response. Depending on the product, this may include:
-
-- approved public specifications
-- simplified external-interface STEP models
-- mechanical-interface references
-- stage / ratio tables
-- measured test data where a reviewed public test source exists
-- motor-integration guidance
+Released specifications, STEP models, mechanical interfaces, stage/ratio tables, measured test data and motor integration guidance.
 
 ### Configuration-Specific or Request-Only
 
-The following may depend on the exact ordered version and therefore require configuration review:
-
-- controlled production drawings
-- exact connector and cable definition
-- Quick Start instructions
-- detailed CAN / RS485 documentation
-- driver- and firmware-specific integration notes
-- configuration-specific software examples
-- noise, thermal or service-life information where available for the selected configuration
-
-This separation is intentional: public files help an engineer evaluate fit quickly, while controlled files are matched to the actual configuration before final design release.
+Controlled drawings; connectors/cables; Quick Start, CAN/RS485, driver/firmware notes and software examples; configuration-specific noise, thermal and life data where available.
 
 ## Engineering Evaluation Path
 
+Fit → mechanical interface → sample validation → design-in review.
+
 ### 1. Preliminary Fit
 
-Check:
-
-- torque and speed
-- reduction ratio
-- outer diameter, length and weight
-- allowable external loads
-- operating voltage where applicable
-- driver / encoder / communication requirements
+Check torque, speed, ratio, dimensions, weight, external loads, voltage and control requirements.
 
 ### 2. Mechanical Fit
 
-Use the released STEP and interface information to check:
-
-- installation envelope
-- mounting pattern
-- output interface
-- motor-side or rear-side interface
-- cable / connector clearance where applicable
+Check envelope, mounting, output and motor-side interfaces, and connector clearance against released CAD.
 
 ### 3. Sample Evaluation
 
-Use a defined test sequence instead of starting with a full application load.
+Use representative test conditions and defined acceptance criteria.
 
 [Open the Sample Validation Workflow](sample-validation-workflow.md){ .md-button .md-button--primary }
 
 ### 4. Design-In Review
 
-Before freezing a design, confirm the exact product configuration, controlled drawing, interfaces and operating conditions.
+Confirm configuration, controlled drawing, interfaces and operating conditions before design freeze.
 
 [Open the Design-In Checklist](design-in-checklist.md){ .md-button }
 
 ## Need a Custom Transmission Rather Than a Catalog Model?
 
-If the project starts from a motor, drawing, installation envelope or mechanism concept rather than a known SigGear model, begin with the Custom Engineering path.
+Start from your motor, drawing, envelope or concept.
 
 [Open Custom Precision Transmission Engineering](../custom-engineering/index.md){ .md-button .md-button--primary }
 
 ## Need a Different Model or Configuration?
 
-If the current public Engineering Packs do not cover the required size, ratio, driver or interface, send the application and the few parameters you already know. A complete specification is not required for the first review.
+Email the application and available parameters; a complete specification is not required.
 
 [Request STEP, Sample or Engineering Review](mailto:luffy@siggear.com?subject=SigGear%20Engineering%20Inquiry){ .md-button .md-button--primary }
-
-**Luffy Wang**  
-International Sales / Sales Engineer, SigGear  
 [luffy@siggear.com](mailto:luffy@siggear.com)

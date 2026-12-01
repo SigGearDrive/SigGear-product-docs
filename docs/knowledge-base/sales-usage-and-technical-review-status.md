@@ -1,10 +1,10 @@
 # SigGear Sales Usage and Technical Review Status
 
-This page defines how the current public product data may be used in customer communication. It helps sales staff, distributors and AI assistants avoid wrong parameters, unsupported compatibility claims and overpromising.
+Model-specific sales and technical review matrix.
 
 ## Current Review State
 
-All current product records have a complete inventory of the claims on their canonical public pages. The records are suitable for public product summaries and preliminary selection within the boundaries below.
+Public records inventory canonical claims for preliminary selection only.
 
 ## Product Review Matrix
 

@@ -21,9 +21,11 @@ description: "Evaluate SigGear Ø8–16 mm micro planetary gearheads for dextero
 
 </div>
 
-For a dexterous hand, robotic finger or compact gripper, the gearhead should be selected from the **mechanism geometry, motor operating speed, required output motion, available diameter and continuous load** rather than from diameter alone.
+For a dexterous hand or compact gripper, select by mechanism geometry, loaded motor speed, output motion, envelope and continuous load—not diameter alone.
 
-SigGear publishes five micro planetary gearhead frame sizes from **Ø8 mm to Ø16 mm**. These are engineering starting points for compact mechanisms; they are **not claims that every model is already qualified for a specific robotic hand**.
+![Authentic SigGear 12P micro planetary gearhead photographed with digital caliper](../assets/images/products/planetary-gearboxes/12p/12p-real-product-evidence.png){ width="360" loading="lazy" }
+
+*12P public gearhead reference; not a customer hand or validated installation.*
 
 [**Find a Gearhead by Motor RPM / Output RPM / Torque**](../selection-guides/planetary-gearhead-quick-selector.md?app=dexterous_hand_gripper#preliminary-ratio-stage-finder){ .md-button .md-button--primary }
 [**All 8–42 mm PDF / 2D / STEP Downloads**](../engineering-resources/planetary-gearboxes/public-cad-release-v1.md){ .md-button }
@@ -39,65 +41,36 @@ SigGear publishes five micro planetary gearhead frame sizes from **Ø8 mm to Ø1
 | [14P](../products/planetary-gearboxes/14p-planetary-gearbox.md) | 14 mm | 3.75:1–443.3:1 | 15.20–26.60 mm | 343.2–588.4 mN·m |
 | [16P](../products/planetary-gearboxes/16p-planetary-gearbox.md) | 16 mm | 3.85:1–459.5:1 | 17.55–30.45 mm | 392.3–882.6 mN·m |
 
-The torque values above are **published rated allowable ranges across stages**, not one constant torque rating for every ratio. Use the model page or datasheet for the selected stage and ratio.
+**Rated allowable torque** varies by stage/ratio; use the selected model datasheet.
 
-For a larger mechanism, continue with the [20–32 mm Miniature Planetary Gearhead range](../products/planetary-gearboxes/miniature-planetary-gearheads-20-32mm.md).
-
+Larger mechanisms: [20–32 mm Miniature Planetary Gearhead range](../products/planetary-gearboxes/miniature-planetary-gearheads-20-32mm.md).
 
 ## What Does a Dexterous-Hand Engineer Need to Define?
 
-A useful first selection usually needs:
+| Input | Engineering requirement |
+| --- | --- |
+| Mechanism | Tendon spool, rotary finger, linkage, screw or jaw |
+| Load & geometry | Fingertip force, tendon pull, spool radius, lever/linkage dimensions, resistance |
+| Motor & motion | Loaded speed, shaft, mounting, target joint/spool/jaw speed |
+| Envelope | Gearhead diameter/body length and motor + gearhead length |
+| Duty | Continuous motion, grip/hold/rest cycle |
+| Precision | Backlash, backdrivability, motor/output feedback |
 
-- **Mechanism type** — tendon spool, direct rotary finger joint, linkage, screw or jaw mechanism
-- **Required force / load** — fingertip force, tendon pull or mechanism resistance
-- **Mechanism geometry** — spool radius, lever arm or linkage dimensions
-- **Motor** — model, loaded speed, shaft diameter and mounting interface if already selected
-- **Required output speed** — joint speed, spool speed or jaw motion
-- **Available space** — maximum gearhead diameter, body length and total motor + gearhead length
-- **Duty cycle** — continuous movement, short gripping events, hold time and rest time
-- **Backlash / backdrivability target** — if these affect control or human interaction
-- **Feedback** — motor encoder, output encoder or other position feedback if required
-
-For a simple tendon spool, a first mechanical relation is:
-
-**output torque ≈ tendon force × spool radius**
-
-This is only a screening calculation. Friction, tendon routing, finger geometry, acceleration and transmission losses must also be considered in the real mechanism.
+**Tendon spool screening: output torque ≈ tendon force × spool radius.** Account for friction, routing, linkage geometry, acceleration and losses.
 
 ## If the Motor Is Already Selected
 
-Do not choose a gearhead only by matching motor diameter.
-
-Send:
-
-1. motor drawing or exact model
-2. loaded operating speed
-3. shaft diameter and usable shaft length
-4. mounting-hole pattern and locating pilot
-5. target output speed
-6. continuous / peak load
-7. available diameter and total assembly length
-
-SigGear can then review the closest published frame and the motor-to-gearhead interface.
+Send motor drawing/model, loaded speed, shaft diameter/length, bolt pattern/pilot, output speed, continuous/peak load and available diameter/length. Do not match by motor diameter alone.
 
 [Planetary Gearhead for an Existing Motor](../custom-engineering/custom-planetary-gearbox.md){ .md-button .md-button--primary }
 
 ## What This Page Does Not Claim
 
-The listed products are published gearhead platforms that can be evaluated for compact robotic mechanisms.
-
-This page does **not** claim that:
-
-- every listed size has been validated in a production dexterous hand
-- rated gearhead torque equals verified fingertip force
-- one ratio is suitable for every finger or gripper
-- a standard motor interface will match every customer motor
-
-Final selection depends on the actual mechanism, motor, ratio, duty cycle, interface and prototype test.
+Published gearhead platforms are engineering references, not claims of validated production hands. Rated gearhead torque is not fingertip force; ratio and motor interface are not universal. Confirm mechanism, motor, duty, fit and prototype test.
 
 ## Start a Project Review
 
-If you already have the motor or hand mechanism, the fastest starting point is the motor drawing plus the required output motion and available space.
+Send the motor drawing, target motion and available envelope.
 
 **Luffy Wang**  
 International Sales / Sales Engineer, SigGear  

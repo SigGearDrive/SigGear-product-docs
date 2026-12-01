@@ -5,7 +5,7 @@ description: "Compare SigGear 16P, 20P and 22P planetary gearheads for motorized
 
 # Motorized Curtain & Roller Blind Gear Motors
 
-**SigGear is an OEM supplier of Ø8–42 mm planetary gearheads, DC/BLDC motors and motor + gearhead assemblies.**
+**SigGear is an OEM supplier: Ø8–42 mm planetary gearheads, DC/BLDC motors & assemblies.**
 
 <div class="siggear-app-quick" markdown="1">
 
@@ -21,9 +21,9 @@ description: "Compare SigGear 16P, 20P and 22P planetary gearheads for motorized
 
 **Application:** A curtain rail needs belt pull at its pulley radius; a roller blind has a changing winding radius.
 
-**Check:** Check loaded speed, noise, end stops and power-off holding; a planetary gearhead is not self-locking.
+**Check:** loaded speed, noise, end stops and power-off holding; a planetary gearhead is not self-locking.
 
-*Candidate sizes only. Rated torque and length depend on the selected stage/ratio; verify motor coupling and mechanical interface. Reduction does not guarantee holding.*
+*Candidate sizes only. Rated torque and length depend on the selected stage/ratio; confirm motor/interface. Reduction does not guarantee holding.*
 
 [Motor PDFs](../engineering-resources/motors/index.md) · [Gearhead CAD](../engineering-resources/planetary-gearboxes/public-cad-release-v1.md) · [Motor + Gearhead](../custom-engineering/motor-gearbox-integration.md) · [Selector](../selection-guides/planetary-gearhead-quick-selector.md?app=electric_curtain_blind#preliminary-ratio-stage-finder) · [Contact](mailto:luffy@siggear.com?subject=SigGear%20Engineering%20Inquiry)
 

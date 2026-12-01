@@ -5,7 +5,7 @@ description: "Download 37 SigGear DC and BLDC motor datasheet PDFs across Ø8–
 
 # DC / BLDC Motor Datasheets — Direct PDF Downloads
 
-**37 motor PDFs · 10 diameters · Click any file below to download directly.** No email or inquiry form required.
+**37 motor PDFs · 10 diameters · Direct downloads.** No inquiry required.
 
 <label for="siggear-motor-filter" class="siggear-motor-filter-label">Find a motor datasheet by diameter, series or winding code</label>
 <input id="siggear-motor-filter" class="siggear-motor-filter" type="search" placeholder="e.g. 16 mm, 120132, BLDC, Series 02" autocomplete="off" aria-controls="siggear-motor-quick-table">
@@ -27,54 +27,53 @@ description: "Download 37 SigGear DC and BLDC motor datasheet PDFs across Ø8–
 | **<span id="32-mm-dc-motors">Ø32 mm</span>** | DC Motors | [Series 01 · PDF](../../assets/downloads/motors/32mm/SigGear_32mm_DC_Motor_Series01_120071-480077_DraftV1.0.pdf "Models: 120071 · 180086 · 240082 · 360079 · 480077"){: .siggear-motor-file } [Series 02 · Mechanical A · PDF](../../assets/downloads/motors/32mm/SigGear_32mm_DC_Motor_Series02_MechanicalA_060068-240059_DraftV1.0.pdf "Models: 060068 · 090049 · 120046 · 180052 · 240059"){: .siggear-motor-file } [Series 02 · Mechanical B · PDF](../../assets/downloads/motors/32mm/SigGear_32mm_DC_Motor_Series02_MechanicalB_060068-240059_DraftV1.0.pdf "Models: 060068 · 090049 · 120046 · 180052 · 240059"){: .siggear-motor-file } | Draft V1.0 · low-res source |
 </div>
 
-**SigGear supplies DC / BLDC motors and develops custom motor + planetary gearbox assemblies.**
+**SigGear supplies DC / BLDC motors and custom motor + planetary gearhead assemblies.**
 
 ## Already Have a Motor?
 
-If your motor is already selected, the gearbox should be reviewed around the actual motor shaft, pilot, mounting pattern, loaded speed, target output speed, load and available assembly envelope.
+Send shaft, pilot, mounting, loaded speed, output speed/load and available envelope for motor matching.
 
 [**Match This Motor to a Planetary Gearbox**](../../custom-engineering/custom-planetary-gearbox.md){ .md-button .md-button--primary }
 [**Planetary Gearbox PDF / 2D / STEP**](../planetary-gearboxes/public-cad-release-v1.md){ .md-button }
 [**Quick Ratio / Torque Selector**](../../selection-guides/planetary-gearhead-quick-selector.md){ .md-button }
 [**Prototype → Volume Production**](../../custom-engineering/oem-volume-manufacturing-delivery.md){ .md-button }
 
-
-**Only motor specifications are shown here.** Planetary gearbox output torque, speed and total assembly length must be evaluated separately. *Draft* means engineering/source review is still required. Some original drawings/charts are low resolution (Ø10, Ø16, Ø28 Sheet B and Ø32); request a controlled drawing for final dimensions.
+**Motor-only data:** assembly torque, speed and length require separate review. **Draft:** source/engineering review required. Low-resolution drawings/charts (Ø10, Ø16, Ø28 B, Ø32) require controlled dimensions.
 
 <details class="siggear-motor-engineering-notes" markdown="1">
 <summary>Engineering notes & source-document limitations</summary>
 
 ### Ø8 mm
 
-Original source drawings and charts are retained; motor-mating and operating conditions require engineering review.
+Original drawings/charts retained; confirm motor mating and operating conditions.
 
 ### Ø10 mm
 
-**New Draft V1.1 sheets:** Series 01, 03 and 04 now contain vector-retypeset parameter tables and larger source drawing/curve references. Series 02 remains a separate earlier motor group. The HS-1020-Q source group has ambiguous model identifiers and one speed inconsistency; engineering verification is mandatory. The new Series 04 source labels (015126 / 045126) differ from the older directory labels (015124 / 045124). Inductance (*Mh*) and other unusual source values still require review. **Original curves remain low-resolution rasters**; reformatting does not restore measured accuracy. Historical Draft V1.0 PDF URLs remain accessible.
+**Draft V1.1:** Series 01, 03, 04 use vector-retypeset tables and larger source drawings/curves; Series 02 remains separate. HS-1020-Q source group has ambiguous model identifiers and one speed inconsistency. Series 04 new labels 015126 / 045126 differ from old 015124 / 045124; inductance (*Mh*) and unusual source values require review. Original curves remain low-resolution rasters; Draft V1.0 URLs remain available.
 
 ### Ø16 mm
 
-Draft sheets include disputed 120132 winding data and source values where rated torque equals stall torque. Original diagram images are roughly 63–89 DPI and are not controlled dimensional drawings.
+Draft: disputed 120132 winding data, rated torque equal to stall torque in source, and 63–89 DPI diagrams; not controlled drawings.
 
 ### Ø20 mm
 
-HR-BL2030-Q120260 is a motor-only 12 V BLDC datasheet. The quoted 30.4 mN·m locked-rotor torque is not a continuous rating. New DC motor sources **120108** and **120100** are distinct from that BLDC motor. The 120108 screenshot contains a chart labeled **HS-2016-Q**; its correspondence requires engineering confirmation. These 2 new files are **Draft V1.0**.
+HR-BL2030-Q120260: motor-only 12 V BLDC; 30.4 mN·m locked-rotor torque is not continuous. DC 120108 / 120100 are separate Draft V1.0 files; 120108 chart label **HS-2016-Q** requires confirmation.
 
 ### Ø22 mm
 
-Sheets 02 and 03 share model codes but differ in mechanical drawings and report different speeds. Confirm the exact drawing; Sheet 06 no-load-current notation also needs checking.
+Sheets 02/03: shared codes, different drawings and speeds. Confirm drawing and Sheet 06 no-load-current notation.
 
 ### Ø24 mm
 
-HR-BL2453-Q240150100-12-55 is a motor-only 24 V BLDC datasheet. Locked-rotor torque is not a continuous rating. The new DC family **090080 / 120074 / 150082 / 180088 / 240092** is separate and provides 5 source winding options (9–24 V); bearing alternatives and original curve/dimensions require review. **Draft V1.0**.
+HR-BL2453-Q240150100-12-55: motor-only 24 V BLDC; locked-rotor torque is not continuous. Separate DC family **090080 / 120074 / 150082 / 180088 / 240092** (5 windings, 9–24 V), Draft V1.0; review bearing choices, curves and dimensions.
 
 ### Ø28 mm
 
-Draft A/B sheets represent different motor groups. Sheet A source chart and table disagree; Sheet B includes an unusual +155 °C source limit and a roughly 115 DPI chart, both requiring review.
+Draft A/B are distinct groups. A chart/table conflict; B +155 °C source limit and ~115 DPI chart require review.
 
 ### Ø32 mm
 
-Series 02 Mechanical A and B share electrical codes but have different outlines. Original diagram/curve source images are roughly 72–73 DPI; original drawing dimensions and unusual Series 01 bearing-load values require controlled engineering review.
+Series 02 Mechanical A/B: same electrical codes, different outlines. Review 72–73 DPI source diagrams, controlled dimensions and unusual Series 01 bearing loads.
 
 </details>
 

@@ -14,28 +14,11 @@ description: "SigGear 16P Ø16 mm micro planetary gearhead/gearbox: 3.85:1–459
 
 ![Authentic SigGear 16P 16 mm planetary gearhead, photographed with digital caliper](../../assets/images/products/planetary-gearboxes/16p/16p-real-product-evidence.png){ width="520" loading="lazy" }
 
-**Engineering data reference:** Use the current [16P Datasheet PDF](../../assets/downloads/16p/16P_Planetary_Gearhead_Datasheet_Rev1.0.pdf) for published input-speed conditions, ratio/stage, rated load and dimensions. Images here show real products only; if a web summary and the downloadable Datasheet differ, verify the latest controlled revision with SigGear engineering.
+**Engineering reference:** [16P Datasheet PDF](../../assets/downloads/16p/16P_Planetary_Gearhead_Datasheet_Rev1.0.pdf) — confirm input speed, stage, load and dimensions against the controlled revision.
 
 | Ø Diameter | Reduction ratios | Gearhead body length | Rated allowable torque | Backlash |
 | --- | --- | --- | --- | --- |
 | **16 mm** | **3.85:1–459.5:1** | **17.55–30.45 mm** | **392.3–882.6 mN·m** | **≤ 1.5°** |
-
-**Custom 16P interface or motor fit?** [Match my motor](mailto:luffy@siggear.com?subject=SigGear%20Engineering%20Inquiry%20-%2016P%20-%20Existing%20Motor) · [Review my drawing / STEP](mailto:luffy@siggear.com?subject=SigGear%20Engineering%20Inquiry%20-%2016P%20-%20Drawing%20or%20STEP) · [Replace / redesign existing gearbox](mailto:luffy@siggear.com?subject=SigGear%20Engineering%20Inquiry%20-%2016P%20-%20Replacement%20Gearhead) · [Prototype → volume](mailto:luffy@siggear.com?subject=SigGear%20Engineering%20Inquiry%20-%2016P%20-%20Prototype%20to%20Production)
-
-**More:** [Stage-by-stage ratios](#stage-ratio-and-performance-table) · [Online technical specifications](../../engineering-resources/16p/datasheet.md) · [Official 2D Drawing PDF](../../assets/downloads/16p/16P_2D_Drawing.pdf) · [Motor-only datasheets](../../engineering-resources/motors/index.md#16-mm-dc-motors) · [Compare Micro 8–16 mm](micro-planetary-gearheads-8-16mm.md) · [All 12 models](8-42mm-planetary-gear-reducer.md)
-
-
-## Product Identity
-
-| Item | Description |
-| --- | --- |
-| Model | 16P |
-| Product type | Micro precision planetary gearhead (planetary gearbox) |
-| Nominal outer diameter | 16 mm |
-| Number of stages | 1 to 4 |
-| Housing material | Steel |
-| Gearwheel material | Steel |
-| Output bearing | Ball Bearing |
 
 ## Key Specifications
 
@@ -62,7 +45,6 @@ Maximum momentary torque is not a continuous working rating.
 | 3 | 26.15 mm | 57.1 / 64.2 / 68.6 / 72.2 / 77.2 / 81.2 / 82.5 / 86.8 / 92.8 / 99.25 | 686.5 mN·m | 1961.3 mN·m | 73% |
 | 4 | 30.45 mm | 219.7 / 247 / 264.2 / 277.9 / 297.2 / 312.55 / 317.75 / 334.2 / 351.5 / 357.4 / 375.9 / 382.1 / 401.9 / 429.8 / 459.5 | 882.6 mN·m | 2549.7 mN·m | 66% |
 
-
 ## Shaft and Load Limits
 
 | Parameter | Published value |
@@ -72,20 +54,35 @@ Maximum momentary torque is not a continuous working rating.
 | Radial shaft play | ≤ 0.04 mm |
 | Thrust shaft play | ≤ 0.2 mm |
 
+## Dimensions and Interface
+
+The published drawing shows a 16 mm body, an 11.6 mm output-shaft extension and stage-dependent gearhead lengths of 17.55, 21.85, 26.15 and 30.45 mm. See the official **2D Drawing PDF** for complete interfaces and tolerances.
+
+## Product Identity
+
+| Item | Description |
+| --- | --- |
+| Model | 16P |
+| Product type | Micro precision planetary gearhead (planetary gearbox) |
+| Nominal outer diameter | 16 mm |
+| Number of stages | 1 to 4 |
+| Housing material | Steel |
+| Gearwheel material | Steel |
+| Output bearing | Ball Bearing |
 
 ## Motor Compatibility
 
-For **motor + gearhead matching**, use the downloadable [gearhead Datasheet](../../assets/downloads/16p/16P_Planetary_Gearhead_Datasheet_Rev1.0.pdf) and the [motor Datasheet library](../../engineering-resources/motors/index.md). Motor voltage/power, shaft/pinion, pilot, mounting, input speed and duty-cycle compatibility must be confirmed for the exact combination; older marketing charts are not a technical specification.
-
-
-## Dimensions and Interface
-
-The published drawing shows a 16 mm body, an 11.6 mm output-shaft extension and stage-dependent gearhead lengths of 17.55, 21.85, 26.15 and 30.45 mm. Download the official **2D Drawing PDF** above for the complete shaft, mounting, input-interface and tolerance notation.
-
+[gearhead Datasheet](../../assets/downloads/16p/16P_Planetary_Gearhead_Datasheet_Rev1.0.pdf) · [motor Datasheet library](../../engineering-resources/motors/index.md). Confirm voltage/power, shaft/pinion, pilot, mounting, input speed and duty cycle for the actual assembly; older marketing charts are not specifications.
 
 ## STEP Notes
 
-The **Full Assembly STEP** is the published original Creo assembly. The **Simplified STEP** is a separate 4-stage reference for preliminary mechanical packaging. The [16P 2D outline drawing](../../assets/downloads/16p/16P_2D_Drawing.pdf) is the original **SG01PD16** interface reference. The body length **L ±0.3 mm** is configuration-dependent; confirm stage, ratio and motor mating dimensions before production.
+**Full Assembly STEP:** original Creo assembly. **Simplified STEP:** 4-stage packaging reference. [16P 2D outline drawing](../../assets/downloads/16p/16P_2D_Drawing.pdf) — **SG01PD16**; body length **L ±0.3 mm** is configuration-dependent. Confirm stage, ratio and motor interface before production.
+
+## Custom Engineering & Related Resources
+
+**Custom 16P interface or motor fit?** [Match my motor](mailto:luffy@siggear.com?subject=SigGear%20Engineering%20Inquiry%20-%2016P%20-%20Existing%20Motor) · [Review my drawing / STEP](mailto:luffy@siggear.com?subject=SigGear%20Engineering%20Inquiry%20-%2016P%20-%20Drawing%20or%20STEP) · [Replace / redesign existing gearbox](mailto:luffy@siggear.com?subject=SigGear%20Engineering%20Inquiry%20-%2016P%20-%20Replacement%20Gearhead) · [Prototype → volume](mailto:luffy@siggear.com?subject=SigGear%20Engineering%20Inquiry%20-%2016P%20-%20Prototype%20to%20Production)
+
+**More:** [Stage-by-stage ratios](#stage-ratio-and-performance-table) · [Online technical specifications](../../engineering-resources/16p/datasheet.md) · [Motor-only datasheets](../../engineering-resources/motors/index.md#16-mm-dc-motors) · [Compare Micro 8–16 mm](micro-planetary-gearheads-8-16mm.md)
 
 [Back to the 8–42 mm product catalogue](8-42mm-planetary-gear-reducer.md)
 

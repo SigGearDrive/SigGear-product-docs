@@ -7,11 +7,11 @@ description: Engineering reference pages for SigGear planetary gearboxes and rob
 
 [**Find a Planetary Gearbox: Motor RPM → Published Ratio / Rated Torque → PDF / STEP**](planetary-gearhead-quick-selector.md){ .md-button .md-button--primary }
 
-Or use the [8–42 mm model catalogue](../products/planetary-gearboxes/8-42mm-planetary-gear-reducer.md) and [STEP & Drawing Release Library](../engineering-resources/planetary-gearboxes/public-cad-release-v1.md).
+Direct files: [8–42 mm model catalogue](../products/planetary-gearboxes/8-42mm-planetary-gear-reducer.md) and [STEP & Drawing Release Library](../engineering-resources/planetary-gearboxes/public-cad-release-v1.md).
 
-For historical compatibility, the [Legacy Ratio & Stage Reference](miniature-planetary-gearbox-selection-guide.md) remains available. It is no longer the primary product-discovery or download route.
+Historical reference: [Legacy Ratio & Stage Reference](miniature-planetary-gearbox-selection-guide.md) (not the primary download route).
 
-For robot joint products, start with the [Robot Joint Actuator Guide](robot-joint-actuator-selection-guide.md).
+Robot joints: [Robot Joint Actuator Guide](robot-joint-actuator-selection-guide.md).
 
 High-intent engineering and procurement guides:
 

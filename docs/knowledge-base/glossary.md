@@ -23,7 +23,7 @@ Use these terms consistently across product pages, quotations, emails and techni
 
 ## Naming and Legacy Link Policy
 
-Use **Gearhead** as the primary product naming convention for newly updated English product copy, title tags, model directories, application guides and inquiry labels. Keep **planetary gearbox** as a useful alternate search term in explanatory content. **Never rename a published URL path, public CAD filename, TraceParts link, or existing request parameter solely for terminology consistency.** Model-specific ratings and released engineering drawings remain the source of truth.
+Use **Gearhead** in new English copy; **planetary gearbox** is a search synonym. Do not rename published URLs, CAD filenames, TraceParts links or request parameters for terminology alone. Model ratings and released drawings govern.
 
 ## Performance Terms
 
@@ -75,4 +75,3 @@ Use **Gearhead** as the primary product naming convention for newly updated Engl
 | Temperature | °C | `25 °C` |
 
 Use a space between a number and its unit. Use an en dash for ranges. Do not mix output-side and motor-side values without labeling them.
-

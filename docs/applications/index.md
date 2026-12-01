@@ -5,14 +5,14 @@ description: "SigGear supplies micro DC/BLDC motors, Ø8–42 mm precision plane
 
 # SigGear Motors, Planetary Gearboxes & Gear Motor Applications
 
-**SigGear supplies DC/BLDC motors, Ø8–42 mm precision planetary gearboxes and custom motor + gearbox assemblies for OEM volume production.**
+**DC/BLDC motors · Ø8–42 mm planetary gearheads · Custom OEM drive assemblies.**
 
 [**Planetary Gearbox PDF / 2D / STEP**](../engineering-resources/planetary-gearboxes/public-cad-release-v1.md){ .md-button .md-button--primary }
 [**Motor Datasheets**](../engineering-resources/motors/index.md){ .md-button }
 [**Joint Module Files**](../engineering-resources/robot-joint-actuators/quick-downloads.md){ .md-button }
 [**Custom OEM Manufacturing**](../custom-engineering/custom-transmission-manufacturing.md){ .md-button }
 
-**Select a mechanism → open its page for model-specific file downloads.** Joint applications show corresponding module files first.
+**Choose a mechanism for direct model downloads.**
 
 <div class="siggear-app-directory" markdown="1">
 
@@ -70,4 +70,4 @@ description: "SigGear supplies micro DC/BLDC motors, Ø8–42 mm precision plane
 
 [**Find a Gearhead by ratio & torque**](../selection-guides/planetary-gearhead-quick-selector.md) · [**Compare all 12 models**](../products/planetary-gearboxes/8-42mm-planetary-gear-reducer.md) · [**Request engineering review**](mailto:luffy@siggear.com?subject=SigGear%20Engineering%20Inquiry)
 
-*These are engineering screening examples, not verified installations. Product suitability and certification require OEM review.*
+*Engineering reference applications, not verified installations. Suitability and certification require OEM review.*

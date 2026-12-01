@@ -1,10 +1,10 @@
 # SigGear Documentation Policy
 
-This policy defines what can be published, how technical claims are supported and which page wins when information differs.
+Public claim, source-control and confidentiality rules.
 
 ## Purpose
 
-The documentation must be accurate enough for preliminary product selection, clear enough for international customers and structured enough for reliable human and AI retrieval. It must not expose confidential business or customer information.
+Accurate preliminary selection, concise international documentation and reliable retrieval without exposing confidential information.
 
 ## Source Hierarchy
 
@@ -30,23 +30,11 @@ Sales messages, marketplace listings, competitor pages, customer statements and 
 
 ## Canonical Page Rules
 
-- Each published model or series has one canonical product page.
-- Index, application and FAQ pages link to the canonical page instead of creating an independent specification source.
-- Summary tables may repeat a small number of selection values, but they must link to the canonical page and be updated in the same pull request.
-- A family-level statement must not be applied automatically to every model.
-- Optional functions must be labeled `optional`, `project-specific` or `subject to configuration confirmation`.
+One canonical page per model/series. Link from indexes, FAQs and applications; update repeated summary data in the same PR. Family claims do not automatically apply to each model. Mark optional functions `optional`, `project-specific` or `subject to configuration confirmation`.
 
 ## Conflict Handling
 
-When two sources or pages disagree:
-
-1. Stop publication of the disputed value.
-2. Record the exact model, field, values and source revisions in a Product Data Update issue.
-3. Ask the responsible engineering or product role to identify the current controlled source.
-4. Update every affected summary and canonical page in one change.
-5. Preserve the decision in the issue or pull request history.
-
-Do not average conflicting values, choose the newest-looking file automatically or publish the more favorable claim.
+Stop publishing disputed values → record model, field, values and source revisions → obtain controlled-source confirmation → update affected pages together → preserve issue/PR decision. Never average, guess by date or choose the most favorable claim.
 
 ## Public and Private Content Boundary
 
@@ -63,9 +51,8 @@ It must not contain:
 
 ## AI-Assisted Writing Rule
 
-AI can organize, translate, summarize and check documentation, but it must not invent product values, fill missing specifications, infer compatibility or convert an optional feature into a standard claim. Every technical value still requires an approved human-verifiable source.
+AI may organize, translate and check content; never invent or infer technical values, compatibility or standard features. Use approved human-verifiable sources.
 
 ## Language Rule
 
 The public documentation language is English. Use the model spelling, terminology and units defined in the [glossary](glossary.md). Write concise factual statements and distinguish confirmed specifications from selection guidance.
-

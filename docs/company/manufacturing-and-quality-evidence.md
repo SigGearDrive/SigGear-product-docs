@@ -5,11 +5,7 @@ description: Original SigGear gear-processing, machining, CMM and environmental-
 
 # SigGear Manufacturing & Quality Evidence
 
-This page identifies SigGear's published manufacturing and quality capabilities for engineering and supplier evaluation. The original equipment photographs shown below were supplied on 20 November 2026 and are preserved without AI redrawing or retouching.
-
-Company-level manufacturing evidence does **not** mean that every 8P–42P planetary gearbox uses the same machine, workstation or process route. The applicable process depends on the selected product, component geometry, material, configuration and inspection requirement.
-
-**Photo provenance:** The previous unreadable montage was retired. These eight separately supplied original photos are checked by SHA-256 and complete pixel decoding. They show real equipment, **not** a specific product's inspection result, guaranteed tolerance or manufacturing route.
+Original equipment photographs supplied on 20 November 2026, preserved without AI redrawing or retouching. Eight separately supplied photos replace the retired unreadable montage; SHA-256 and pixel decoding checks document provenance. Company-level evidence does not establish model-specific processes, tolerances or test results.
 
 ## Original Manufacturing Equipment Photos
 
@@ -33,27 +29,19 @@ These equipment photographs are company-level references only. Test availability
 
 ## Precision Machining
 
-SigGear operates precision-machining activities for transmission components and related mechanical parts. Public equipment and company records document machining resources, with original workshop photographs now displayed above.
-
-Exact machine assignment, machining sequence and component process plans are configuration-dependent and cannot be inferred from company-level equipment records.
+Published machining resources support transmission and mechanical components; machine assignment and process plans depend on configuration.
 
 ## Gear Processing
 
-Published company equipment sources list gear-processing operations used in SigGear's manufacturing environment.
-
-These company-level sources do not establish a specific gear grade, tolerance, material, heat-treatment route or capability value for an individual product unless confirmed by the applicable drawing, specification or inspection record.
+Company equipment records document gear processing. Confirm gear grade, tolerance, material and heat treatment against the applicable drawing or inspection record.
 
 ## Assembly
 
-Assembly activities are documented in the published company scope. The eight new equipment photographs do not independently show assembly workstations, and no unrelated equipment photo is relabelled as assembly evidence.
-
-Assembly details vary by gearbox, motor integration, shaft, flange and project configuration. Product-specific assembly construction and detailed internal geometry remain controlled engineering information where applicable.
+Assembly is documented in company sources; the eight equipment photos do not show dedicated assembly workstations. Product-specific assembly details may remain controlled.
 
 ## Quality Inspection
 
-Company equipment sources list real measurement and inspection capabilities in the SigGear quality environment.
-
-Published equipment information is **not** a substitute for a model-specific inspection report, tolerance, accuracy statement or test result.
+Company measurement resources support inspection; they do not replace product-specific inspection reports or test results.
 
 ## Official Company Sources
 
@@ -74,27 +62,14 @@ For source links, date context and interpretation boundaries:
 
 ## How This Manufacturing Evidence Relates to Custom and Volume Programs
 
-The purpose of publishing manufacturing and inspection evidence is not only to describe standard catalog parts.
-
-For customer-specific programs, the same manufacturing environment supports the practical work required to move from an engineered configuration into repeat production: component manufacturing, gear processing, assembly, inspection and production verification.
-
-Company-wide sources do not quantify model-specific production capacity or guarantee a fixed lead time. Actual volume, schedule and delivery plan depend on the exact product, customization scope, materials, tooling, inspection requirements and order plan.
+Component manufacturing → gear processing → assembly → inspection → production verification. Capacity, lead time and delivery depend on the actual configuration, materials, tooling and order plan.
 
 [Custom Manufacturing & Volume Production](../custom-engineering/custom-transmission-manufacturing.md){ .md-button .md-button--primary }
 [Prototype → Volume Production](../custom-engineering/prototype-to-production.md){ .md-button }
 
 ## Evidence Boundary
 
-This page is limited to company-level manufacturing and inspection activities documented in public sources and the original equipment photographs:
-
-- published manufacturing and inspection capabilities at SigGear
-- precision machining and gear-processing environments
-- assembly scope documented in company materials (no new dedicated assembly image claimed)
-- quality measurement and inspection activity
-
-It does **not** convert potential applications into customer cases, and it does not create unpublished torque, backlash, accuracy, lifetime, efficiency or other performance claims.
-
-Model-specific technical values should be taken from the applicable controlled drawing, approved datasheet, released test source or confirmed engineering review.
+Company-level equipment and process evidence is not a customer case or a guarantee of torque, backlash, accuracy, lifetime, efficiency or other performance. Verify values against controlled drawings, approved datasheets, released test data or engineering review.
 
 ## Related Product and Engineering Evidence
 

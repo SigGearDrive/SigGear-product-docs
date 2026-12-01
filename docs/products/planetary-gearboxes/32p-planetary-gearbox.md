@@ -18,21 +18,6 @@ description: "SigGear 32P Ø32 mm miniature planetary gearhead: ratios 3.5:1–5
 | --- | --- | --- | --- | --- |
 | **32 mm** | **3.5:1–509.1:1** | **28.05–52.95 mm** | **3432.3–7845.3 mN·m** | **≤ 1.2°** |
 
-**Custom 32P interface or motor fit?** [Match my motor](mailto:luffy@siggear.com?subject=SigGear%20Engineering%20Inquiry%20-%2032P%20-%20Existing%20Motor) · [Review my drawing / STEP](mailto:luffy@siggear.com?subject=SigGear%20Engineering%20Inquiry%20-%2032P%20-%20Drawing%20or%20STEP) · [Replace / redesign existing gearbox](mailto:luffy@siggear.com?subject=SigGear%20Engineering%20Inquiry%20-%2032P%20-%20Replacement%20Gearhead) · [Prototype → volume](mailto:luffy@siggear.com?subject=SigGear%20Engineering%20Inquiry%20-%2032P%20-%20Prototype%20to%20Production)
-
-**More:** [Stage-by-stage ratios](#stage-ratio-and-performance-table) · [Online technical specifications](../../engineering-resources/32p/datasheet.md) · [Mechanical drawing preview](../../engineering-resources/32p/mechanical-interface.md) · [Motor-only datasheets](../../engineering-resources/motors/index.md#32-mm-dc-motors) · [All 12 models](8-42mm-planetary-gear-reducer.md)
-
-
-## Product Identity
-
-| Item | Description |
-| --- | --- |
-| Model | 32P |
-| Product type | Miniature precision planetary gearhead (planetary gearbox) |
-| Nominal outer diameter | 32 mm |
-| Number of stages | 1 to 4 |
-| Manufacturing process | Machining |
-
 ## Key Specifications
 
 | Parameter | Published value |
@@ -69,12 +54,6 @@ The current public specification uses **≤ 1.2°** as the backlash-at-no-load v
 | 3 | 44.65 mm | 42.9 / 49 / 56 / 58.2 / 64 / 66.5 / 76 / 79 / 90.2 / 107.2 | 6374.3 mN·m | 12748.6 mN·m | 73% |
 | 4 | 52.95 mm | 150.1 / 171.5 / 196 / 203.7 / 224 / 232.7 / 256 / 266 / 276.4 / 304 / 315.9 / 361 / 375.1 / 428.7 / 509.1 | 7845.3 mN·m | 15690.6 mN·m | 66% |
 
-## Motor Compatibility
-
-The adapted-motor sheet identifies DC motors with a nominal voltage of **3–36 VDC** and power **below 100 W**. If the motor cannot meet the gearhead installation requirements, the motor and gearhead interface details need to be negotiated separately.
-
-These are adapted-motor conditions, not an electrical voltage or power rating for the mechanical gearhead itself. Confirm the motor shaft, mounting interface, input speed, duty cycle and operating point for the selected gearhead ratio.
-
 ## Dimensions and Interface
 
 The published drawing shows a 32 mm body diameter and stage-dependent gearhead lengths of 28.05, 36.35, 44.65 and 52.95 mm.
@@ -96,9 +75,29 @@ Publicly released interface information includes:
 
 Use the controlled drawing for final tolerances, keyseat definition and production release.
 
+## Product Identity
+
+| Item | Description |
+| --- | --- |
+| Model | 32P |
+| Product type | Miniature precision planetary gearhead (planetary gearbox) |
+| Nominal outer diameter | 32 mm |
+| Number of stages | 1 to 4 |
+| Manufacturing process | Machining |
+
+## Motor Compatibility
+
+**Adapted DC motor:** **3–36 VDC**; **below 100 W**. Motor conditions, not gearhead electrical ratings. Confirm shaft, mounting, input speed, duty and operating point for the selected ratio.
+
 ## STEP Notes
 
-The **Full Assembly STEP** is the published original Creo assembly. The **Simplified STEP** is a separate 4-stage reference for preliminary mechanical packaging. The [32P 2D outline drawing](../../assets/downloads/32p/32P_2D_Drawing.pdf) is the original **SG01PD32** interface reference. The body length **L ±0.3 mm** is configuration-dependent; confirm stage, ratio and motor mating dimensions before production.
+**Full Assembly STEP:** original Creo assembly. **Simplified STEP:** 4-stage packaging reference. [32P 2D outline drawing](../../assets/downloads/32p/32P_2D_Drawing.pdf) — **SG01PD32**; body length **L ±0.3 mm** is configuration-dependent. Confirm stage, ratio and motor interface before production.
+
+## Custom Engineering & Related Resources
+
+**Custom 32P interface or motor fit?** [Match my motor](mailto:luffy@siggear.com?subject=SigGear%20Engineering%20Inquiry%20-%2032P%20-%20Existing%20Motor) · [Review my drawing / STEP](mailto:luffy@siggear.com?subject=SigGear%20Engineering%20Inquiry%20-%2032P%20-%20Drawing%20or%20STEP) · [Replace / redesign existing gearbox](mailto:luffy@siggear.com?subject=SigGear%20Engineering%20Inquiry%20-%2032P%20-%20Replacement%20Gearhead) · [Prototype → volume](mailto:luffy@siggear.com?subject=SigGear%20Engineering%20Inquiry%20-%2032P%20-%20Prototype%20to%20Production)
+
+**More:** [Stage-by-stage ratios](#stage-ratio-and-performance-table) · [Online technical specifications](../../engineering-resources/32p/datasheet.md) · [Mechanical drawing preview](../../engineering-resources/32p/mechanical-interface.md) · [Motor-only datasheets](../../engineering-resources/motors/index.md#32-mm-dc-motors)
 
 [Back to the 8–42 mm product catalogue](8-42mm-planetary-gear-reducer.md)
 

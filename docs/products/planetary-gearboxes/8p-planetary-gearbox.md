@@ -14,28 +14,11 @@ description: "SigGear 8P (8 mm) micro planetary gearhead/gearbox: ratio 3.8:1–
 
 ![Authentic SigGear 8P 8 mm planetary gearhead, photographed with digital caliper](../../assets/images/products/planetary-gearboxes/8p/8p-real-product-evidence.png){ width="520" loading="lazy" }
 
-**Engineering data reference:** Use the current [8P Datasheet PDF](../../assets/downloads/8p/8P_Planetary_Gearhead_Datasheet_Rev1.0.pdf) for published input-speed conditions, ratio/stage, rated load and dimensions. Images here show real products only; if a web summary and the downloadable Datasheet differ, verify the latest controlled revision with SigGear engineering.
+**Engineering reference:** [8P Datasheet PDF](../../assets/downloads/8p/8P_Planetary_Gearhead_Datasheet_Rev1.0.pdf) — confirm input speed, stage, load and dimensions against the controlled revision.
 
 | Ø Diameter | Reduction ratios | Gearhead body length | Rated allowable torque | Backlash |
 | --- | --- | --- | --- | --- |
 | **8 mm** | **3.8:1–731.16:1** | **10.15–18.10 mm** | **19.6–39.2 mN·m** | **≤ 1.5°** |
-
-**Custom 8P interface or motor fit?** [Match my motor](mailto:luffy@siggear.com?subject=SigGear%20Engineering%20Inquiry%20-%208P%20-%20Existing%20Motor) · [Review my drawing / STEP](mailto:luffy@siggear.com?subject=SigGear%20Engineering%20Inquiry%20-%208P%20-%20Drawing%20or%20STEP) · [Replace / redesign existing gearbox](mailto:luffy@siggear.com?subject=SigGear%20Engineering%20Inquiry%20-%208P%20-%20Replacement%20Gearhead) · [Prototype → volume](mailto:luffy@siggear.com?subject=SigGear%20Engineering%20Inquiry%20-%208P%20-%20Prototype%20to%20Production)
-
-**More:** [Stage-by-stage ratios](#stage-ratio-and-performance-table) · [Online technical specifications](../../engineering-resources/8p/datasheet.md) · [Official 2D Drawing PDF](../../assets/downloads/8p/8P_2D_Drawing.pdf) · [Motor-only datasheets](../../engineering-resources/motors/index.md#8-mm-dc-micromotors) · [All 12 models](8-42mm-planetary-gear-reducer.md)
-
-
-## Product Identity
-
-| Item | Description |
-| --- | --- |
-| Model | 8P |
-| Product type | Micro precision planetary gearhead (planetary gearbox) |
-| Nominal outer diameter | 8 mm |
-| Number of stages | 1 to 4 |
-| Housing material | Steel |
-| Gearwheel material | Steel |
-| Output bearing | Ball Bearing |
 
 ## Key Specifications
 
@@ -71,19 +54,35 @@ Maximum momentary torque is not a continuous working rating.
 | Radial shaft play | ≤ 0.04 mm |
 | Thrust shaft play | ≤ 0.15 mm |
 
-## Motor Compatibility
-
-For **motor + gearhead matching**, use the downloadable [gearhead Datasheet](../../assets/downloads/8p/8P_Planetary_Gearhead_Datasheet_Rev1.0.pdf) and the [motor Datasheet library](../../engineering-resources/motors/index.md). Motor voltage/power, shaft/pinion, pilot, mounting, input speed and duty-cycle compatibility must be confirmed for the exact combination; older marketing charts are not a technical specification.
-
-
 ## Dimensions and Interface
 
-The published drawing shows an 8 mm body, an M8×0.5 external thread, a 5.8 mm output-shaft extension and stage-dependent gearhead lengths of 10.15, 12.80, 15.45 and 18.10 mm. Download the official **2D Drawing PDF** above for the complete dimensional notation and tolerances.
+The published drawing shows an 8 mm body, an M8×0.5 external thread, a 5.8 mm output-shaft extension and stage-dependent gearhead lengths of 10.15, 12.80, 15.45 and 18.10 mm. See the official **2D Drawing PDF** for complete interfaces and tolerances.
 
+## Product Identity
+
+| Item | Description |
+| --- | --- |
+| Model | 8P |
+| Product type | Micro precision planetary gearhead (planetary gearbox) |
+| Nominal outer diameter | 8 mm |
+| Number of stages | 1 to 4 |
+| Housing material | Steel |
+| Gearwheel material | Steel |
+| Output bearing | Ball Bearing |
+
+## Motor Compatibility
+
+[gearhead Datasheet](../../assets/downloads/8p/8P_Planetary_Gearhead_Datasheet_Rev1.0.pdf) · [motor Datasheet library](../../engineering-resources/motors/index.md). Confirm voltage/power, shaft/pinion, pilot, mounting, input speed and duty cycle for the actual assembly; older marketing charts are not specifications.
 
 ## STEP Notes
 
-The Full Assembly STEP is the original Creo assembly export for 8P, now available for direct download. The separate Simplified STEP is a 4-stage reference model for preliminary packaging. For dimensional verification, use the downloadable **2D Drawing PDF** and confirm its controlled production revision.
+**Full Assembly STEP:** original 8P Creo export. **Simplified STEP:** 4-stage packaging reference. Verify dimensions and controlled revision using the **2D Drawing PDF**.
+
+## Custom Engineering & Related Resources
+
+**Custom 8P interface or motor fit?** [Match my motor](mailto:luffy@siggear.com?subject=SigGear%20Engineering%20Inquiry%20-%208P%20-%20Existing%20Motor) · [Review my drawing / STEP](mailto:luffy@siggear.com?subject=SigGear%20Engineering%20Inquiry%20-%208P%20-%20Drawing%20or%20STEP) · [Replace / redesign existing gearbox](mailto:luffy@siggear.com?subject=SigGear%20Engineering%20Inquiry%20-%208P%20-%20Replacement%20Gearhead) · [Prototype → volume](mailto:luffy@siggear.com?subject=SigGear%20Engineering%20Inquiry%20-%208P%20-%20Prototype%20to%20Production)
+
+**More:** [Stage-by-stage ratios](#stage-ratio-and-performance-table) · [Online technical specifications](../../engineering-resources/8p/datasheet.md) · [Motor-only datasheets](../../engineering-resources/motors/index.md#8-mm-dc-micromotors)
 
 [Back to the 8–42 mm product catalogue](8-42mm-planetary-gear-reducer.md)
 

@@ -5,7 +5,7 @@ description: Need to replace or redesign an existing planetary gearbox while kee
 
 # Existing Planetary Gearbox Replacement & Redesign
 
-If an existing planetary gearbox is discontinued, no longer fits the required ratio / output, or is wearing prematurely, overheating, developing backlash, making abnormal noise or damaging gears / bearings, the review should start from the **actual assembly, interfaces and operating condition**, not only from the old model number.
+Review discontinued or failing gearheads against the actual assembly, interfaces and operating condition, not model number alone.
 
 ## “We Need to Keep the Motor and Mounting Interface, but Change the Gearbox. Can SigGear Review It?”
 
@@ -35,61 +35,15 @@ SigGear can review its 8–42 mm planetary gearbox platforms as starting points 
 
 ## What to Send First
 
-The most useful starting information is:
-
-1. **Existing gearbox model** if known
-2. **Old drawing, datasheet or measured dimensions**
-3. **Motor model and motor drawing**
-4. **Loaded motor speed and required output speed**
-5. **Continuous and peak torque / load**
-6. **Gear ratio** if known
-7. **Output shaft or flange geometry**
-8. **Motor-side shaft, pilot and mounting pattern**
-9. **Maximum allowed diameter and assembly length**
-10. **Duty cycle and operating environment**
-
-If an old physical sample is available, it can be useful for checking the interfaces and construction details that may not appear on a public drawing.
+Send old model/drawing/dimensions, motor, loaded and output speed, continuous/peak torque, ratio, shaft/flange, pilot/mounting, envelope, duty, failure evidence and sample/production quantity.
 
 ## If the Existing Gearbox Has Failed
 
-Describe the observed failure rather than only requesting a stronger replacement.
-
-Useful evidence can include:
-
-- worn or damaged gear stage
-- tooth wear or pitting
-- broken shaft or carrier
-- excessive backlash after use
-- bearing damage
-- overheating
-- abnormal noise
-- lubricant condition
-- load history
-- approximate operating hours / cycles
-- photos of the failed components
-
-The failure evidence helps determine whether the review should focus on gear geometry, material / heat treatment, bearing arrangement, lubrication, stage selection, interface, duty cycle or another part of the system.
-
-A replacement design should not assume that increasing one dimension or changing one material alone will solve the original failure.
+Record damaged stages/teeth, pitting, shaft/carrier/bearing damage, backlash, heat, noise, lubricant, load history, service hours/cycles and photos; symptoms do not establish root cause.
 
 ## Common Replacement Scenarios
 
-A replacement project does not always mean the original gearbox has failed.
-
-Typical reasons include:
-
-- original supplier or model is no longer available
-- motor must remain unchanged
-- mounting pattern / pilot / shaft location must remain unchanged
-- output shaft or flange needs to change
-- output speed or ratio needs to change
-- the existing gearbox is too long or too large
-- gear or bearing durability needs improvement
-- backlash has increased beyond the application requirement
-- a prototype replacement is needed before repeat production
-- the customer wants one controlled replacement source for future production
-
-The reason for replacement affects the engineering path.
+Discontinued supply, fixed motor/mounting, changed output shaft, speed/ratio, envelope, durability, backlash or noise.
 
 ## What Must Match — and What Can Change?
 
@@ -107,7 +61,7 @@ The reason for replacement affects the engineering path.
 
 ## Replacement Interface Checklist
 
-Before a replacement is described as compatible, review the critical interfaces separately:
+Verify interfaces separately. Dimensional match is not proof of torque, thermal or lifetime compatibility.
 
 | Interface | Typical items to confirm |
 | --- | --- |
@@ -120,74 +74,32 @@ Before a replacement is described as compatible, review the critical interfaces 
 | Precision | backlash / repeatability requirement where applicable |
 | Production | prototype quantity, repeat volume, inspection requirement |
 
-A dimensional match does not by itself establish torque, thermal, lifetime or operating compatibility.
-
 ## Start From the Closest SigGear Platform
 
-The current public planetary range includes:
+**8P · 10P · 12P · 14P · 16P · 20P · 22P · 24P · 28P · 32P · 36P · 42P.** Verify model-specific stage, ratio, rated torque, length and interfaces.
 
-**8P · 10P · 12P · 14P · 16P · 20P · 22P · 24P · 28P · 32P · 36P · 42P**
-
-Each frame has its own stage / ratio combinations, rated torque, length and interface. The nearest diameter is only a starting point.
-
-[**Compare All 12 Models**](../products/planetary-gearboxes/8-42mm-planetary-gear-reducer.md){ .md-button }
-[**PDF / 2D / STEP Downloads**](../engineering-resources/planetary-gearboxes/public-cad-release-v1.md){ .md-button }
+[**Compare All 12 Models**](../products/planetary-gearboxes/8-42mm-planetary-gear-reducer.md) · [**PDF / 2D / STEP Downloads**](../engineering-resources/planetary-gearboxes/public-cad-release-v1.md)
 
 ## If the Motor Must Stay
 
-When the customer motor cannot change, the motor-side interface becomes one of the primary design constraints.
+Check motor shaft diameter/usable length, pinion, pilot, bolt pattern, loaded speed, assembly length and output torque/speed.
 
-The replacement review should check:
-
-- motor shaft diameter and usable length
-- input pinion or shaft feature
-- locating pilot
-- motor mounting-hole pattern
-- loaded operating speed
-- available motor + gearbox length
-- required output torque and speed
-
-[**Planetary Gearbox for an Existing Motor**](custom-planetary-gearbox.md){ .md-button .md-button--primary }
+[**Planetary Gearbox for an Existing Motor**](custom-planetary-gearbox.md)
 
 ## If You Only Have an Old Unit or Physical Sample
 
-A physical sample can help establish:
+Measure envelope, shaft/flange, motor interface, mounting, stages and damage. Worn geometry may differ from the original manufacturing dimensions.
 
-- overall envelope
-- shaft / flange geometry
-- motor interface
-- mounting pattern
-- stage arrangement
-- visible wear or damage
-- dimensions missing from old documentation
-
-The sample should be reviewed together with the actual operating condition. A worn component may no longer represent the original manufacturing dimension.
-
-[Drawing / STEP / Physical Sample Review](custom-gearbox-from-drawing-cad.md){ .md-button }
+[Drawing / STEP / Physical Sample Review](custom-gearbox-from-drawing-cad.md)
 
 ## From Replacement Prototype to Repeat Production
 
-If the gearbox is part of an ongoing product, the replacement should be treated as a production program rather than only a one-off sample.
+**Existing unit/interfaces → Review → Prototype → Application validation → Refinement → Design freeze → Pilot → Repeat manufacturing.**
 
-A typical path is:
-
-**Existing Unit / Interfaces**  
-→ **Replacement Engineering Review**  
-→ **Prototype**  
-→ **Application Validation**  
-→ **Design Refinement**  
-→ **Design Freeze**  
-→ **Pilot / Repeat Manufacturing**
-
-[Prototype → Volume Production](prototype-to-production.md){ .md-button }
-[Manufacturing Equipment & Inspection](../company/manufacturing-equipment-inspection-capability.md){ .md-button }
+[Prototype → Volume Production](prototype-to-production.md) · [Manufacturing Equipment & Inspection](../company/manufacturing-equipment-inspection-capability.md)
 
 ## Start a Replacement Review
 
-Send the existing drawing, motor information, failed-part photos or physical sample information you already have.
+Email the old drawing, motor, failed-part photos or sample details.
 
-**Luffy Wang**  
-International Sales / Sales Engineer, SigGear  
-[luffy@siggear.com](mailto:luffy@siggear.com)
-
-[Request Replacement / Redesign Review](mailto:luffy@siggear.com?subject=SigGear%20Engineering%20Inquiry%20-%20Replacement%20Gearhead){ .md-button .md-button--primary }
+[luffy@siggear.com](mailto:luffy@siggear.com) · [Request Replacement / Redesign Review](mailto:luffy@siggear.com?subject=SigGear%20Engineering%20Inquiry%20-%20Replacement%20Gearhead)

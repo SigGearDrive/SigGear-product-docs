@@ -11,187 +11,52 @@ description: "Need a custom gearbox or precision reducer from an existing motor,
 
 *You can email us immediately; any technical checklist or calculator below is optional and not required to make contact.*
 
+Start with a concept, motor, drawing, failed gearhead or prototype-to-volume requirement. A complete specification is not required. SigGear develops and manufactures precision transmission systems; published products are reference platforms.
 
-Many precision transmission projects do not start with a catalog model.
-
-They start with a practical engineering problem:
-
-> **“I have an idea or an application, but no complete design.”**
-
-A short description of the required motion, available space and operating conditions is enough to begin a feasibility discussion. Share target speed, estimated load or duty cycle if known. Drawings, a selected motor and a confirmed ratio are not prerequisites.
-
-> **“Here is my motor.”**
-
-> **“Here is our drawing.”**
-
-> **“Our existing gearbox needs replacement / redesign.”**
-
-> **“We need 20 prototypes first, then thousands in production.”**
-
-These are exactly the kinds of projects SigGear is built to review.
-
-SigGear is a precision transmission manufacturer focused on **custom engineering, prototype development, repeatable volume manufacturing and production delivery**. The public 8–42 mm planetary gearboxes, cycloidal reducers and robot joint actuators are reference platforms; many customer-specific products and production programs remain confidential.
-
-[**Email SigGear Directly**](mailto:luffy@siggear.com?subject=SigGear%20Engineering%20Inquiry){ .md-button .md-button--primary }
-[**Custom Manufacturing & Volume Production**](custom-transmission-manufacturing.md){ .md-button }
+[**Custom Manufacturing & Volume Production**](custom-transmission-manufacturing.md)
 
 ## “Here Is My Motor.”
 
-If the motor is already selected, the transmission needs to be reviewed around the real motor interface and operating point.
+Motor drawing/model, loaded speed, shaft/pilot/mounting, target output speed, continuous/peak load and envelope. Ratio can be evaluated.
 
-Useful information includes:
-
-- motor model or drawing
-- loaded operating speed
-- shaft diameter and usable length
-- locating pilot
-- mounting-hole pattern
-- target output speed
-- continuous and peak load
-- maximum transmission diameter and available assembly length
-
-The final reduction ratio does not need to be known before the first review.
-
-[Planetary Gearbox for an Existing Motor](custom-planetary-gearbox.md){ .md-button .md-button--primary }
-[Start Existing-Motor Review](mailto:luffy@siggear.com?subject=SigGear%20Engineering%20Inquiry%20-%20Existing%20Motor){ .md-button }
+[Planetary Gearbox for an Existing Motor](custom-planetary-gearbox.md) · [Start Existing-Motor Review](mailto:luffy@siggear.com?subject=SigGear%20Engineering%20Inquiry%20-%20Existing%20Motor)
 
 ## “Here Is Our Drawing / STEP / Sample.”
 
-A project can also start from a customer STEP model, mechanism drawing, installation envelope, marked-up sketch or physical sample.
+STEP/drawing/sample or sketch: review envelope, input/output interfaces, locating features, ratio/speed, bearings/loads, feedback/control and manufacturability.
 
-SigGear can review:
-
-- available diameter and axial length
-- motor-side interface
-- output shaft / flange
-- locating features
-- ratio and speed requirement
-- bearing / external-load arrangement
-- encoder, driver and communication requirements where applicable
-- manufacturability of the proposed transmission arrangement
-
-A simple mechanism drawing, STEP model or physical sample can be enough to begin identifying the missing engineering inputs.
-
-[Custom Gearbox From Drawing / STEP](custom-gearbox-from-drawing-cad.md){ .md-button .md-button--primary }
-[Start Drawing / STEP Review](mailto:luffy@siggear.com?subject=SigGear%20Engineering%20Inquiry%20-%20Drawing%20or%20STEP){ .md-button }
+[Custom Gearbox From Drawing / STEP](custom-gearbox-from-drawing-cad.md) · [Start Drawing / STEP Review](mailto:luffy@siggear.com?subject=SigGear%20Engineering%20Inquiry%20-%20Drawing%20or%20STEP)
 
 ## “Our Existing Gearbox Needs Replacement / Redesign.”
 
-If an existing transmission must be replaced because it is failing, discontinued or no longer fits the required ratio / output / interface, the review should start from the actual unit, interfaces and operating condition.
+Old unit/drawing, motor, speed, load/duty, failure photos, service hours/cycles, shaft/mounting and space.
 
-Useful inputs include:
-
-- old gearbox model / drawing
-- actual motor
-- operating speed
-- continuous and peak load
-- duty cycle
-- photos of failed components
-- approximate service hours / cycles
-- output shaft and mounting interface
-- available installation space
-- physical sample if available
-
-The objective is not to promise a “perfect replacement” from a photo. It is to identify **what must remain unchanged, what needs to change, and why the original unit no longer meets the project requirement** before evaluating a revised transmission.
-
-[Replacement Planetary Gearbox Review](replacement-planetary-gearhead.md){ .md-button .md-button--primary }
-[Start Replacement / Redesign Review](mailto:luffy@siggear.com?subject=SigGear%20Engineering%20Inquiry%20-%20Replacement%20Gearhead){ .md-button }
+[Replacement Planetary Gearbox Review](replacement-planetary-gearhead.md) · [Start Replacement / Redesign Review](mailto:luffy@siggear.com?subject=SigGear%20Engineering%20Inquiry%20-%20Replacement%20Gearhead)
 
 ## “We Need Prototypes First, Then Thousands in Production.”
 
-A custom project should be evaluated as a manufacturing program, not only as a sample request.
+**Requirement → Feasibility → Prototype → Test → Refinement → Design freeze → Pilot → Volume manufacturing.** Share prototype quantity, annual volume, target schedule and delivery requirements.
 
-A typical path can be:
-
-**Requirement / Existing Design**  
-→ **Feasibility Review**  
-→ **Prototype / Sample**  
-→ **Application Test**  
-→ **Design Refinement**  
-→ **Design Freeze**  
-→ **Pilot Preparation**  
-→ **Repeatable Volume Manufacturing**
-
-For production-oriented projects, useful commercial / manufacturing information includes:
-
-- prototype quantity
-- expected annual volume or forecast
-- target pilot timing
-- target production timing
-- critical inspection requirements
-- packaging / labeling requirements where relevant
-- expected batch / delivery plan
-
-SigGear works to support short production lead times for applicable volume programs after the configuration, quantity and production plan are confirmed. Actual lead time remains project-specific.
-
-[Prototype → Volume Production](prototype-to-production.md){ .md-button .md-button--primary }
-[Start Prototype-to-Volume Review](mailto:luffy@siggear.com?subject=SigGear%20Engineering%20Inquiry%20-%20Prototype%20to%20Production){ .md-button }
+[Prototype → Volume Production](prototype-to-production.md) · [Start Prototype-to-Volume Review](mailto:luffy@siggear.com?subject=SigGear%20Engineering%20Inquiry%20-%20Prototype%20to%20Production)
 
 ## Confidential / NDA Projects
 
-Many custom precision-transmission programs involve unreleased customer products, proprietary mechanisms and future production plans.
-
-SigGear does not publish confidential customer designs as marketing case studies.
-
-If an NDA is required before detailed drawings are shared, the first discussion can stay at the level of:
-
-- application category
-- target motion
-- envelope
-- torque / speed
-- production volume
-- confidentiality requirement
-
-Detailed STEP models, drawings and project files can be exchanged after the appropriate confidentiality process is agreed.
+Share non-sensitive application, motion, envelope, torque/speed and volume first. Agree confidentiality before exchanging detailed drawings.
 
 [Confidential Engineering & NDA](confidential-engineering.md).
 
 ## What SigGear Can Develop or Review
 
-Depending on engineering feasibility:
-
-- custom planetary gearboxes / gearheads
-- custom cycloidal reducers
-- robot joint modules
-- motor + gearbox assemblies
-- customer-motor integration
-- reduction ratio
-- input pinion / shaft
-- output shaft / flange
-- housing and mounting features
-- bearings and external-load arrangement
-- encoder / driver / cable / connector integration where applicable
-- prototype and production configuration
-
-Not every parameter can be changed independently, and a change to ratio, motor, size or load can affect other parts of the design.
+Planetary gearheads, cycloidal reducers, robot joints, motor + gearhead assemblies; review ratio, shafts, flanges, housing, mounting, bearings, feedback/control and cables subject to feasibility.
 
 ## Public Products Are Evidence, Not the Boundary
 
-SigGear publishes standard products because engineers need something real to inspect:
+Open published product references and engineering downloads; confidential customer projects are not displayed.
 
-- [8–42 mm Precision Planetary Gearboxes](../products/planetary-gearboxes/index.md)
-- [Planetary Robot Joint Actuators](../products/robot-joint-actuators/index.md)
-- [Cycloidal Robot Joint Modules](../products/cycloidal-joint-modules/index.md)
-- [Public Datasheets, 2D Drawings and STEP Files](../engineering-center/index.md)
-
-These public products demonstrate real engineering and manufacturing capability. They do **not** represent the full range of confidential customer-specific transmission work.
+[8–42 mm Precision Planetary Gearboxes](../products/planetary-gearboxes/index.md) · [Planetary Robot Joint Actuators](../products/robot-joint-actuators/index.md) · [Cycloidal Robot Joint Modules](../products/cycloidal-joint-modules/index.md) · [Public Datasheets, 2D Drawings and STEP Files](../engineering-center/index.md)
 
 ## Start With What You Already Have
 
-You can send:
+Email the motor, drawing, sketch, failed part, output target, joint concept, sample or forecast.
 
-- a motor
-- a drawing
-- a STEP model or drawing screenshot
-- a failed gearbox
-- a mechanism sketch
-- a torque / speed requirement
-- a robot joint concept
-- a prototype requirement
-- a production forecast
-
-**Luffy Wang**  
-International Sales / Sales Engineer, SigGear  
-[luffy@siggear.com](mailto:luffy@siggear.com)
-
-[**Start Custom Transmission Review**](mailto:luffy@siggear.com?subject=SigGear%20Engineering%20Inquiry){ .md-button .md-button--primary }
+[luffy@siggear.com](mailto:luffy@siggear.com) · [**Start Custom Transmission Review**](mailto:luffy@siggear.com?subject=SigGear%20Engineering%20Inquiry)
