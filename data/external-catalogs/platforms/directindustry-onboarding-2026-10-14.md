@@ -1,5 +1,7 @@
 # DirectIndustry — SigGear manufacturer onboarding and first 4-listing launch brief
 
+> **2026-12-01 update:** For current names, verified full-assembly references, approved images and platform publication checkpoints, use [the current external-platform handoff](external-platform-current-handoff-2026-12-01.md). The material below records the historical onboarding state; it is not the current import specification.
+
 **Prepared:** 2026-10-14 · **Status:** account enquiry / quote not yet submitted; ready for authorized operator to submit · **Scope:** 8–42 mm miniature precision planetary gearboxes
 
 ## Official entry and missing inputs
