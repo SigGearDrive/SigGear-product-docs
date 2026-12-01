@@ -56,6 +56,7 @@ Actual production lead time is project-specific and depends on customization sco
 A separate evidence page publishes reviewed real photographs from SigGear's machining, gear-processing, assembly and quality-inspection environment. These images are used as manufacturing evidence without turning them into unsupported product-performance claims.
 
 [View Manufacturing & Quality Evidence](manufacturing-and-quality-evidence.md){ .md-button .md-button--primary }
+[Certifications & Factory Verification](certifications.md){ .md-button }
 
 ## Engineering and Project Support
 
