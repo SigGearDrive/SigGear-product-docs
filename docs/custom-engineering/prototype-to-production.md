@@ -296,6 +296,7 @@ For customer programs that progress beyond prototype validation, the engineering
 Production capacity and lead time are project-specific, but SigGear's manufacturing role is intended to support the transition from custom engineering into repeat production rather than stopping at a one-off prototype.
 
 [Custom Manufacturing & Volume Production](custom-transmission-manufacturing.md){ .md-button .md-button--primary }
+[OEM Volume Manufacturing & Delivery](oem-volume-manufacturing-delivery.md){ .md-button }
 
 ## Existing Platforms Can Shorten the Development Path
 
