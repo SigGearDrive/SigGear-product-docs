@@ -1,16 +1,21 @@
 ---
-title: "Custom Gearbox & Precision Transmission Manufacturer | SigGear"
-description: "SigGear is a custom gearbox and precision transmission manufacturer for OEM projects. Start from an existing motor, customer drawing, existing gearbox replacement / redesign, robot joint requirement or prototype-to-volume production plan."
+title: "Precision Transmission Engineering & Manufacturing | SigGear"
+description: "SigGear develops and manufactures custom precision gears, gearheads and drive systems, from concept and prototype to OEM volume production. Access public engineering files and CAD."
 ---
 
-# SigGear | Custom Precision Transmission Manufacturing
+# SigGear | Precision Transmission Engineering & Manufacturing
+
+**SIGGEAR · SINCE 2008**
+
+**From Individual Gears to Complete Drive Systems.**  
+**From Your Concept to Volume Production.**
 
 <p class="siggear-home-contact">Engineering inquiries: <a href="mailto:luffy@siggear.com?subject=SigGear%20Engineering%20Inquiry"><strong>luffy@siggear.com</strong></a></p>
 
 [**Email Luffy Wang Directly**](mailto:luffy@siggear.com?subject=SigGear%20Engineering%20Inquiry){ .md-button .md-button--primary }
 
 
-**SigGear develops and manufactures custom compact transmission solutions for engineering teams that need more than a catalog product.**
+**SigGear is a custom precision transmission manufacturer, supporting engineering development, prototype validation and OEM volume production.**
 
 The standard products published on this site are **public reference platforms**. They show real transmission architectures, manufacturing scope, technical data and design-in resources that can be shared openly. They represent only the part of SigGear's work that can be published.
 
@@ -39,9 +44,10 @@ SigGear's core capability is therefore broader than the public catalog:
 | What you already have | Start here |
 | --- | --- |
 | **An idea or application, without a finished design** | [Concept & Application Review](custom-engineering/start-with-your-problem.md) |
-| **An existing motor** | [Custom Gearbox for an Existing Motor](custom-engineering/custom-planetary-gearbox.md) |
-| **A drawing / STEP model / physical sample** | [Custom Gearbox From Drawing / STEP](custom-engineering/custom-gearbox-from-drawing-cad.md) |
-| **An existing gearbox that needs replacement / redesign** | [Existing Gearbox Replacement & Redesign](custom-engineering/replacement-planetary-gearhead.md) |
+| **An existing motor** | [Motor & Gearhead Integration](custom-engineering/motor-gearbox-integration.md) |
+| **A drawing / STEP model** | [Build-to-Print Review](custom-engineering/custom-gearbox-from-drawing-cad.md) |
+| **A physical sample or existing gearbox that needs replacement / redesign** | [Sample Replacement & Redesign](custom-engineering/replacement-planetary-gearhead.md) |
+| **A special ratio, shaft, housing or performance target** | [Custom Planetary Gearhead Engineering](custom-engineering/custom-planetary-gearbox.md) |
 | **Prototype demand with future volume production** | [OEM Volume Manufacturing & Delivery](custom-engineering/oem-volume-manufacturing-delivery.md) |
 
 A project does not need to match a catalog model before SigGear can review it.
