@@ -37,7 +37,9 @@ description: "Download all 12 SigGear 8–42 mm planetary gearhead datasheet PDF
 
 ## If the Standard STEP Does Not Fit Your Project
 
-[Custom Engineering](../../custom-engineering/index.md) · [Motor Integration](../../custom-engineering/motor-gearbox-integration.md) · [Email luffy@siggear.com](mailto:luffy@siggear.com?subject=SigGear%20Engineering%20Inquiry%20-%20Product%20Inquiry)
+SigGear is a custom precision transmission manufacturer; these 12 gearheads are public engineering reference platforms, not the limit of our OEM manufacturing scope.
+
+[Official custom engineering website](https://www.siggear.com/custom-engineering/) · [Manufacturing evidence](../../company/source-backed-manufacturing-facts.md) · [Custom Engineering](../../custom-engineering/index.md) · [Motor Integration](../../custom-engineering/motor-gearbox-integration.md) · [Email luffy@siggear.com](mailto:luffy@siggear.com?subject=SigGear%20Engineering%20Inquiry%20-%20Product%20Inquiry)
 
 **Jump to model:** [8P](#8p-downloads) · [10P](#10p-downloads) · [12P](#12p-downloads) · [14P](#14p-downloads) · [16P](#16p-downloads) · [20P](#20p-downloads) · [22P](#22p-downloads) · [24P](#24p-downloads) · [28P](#28p-downloads) · [32P](#32p-downloads) · [36P](#36p-downloads) · [42P](#42p-downloads)
 
