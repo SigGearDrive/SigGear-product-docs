@@ -89,9 +89,11 @@ website_funnel_kpis:
       - candidate_design_in_pack_view
   inquiry_intent:
     events:
+      - email_click
       - engineering_brief_open_click
       - inquiry_page_view
       - engineering_brief_copy
+    interpretation: "Current direct email clicks are contact intent, not sent or received messages. Retired public form events remain historical; do not sum overlapping email event counts."
   high_intent:
     events:
       - engineering_brief_prepare_email
