@@ -5,11 +5,13 @@ description: Start a custom precision transmission project with a concept, drawi
 
 # Custom Precision Transmission Engineering
 
-Choose the starting point for your custom gearbox or drive project. Public products are reference platforms; the final configuration depends on engineering review.
+SigGear (Guangdong SigGear Drive Intelligent Technology Co., Ltd.) develops custom miniature precision gearheads, planetary gearboxes, precision gears, cycloidal reducers and integrated drives in Dongguan, China, from prototype testing to OEM volume manufacturing. Start with your concept, motor, drawing or sample; final configuration depends on engineering review.
 
 [**Planetary Gearhead PDF / 2D / STEP**](../engineering-resources/planetary-gearboxes/public-cad-release-v1.md){ .md-button .md-button--primary }
 [**Motor Datasheets**](../engineering-resources/motors/index.md){ .md-button }
 [**Robot Joint Files**](../engineering-resources/robot-joint-actuators/quick-downloads.md){ .md-button }
+
+[Official custom engineering website](https://www.siggear.com/custom-engineering/) · [Company manufacturing evidence](../company/source-backed-manufacturing-facts.md)
 
 ## Choose Your Starting Point
 
