@@ -47,6 +47,8 @@ SigGear's core work is not limited to selling catalog products. The company supp
 
 ## Manufacturing and Production Capability
 
+**3,400+** custom projects since 2008; **1,418+** prototype sets developed January 1–November 30, 2026; **380** employees, including **20** R&D and engineering personnel. [Company-reported statistics as of November 30, 2026](source-backed-manufacturing-facts.md#company-reported-manufacturing-statistics-november-2026).
+
 SigGear supports OEM / ODM transmission projects from engineering review and prototype development through design freeze, pilot preparation and repeatable production.
 
 The manufacturing capability includes precision machining, gear processing, assembly, inspection and testing activities. For applicable programs, production planning can also support repeat batch manufacturing and time-sensitive delivery requirements after the configuration and quantity are confirmed.
