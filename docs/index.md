@@ -24,9 +24,9 @@ A significant part of SigGear's engineering and manufacturing work is **customer
 SigGear's core capability is therefore broader than the public catalog:
 
 - [precision gears and transmission components](custom-engineering/custom-precision-gear-manufacturing.md)
-- custom planetary gearboxes and compact reducers
-- custom cycloidal transmissions and robot joint modules
-- motor + gearbox integration around a customer-selected motor
+- [custom planetary gearheads and compact reducers](custom-engineering/custom-planetary-gearbox.md)
+- [custom cycloidal transmissions](custom-engineering/custom-cycloidal-transmission.md) and [robot joint modules](custom-engineering/robot-joint-actuator-development.md)
+- [motor + gearhead integration](custom-engineering/motor-gearbox-integration.md) around a customer-selected motor
 - custom ratios, shafts, flanges, housings and mechanical interfaces
 - prototype development, testing and design refinement
 - repeatable volume manufacturing after configuration freeze

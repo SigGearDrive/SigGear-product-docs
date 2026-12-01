@@ -18,6 +18,8 @@ description: SigGear is a custom precision transmission manufacturer for OEM pro
 **Prefer standard engineering files first?** [Planetary Gearbox PDF / 2D / STEP](../engineering-resources/planetary-gearboxes/public-cad-release-v1.md) · [Motor PDFs](../engineering-resources/motors/index.md) · [Joint Module PDF / STEP](../engineering-resources/robot-joint-actuators/quick-downloads.md)
 
 
+**Supply scope:** [Individual precision gears](custom-precision-gear-manufacturing.md), [planetary gearheads](custom-planetary-gearbox.md), [cycloidal transmissions](custom-cycloidal-transmission.md), [motor + gearhead assemblies](motor-gearbox-integration.md) or [integrated joint / actuator development](robot-joint-actuator-development.md). Sensing and control integration are evaluated where applicable; final supply scope is agreed per project.
+
 ## The Public Catalog Is Only the Visible Part of SigGear
 
 SigGear's public planetary gearboxes, cycloidal reducers and robot joint actuators are important engineering references, but they are **not the full scope of the company's work**.
