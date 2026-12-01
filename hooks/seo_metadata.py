@@ -323,6 +323,7 @@ def _model_page_schema(page, config) -> dict | None:
         "robot_joint_actuator",
         "cycloidal_joint_module",
         "planetary_gearbox",
+        "hub_gear_motor",
     }:
         return None
 
@@ -433,6 +434,45 @@ def _planetary_series_schema(page, config) -> dict | None:
     return schema
 
 
+def _organization_schema(config) -> dict:
+    """One public company identity, available directly in generated HTML."""
+    return {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "@id": "https://www.siggear.com/#organization",
+        "name": "Guangdong SigGear Drive Intelligent Technology Co., Ltd.",
+        "alternateName": "SigGear",
+        "legalName": "Guangdong SigGear Drive Intelligent Technology Co., Ltd.",
+        "url": "https://www.siggear.com/",
+        "description": (
+            "SigGear develops and manufactures custom precision gears, planetary "
+            "gearheads, cycloidal reducers and integrated drive systems, from "
+            "concept and prototype to OEM volume manufacturing."
+        ),
+        "foundingDate": "2008",
+        "logo": _absolute(config, "assets/brand/siggear-official-wordmark-white-background.png"),
+        "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "Building A, Sunflower Smart Park, No. 18 Jinchuan 2nd Road, Xiegang Town",
+            "addressLocality": "Dongguan City",
+            "addressRegion": "Guangdong Province",
+            "postalCode": "523590",
+            "addressCountry": "CN",
+        },
+        "email": "luffy@siggear.com",
+        "contactPoint": {
+            "@type": "ContactPoint",
+            "contactType": "sales",
+            "email": "luffy@siggear.com",
+        },
+        "sameAs": [
+            "https://github.com/SigGearDrive",
+            "https://www.youtube.com/@siggeardrive",
+            "https://www.linkedin.com/company/siggear-gearbox/",
+        ],
+    }
+
+
 def _engineering_home_schema(page, config) -> dict | None:
     """Identify the engineering homepage and its actual company publisher."""
     if page.file.src_uri != "index.md":
@@ -500,6 +540,9 @@ def on_post_page(output: str, page, config, **kwargs) -> str:
     output = _restore_planetary_model_head(output, page, config)
 
     blocks = []
+    if page.file.src_uri in {"index.md", "company/about-siggear.md", "contact.md"}:
+        blocks.append(_json_script(_organization_schema(config), "organization"))
+
     engineering_home = _engineering_home_schema(page, config)
     if engineering_home:
         blocks.append(_json_script(engineering_home, "engineering-home"))

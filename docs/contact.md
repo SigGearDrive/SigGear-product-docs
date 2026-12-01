@@ -15,8 +15,10 @@ description: Contact Luffy Wang at luffy@siggear.com directly for SigGear engine
   <p class="siggear-contact-person"><strong>Luffy Wang</strong> · International Sales / Sales Engineer · SigGear</p>
 </div>
 
-**Company:** Guangdong SigGear Drive Intelligent Technology Co., Ltd.
+**Company:** Guangdong SigGear Drive Intelligent Technology Co., Ltd. (SigGear · established 2008)
+
+**Address:** Building A, Sunflower Smart Park, No. 18 Jinchuan 2nd Road, Xiegang Town, Dongguan City, Guangdong Province 523590, China.
 
 [Official SigGear Website](https://www.siggear.com/) · [Public Engineering Resources](engineering-center/index.md)
 
-[YouTube](https://www.youtube.com/@siggeardrive) · [Instagram](https://www.instagram.com/luffywan.robotics/)
+[Company YouTube](https://www.youtube.com/@siggeardrive) · [Company LinkedIn](https://www.linkedin.com/company/siggear-gearbox/) · [GitHub](https://github.com/SigGearDrive) · [Sales engineer Instagram](https://www.instagram.com/luffywan.robotics/)
