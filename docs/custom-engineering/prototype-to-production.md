@@ -1,39 +1,22 @@
 ---
-title: Custom Gearbox Prototype to Volume Production | OEM Manufacturing | SigGear
-description: Need 20 prototypes and later repeat production? SigGear supports custom gearbox and precision transmission projects from feasibility and prototype testing through design freeze, pilot preparation and volume manufacturing.
+title: "Gearbox Prototype to Production | SigGear"
+description: Follow the custom gearbox development workflow from feasibility and prototype validation to design freeze, pilot preparation and production release.
 ---
 
 # Custom Gearbox & Transmission: Prototype to Volume Production
 
-## “We Need 20 Prototypes and Later Thousands in Production. Can SigGear Review This?”
+A working prototype is not production approval. Each project progresses through configuration review, validation and agreed manufacturing milestones.
 
-**Yes.** SigGear reviews prototype quantity, expected annual volume, motor/mechanism, output targets, envelope and schedule for applicable custom gearbox and precision transmission programs. Prototype validation, design freeze, inspection definition and pilot preparation precede repeat production.
-
-**Public production evidence:** The official 2025 catalog describes sample development, small-batch verification, mass production and delivery. [Review source-backed manufacturing facts](../company/source-backed-manufacturing-facts.md).
-
-For production planning, share your prototype and pilot quantities, expected batch size, target launch date and any packaging or inspection requirements. SigGear reviews the controlled configuration, drawing revision, material and assembly requirements with the customer before a pilot or repeat manufacturing decision. A successful first sample alone is not production approval.
-
-[Discuss Prototype → Volume Project](mailto:luffy@siggear.com?subject=SigGear%20Engineering%20Inquiry%20-%20Prototype%20to%20Production){ .md-button .md-button--primary }
-
-**Project-specific boundary:** Company-wide evidence does not establish model-specific capacity, lead time, lifetime or inspection plans.
-
-[Send Your Drawing or Requirement](mailto:luffy@siggear.com?subject=Prototype%20to%20Production%20Transmission%20Project){ .md-button }
-
-## A Custom Transmission Project Is Not Finished When the First Sample Moves
-
-A working prototype is not production approval. Confirm the controlled configuration, drawings, operating conditions and inspection criteria before repeat manufacturing.
-
-## Start From the Transmission Architecture
-
-[Custom Planetary Gearbox Engineering](custom-planetary-gearbox.md) · [Custom Cycloidal Transmission Engineering](custom-cycloidal-transmission.md) · [Custom Robot Joint Actuator Development](robot-joint-actuator-development.md)
-
-**Manufacturing evidence:** [Gear Manufacturing, CMM & Inspection Capability](../company/manufacturing-equipment-inspection-capability.md) · [Source-Backed Manufacturing Facts](../company/source-backed-manufacturing-facts.md) · [Manufacturing & Quality Evidence](../company/manufacturing-and-quality-evidence.md)
+[**Sample Validation Workflow**](../engineering-center/sample-validation-workflow.md){ .md-button .md-button--primary }
+[**Design-In Checklist**](../engineering-center/design-in-checklist.md){ .md-button }
+[**Pilot Preparation Review**](../engineering-center/pilot-preparation-review.md){ .md-button }
+[**Production Release Review**](../engineering-center/production-release-review.md){ .md-button }
 
 ## Typical Development Path
 
-**Requirement → Feasibility → Architecture → Configuration → Prototype → Test → Iterate → Design Freeze → Pilot → Production Release**
+Requirement → Feasibility → Configuration → Prototype → Test → Iterate → Design Freeze → Pilot → Production Release.
 
-The path depends on project maturity. [Custom Gearbox From Drawing / STEP / Sample](custom-gearbox-from-drawing-cad.md).
+The path depends on project maturity. 
 
 ## Stage 1 — Idea, Drawing or Existing Mechanism
 
@@ -79,51 +62,14 @@ Confirm final configuration, controlled drawing or technical agreement, quantity
 
 [Open Production Release Review](../engineering-center/production-release-review.md){ .md-button .md-button--primary }
 
-## What Engineers Can Change During Development
-
-Depending on the platform and engineering feasibility, development may include review of:
-
-| Area | Examples |
-| --- | --- |
-| Transmission | planetary / cycloidal structure, ratio, stage count |
-| Motor | motor type, speed, power and mechanical interface |
-| Packaging | diameter, length, housing and installation envelope |
-| Input | shaft, pinion, pilot and mounting interface |
-| Output | shaft, flange, mounting pattern and locating features |
-| Bearing / load | radial, axial and overturning load arrangement |
-| Feedback | Hall / encoder configuration where supported |
-| Driver / control | integrated or external driver and supported control functions |
-| Connection | cable, connector and communication interface |
-| Operating target | torque, speed, backlash, duty cycle and thermal condition |
-
-Not every parameter can be changed independently, and not every requested change is feasible on every product platform.
-
 ## The Goal Is Repeatable Production, Not Only a Working Sample
 
-Confirm repeatable component manufacturing, assembly, inspection, production scheduling and delivery. Capacity and lead time remain project-specific.
+Confirm repeatable manufacturing, assembly, inspection, scheduling and delivery. Capacity, lead time and performance remain project-specific; short-duration measurements are not continuous ratings.
 
-[Custom Manufacturing & Volume Production](custom-transmission-manufacturing.md){ .md-button .md-button--primary }
-[OEM Volume Manufacturing & Delivery](oem-volume-manufacturing-delivery.md){ .md-button }
-
-## Existing Platforms Can Shorten the Development Path
-
-Public starting points: 8–42 mm planetary gearheads (including 32P), SG-6010C/6010D/8021 and CPM-80-25/100-25/78-39. Modify interfaces or evaluate a different configuration as required.
-
-[Open Custom Precision Transmission Engineering](index.md){ .md-button }
-[Open the Engineering Center](../engineering-center/index.md){ .md-button }
-
-## Confidentiality and Customer Designs
-
-Confidential customer CAD, mechanisms and production plans are not published. Use released reference products, manufacturing evidence and test data for public evaluation.
-
-## What SigGear Does Not Assume
-
-A prototype is not production approval; short-duration measurements are not continuous ratings; driver features are configuration-specific; public STEP is not a controlled drawing; customization, MOQ, pricing and application claims require confirmation.
+[Manufacturing & Quality Evidence](../company/manufacturing-and-quality-evidence.md) · [Source-Backed Manufacturing Facts](../company/source-backed-manufacturing-facts.md) · [OEM Volume Manufacturing & Delivery](oem-volume-manufacturing-delivery.md)
 
 ## Start From Where Your Project Is Today
 
-Send the current drawing, motor, mechanism or problem at concept, CAD, prototype, replacement, validation, design-in or pilot stage.
+Share your current design or sample, application, motor, target performance, prototype and pilot quantities, production forecast and schedule. [Choose Your Project](index.md) · [Confidential Engineering & NDA](confidential-engineering.md).
 
-[luffy@siggear.com](mailto:luffy@siggear.com)
-[Request Engineering Review](mailto:luffy@siggear.com?subject=SigGear%20Engineering%20Inquiry){ .md-button .md-button--primary }
-[Send Your Project](mailto:luffy@siggear.com?subject=Prototype%20to%20Production%20Transmission%20Project){ .md-button }
+[**Email luffy@siggear.com**](mailto:luffy@siggear.com?subject=Prototype%20to%20Production%20Transmission%20Project){ .md-button .md-button--primary }
