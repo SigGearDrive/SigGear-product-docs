@@ -5,7 +5,7 @@ description: "Open stage-specific online specifications and mechanical interface
 
 # Planetary Gearhead Engineering Resources
 
-## Online Specifications, Interfaces & Direct Files
+## 12 Models — Direct Datasheet / Drawing / STEP
 
 | Model | Datasheet PDF | Original 2D Drawing | Full Assembly STEP | Online Specifications / Interface |
 | --- | --- | --- | --- | --- |
@@ -38,6 +38,6 @@ description: "Open stage-specific online specifications and mechanical interface
 
 **Drawing and STEP scope:** Published 2D drawings use stage-dependent body length **L**. The Full Assembly STEP is an original public CAD reference, not an approved motor interface for every ratio or stage. Confirm the selected configuration and controlled production drawing before design freeze. [Full vs. simplified 4-stage STEP files](public-cad-release-v1.md#file-notes).
 
-## Integration and Design Review
+## Standard Reference or Custom Motor Match?
 
 [Motor & Gearhead Integration](../../custom-engineering/motor-gearbox-integration.md) · [Drawing / STEP Review](../../custom-engineering/custom-gearbox-from-drawing-cad.md) · [All 12 Model Specifications](../../products/planetary-gearboxes/8-42mm-planetary-gear-reducer.md) · [Manufacturing & Inspection Evidence](../../company/manufacturing-equipment-inspection-capability.md)
