@@ -122,4 +122,4 @@ The product pages below are useful for engineers who want to evaluate an existin
 
 ## Contact
 
-[luffy@siggear.com](mailto:luffy@siggear.com)
+[luffy@siggear.com](mailto:luffy@siggear.com) · [Official SigGear Website](https://www.siggear.com/)

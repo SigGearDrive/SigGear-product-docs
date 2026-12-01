@@ -17,4 +17,6 @@ description: Contact Luffy Wang at luffy@siggear.com directly for SigGear engine
 
 **Company:** Guangdong SigGear Drive Intelligent Technology Co., Ltd.
 
+[Official SigGear Website](https://www.siggear.com/) · [Public Engineering Resources](engineering-center/index.md)
+
 [YouTube](https://www.youtube.com/@siggeardrive) · [Instagram](https://www.instagram.com/luffywan.robotics/)
