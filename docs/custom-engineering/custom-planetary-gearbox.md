@@ -1,17 +1,19 @@
 ---
-title: Custom Planetary Gearbox for an Existing Motor | OEM Manufacturer | SigGear
-description: Need a custom planetary gearbox around an existing DC/BLDC motor? SigGear reviews motor speed, shaft, pilot, mounting, ratio, output torque, envelope and OEM production requirements.
+title: Custom Planetary Gearbox Engineering | Ratio, Shaft & Housing | SigGear
+description: Custom planetary gearhead engineering for special ratios, shafts, flanges, housings, compact envelopes and operating requirements. SigGear evaluates feasibility, prototypes and OEM manufacturing.
 ---
 
-# Custom Planetary Gearbox for an Existing Motor — OEM Engineering Review
+# Custom Planetary Gearbox Engineering — Special Requirements
 
 ## Quick Answer
 
-**Already have a motor?** SigGear can review a planetary gearbox around the motor you have already selected.
+**Need a planetary gearhead that does not fit a standard configuration?** SigGear can evaluate special ratios, output shafts, mounting interfaces, housing dimensions and operating requirements. Share the constraints and performance targets that matter most; feasibility depends on the specific configuration and application.
+
+If your main requirement is matching a gearhead to a selected motor, start with [Motor & Gearhead Integration](motor-gearbox-integration.md).
 
 SigGear is a **custom gearbox and precision transmission manufacturer** supporting OEM projects from engineering review and prototype development through repeatable production.
 
-For a useful first review, send the information already available for:
+For a useful first review, identify what must change and what must remain fixed. Include any available information on:
 
 1. **Motor model or drawing**
 2. **Loaded operating speed**
@@ -19,11 +21,12 @@ For a useful first review, send the information already available for:
 4. **Mounting-hole pattern and locating pilot**
 5. **Required output speed and continuous / peak load**
 6. **Maximum gearbox diameter and available assembly length**
+7. **Target backlash, duty cycle, lifetime, noise or environmental requirements, if known**
 
 You do **not** need to know the final reduction ratio before contacting SigGear. A preliminary ratio can be estimated from loaded motor speed divided by target output speed, then checked against published stage ratios, rated torque and the actual motor / gearbox interface.
 
 [Find a Published Gearbox](../selection-guides/planetary-gearhead-quick-selector.md){ .md-button .md-button--primary }
-[Send Motor for Engineering Review](mailto:luffy@siggear.com?subject=SigGear%20Engineering%20Inquiry%20-%20Existing%20Motor){ .md-button }
+[Discuss Special Requirements](mailto:luffy@siggear.com?subject=SigGear%20Engineering%20Inquiry%20-%20Special%20Requirements){ .md-button }
 [Replacing / Redesigning an Existing Gearbox?](replacement-planetary-gearhead.md){ .md-button }
 
 **Public manufacturing evidence:** SigGear publishes source-backed company-level evidence for gear hobbing, gear shaping, gear grinding, CNC machining, CMM, gear inspection, dynamometer and life-test resources. [Review equipment & inspection evidence](../company/manufacturing-equipment-inspection-capability.md).
