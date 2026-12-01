@@ -11,6 +11,14 @@ The standard planetary gearboxes, cycloidal reducers and robot joint actuators p
 
 Many customer-specific transmission products, mechanisms and production programs cannot be disclosed because they are protected by confidentiality agreements. SigGear therefore uses reviewed standard products, public engineering documents, real manufacturing evidence and released test records to show capabilities without exposing confidential customer designs.
 
+## Company Identity
+
+**Brand:** SigGear · **Established:** 2008
+
+**Address:** Building A, Sunflower Smart Park, No. 18 Jinchuan 2nd Road, Xiegang Town, Dongguan City, Guangdong Province 523590, China.
+
+[Official website](https://www.siggear.com/) · [GitHub](https://github.com/SigGearDrive) · [Company YouTube](https://www.youtube.com/@siggeardrive) · [Company LinkedIn](https://www.linkedin.com/company/siggear-gearbox/)
+
 ## Company Website and Technical Resources
 
 - [SigGear official commercial website](https://www.siggear.com/) — company profile and general product catalog.
