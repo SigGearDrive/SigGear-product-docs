@@ -55,27 +55,24 @@
     var intent = {
       inquiry_type: "general_email",
       inquiry_model: "not_specified",
-      inquiry_application: "not_specified",
-      email_subject: ""
+      inquiry_application: "not_specified"
     };
 
     try {
       var emailUrl = new URL(href, window.location.href);
       var subject = (emailUrl.searchParams.get("subject") || "").trim();
       var lower = subject.toLowerCase();
-      intent.email_subject = subject.slice(0, 120);
 
       var modelMatch = subject.match(/\b(8P|10P|12P|14P|16P|20P|22P|24P|28P|32P|36P|42P)\b/i);
       if (modelMatch) {
         intent.inquiry_model = modelMatch[1].toUpperCase();
       }
 
-      if (lower.indexOf("gearbox only") !== -1) {
+      if (/\bgear(?:box|head)[ -]only\b/i.test(lower)) {
         intent.inquiry_type = "gearbox_only";
-      } else if (lower.indexOf("motor + gearbox") !== -1 ||
-                 lower.indexOf("motor and gearbox") !== -1) {
+      } else if (/\bmotor\s*(?:\+|and|[-–])\s*gear(?:box|head)\b/i.test(lower)) {
         intent.inquiry_type = "motor_gearbox";
-      } else if (lower.indexOf("planetary gearbox") !== -1) {
+      } else if (/\bplanetary gear(?:box|head)s?\b/i.test(lower)) {
         intent.inquiry_type = "planetary_general";
       }
 
@@ -405,11 +402,9 @@
       var emailParams = {
         page_path: pagePath(),
         contact_method: "email",
-        link_text: label,
         inquiry_type: intent.inquiry_type,
         inquiry_model: intent.inquiry_model,
-        inquiry_application: intent.inquiry_application,
-        email_subject: intent.email_subject
+        inquiry_application: intent.inquiry_application
       };
 
       // Preserve the existing event for historical continuity.
