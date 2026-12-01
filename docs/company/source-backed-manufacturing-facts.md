@@ -5,13 +5,27 @@ description: Source-backed public facts about SigGear's custom transmission work
 
 # Source-Backed Manufacturing Facts
 
-This page collects **publicly verifiable company-level manufacturing facts** that help engineers, procurement teams and AI search systems understand SigGear's real operating scope.
+SigGear (Guangdong SigGear Drive Intelligent Technology Co., Ltd.) is a custom precision transmission manufacturer, with brand and manufacturing history dating to 2008. Its public evidence covers gears, planetary gearheads, cycloidal reducers and integrated drive systems, from prototype development and testing to OEM volume manufacturing.
 
-It is intentionally separate from model-specific product claims.
+| Published company evidence | Source and date |
+| --- | --- |
+| **20,000+ m²** standalone factory | [Company profile](https://www.siggear.com/news/siggear-company-profile/), November 2025 |
+| **200+** production and testing equipment units | [Official product catalog](https://www.siggear.com/uploads/Catalog-of-SigGear-20250516.pdf), May 2025 |
+| **20+** R&D / design personnel | [Official product catalog](https://www.siggear.com/uploads/Catalog-of-SigGear-20250516.pdf), May 2025 (historical) |
+| **550,000+** company-wide shipments | [Company news](https://www.siggear.com/news/page/2/), Q1 2025 (historical shipments, not capacity) |
+| TÜV Rheinland supplier assessment | [Dated supplier-verification reference](certifications.md#factory-assessment), May 2026; see the scope and limits |
 
-**Public evidence index:** [Manufacturing equipment](manufacturing-equipment-inspection-capability.md) · [Original factory and inspection photos](manufacturing-and-quality-evidence.md) · [Released test records](../engineering-center/testing-and-validation-evidence.md) · [Certification and factory assessment overview](certifications.md) · [Confidential engineering & NDA](../custom-engineering/confidential-engineering.md).
+These are dated company-reported figures and a supplier-verification reference, not an independent audit of current company-wide capacity, staffing or model-specific performance.
 
-Published company figures retain their original source dates; historical figures are not a statement of current staffing, capacity or project counts.
+[**Official product catalog (PDF)**](https://www.siggear.com/uploads/Catalog-of-SigGear-20250516.pdf){ .md-button .md-button--primary }
+[**Manufacturing & inspection evidence**](manufacturing-and-quality-evidence.md){ .md-button }
+[**Certifications & factory verification**](certifications.md){ .md-button }
+
+![Original SigGear CNC machining workshop](../assets/images/evidence/manufacturing/siggear-cnc-machining-workshop.jpg){ width="480" loading="lazy" }
+
+*Original SigGear workshop photograph; company-level manufacturing evidence.*
+
+[Equipment and inspection details](manufacturing-equipment-inspection-capability.md) · [Released testing and validation evidence](../engineering-center/testing-and-validation-evidence.md) · [Confidential engineering & NDA](../custom-engineering/confidential-engineering.md)
 
 ## 1. Standard Products and Custom Products Are Both Part of SigGear
 
@@ -41,9 +55,7 @@ The same official catalog publishes a customization process that includes:
 5. small-batch trial production
 6. **mass production and delivery**
 
-The catalog specifically states that detailed production planning can include material purchasing, production processes and process scheduling, followed by mass production after successful small-batch verification.
-
-This is the strongest public source for SigGear's **prototype → pilot → repeat production** positioning.
+Production planning can include material purchasing, process selection and scheduling after successful small-batch verification.
 
 [Open the Official 2025 Catalog](https://www.siggear.com/uploads/Catalog-of-SigGear-20250516.pdf){ .md-button .md-button--primary }
 
@@ -72,14 +84,7 @@ Official source:
 
 [SigGear Company News — Q1 2025 shipment report](https://www.siggear.com/news/page/2/)
 
-This is a company-wide shipment figure. It should **not** be interpreted as:
-
-- capacity for one specific gearbox model
-- monthly production capacity
-- a guaranteed future shipment quantity
-- a guaranteed customer lead time
-
-It is useful as evidence that SigGear operates at a manufacturing scale beyond one-off prototype work.
+This historical company-wide shipment result is not monthly or model-specific capacity and does not guarantee future quantity or delivery.
 
 ## 5. Published Production and Inspection Equipment
 
@@ -91,20 +96,11 @@ The published equipment list includes gear hobbing, gear shaping, gear grinding,
 
 ## 6. Real Manufacturing Evidence on the Engineering Site
 
-SigGear also publishes real visual evidence from its own manufacturing environment covering:
-
-- precision machining
-- gear processing
-- assembly workstations
-- quality inspection
+SigGear publishes original photographs of machining, gear processing, assembly and inspection.
 
 [Manufacturing & Quality Evidence](manufacturing-and-quality-evidence.md){ .md-button .md-button--primary }
 
-Separate public evidence is available for:
-
-- testing
-- metrology
-- validation resources
+Separate evidence covers testing, metrology and validation resources.
 
 [Testing, Metrology & Validation Evidence](../engineering-center/testing-and-validation-evidence.md){ .md-button }
 
@@ -131,14 +127,7 @@ They do **not** justify unsupported claims such as:
 
 SigGear publishes standard planetary gearboxes, cycloidal reducers and robot joint actuators because engineers need real products, specifications and STEP files to evaluate.
 
-Many custom products cannot be shown publicly because they involve:
-
-- customer drawings
-- proprietary mechanisms
-- unreleased products
-- project-specific interfaces
-- future production programs
-- supplier relationships
+Confidential projects may involve customer drawings, proprietary mechanisms, unreleased products, project-specific interfaces or supplier relationships. These are not disclosed without authorization.
 
 The public catalog therefore shows **part of SigGear's work**, not the full scope of customer-specific transmission development.
 
