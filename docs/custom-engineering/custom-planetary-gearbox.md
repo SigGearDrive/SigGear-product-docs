@@ -7,31 +7,23 @@ description: Custom planetary gearhead engineering for special ratios, shafts, f
 
 ## Quick Answer
 
-**Need a planetary gearhead that does not fit a standard configuration?** SigGear can evaluate special ratios, output shafts, mounting interfaces, housing dimensions and operating requirements. Share the constraints and performance targets that matter most; feasibility depends on the specific configuration and application.
+SigGear is a **custom gearbox and precision transmission manufacturer**. We evaluate special ratios, shafts, mounting interfaces, housing dimensions and operating requirements for prototypes and repeatable production.
 
-If your main requirement is matching a gearhead to a selected motor, start with [Motor & Gearhead Integration](motor-gearbox-integration.md).
+Share what must change or remain fixed, including any known:
 
-SigGear is a **custom gearbox and precision transmission manufacturer** supporting OEM projects from engineering review and prototype development through repeatable production.
+- motor model, loaded operating speed, shaft dimensions and mounting pattern
+- target output speed, continuous and peak torque, available installation space
+- backlash, duty cycle, noise, lifetime or environmental requirements
 
-For a useful first review, identify what must change and what must remain fixed. Include any available information on:
+The final reduction ratio is not required before contacting us. Estimate a preliminary ratio from loaded motor speed divided by target output speed, then check available stage ratios, rated torque and mechanical compatibility.
 
-1. **Motor model or drawing**
-2. **Loaded operating speed**
-3. **Motor shaft diameter and usable length**
-4. **Mounting-hole pattern and locating pilot**
-5. **Required output speed and continuous / peak load**
-6. **Maximum gearbox diameter and available assembly length**
-7. **Target backlash, duty cycle, lifetime, noise or environmental requirements, if known**
+[Discuss Special Requirements](mailto:luffy@siggear.com?subject=SigGear%20Engineering%20Inquiry%20-%20Special%20Requirements){ .md-button .md-button--primary }
+[Motor & Gearhead Integration](motor-gearbox-integration.md){ .md-button }
+[Find a Published Gearbox](../selection-guides/planetary-gearhead-quick-selector.md){ .md-button }
 
-You do **not** need to know the final reduction ratio before contacting SigGear. A preliminary ratio can be estimated from loaded motor speed divided by target output speed, then checked against published stage ratios, rated torque and the actual motor / gearbox interface.
+**Public manufacturing evidence:** [Equipment & inspection evidence](../company/manufacturing-equipment-inspection-capability.md) covers gear processing, CNC machining, CMM, gear inspection and performance testing.
 
-[Find a Published Gearbox](../selection-guides/planetary-gearhead-quick-selector.md){ .md-button .md-button--primary }
-[Discuss Special Requirements](mailto:luffy@siggear.com?subject=SigGear%20Engineering%20Inquiry%20-%20Special%20Requirements){ .md-button }
-[Replacing / Redesigning an Existing Gearbox?](replacement-planetary-gearhead.md){ .md-button }
-
-**Public manufacturing evidence:** SigGear publishes source-backed company-level evidence for gear hobbing, gear shaping, gear grinding, CNC machining, CMM, gear inspection, dynamometer and life-test resources. [Review equipment & inspection evidence](../company/manufacturing-equipment-inspection-capability.md).
-
-**Project-specific boundary:** the final ratio, torque capability, backlash, lifetime, test plan and delivery timing still require configuration-specific engineering confirmation.
+**Project-specific boundary:** ratio, torque, backlash, lifetime, test plan and delivery require configuration-specific engineering confirmation.
 
 ## Standard Series or Custom Engineering?
 
