@@ -24,16 +24,15 @@ description: Compare SG-6010C, SG-6010D and SG-8021 actuator sizes, torque and s
   <figure><a href="/SigGear-product-docs/products/robot-joint-actuators/sg6010hb/" aria-label="View SG-6010HB front image"><img src="/SigGear-product-docs/assets/images/products/robot-joint-actuators/sg6010hb/sg6010hb-front-reference.avif" width="500" height="500" alt="SG-6010HB compact planetary joint actuator front rendering" loading="lazy" decoding="async"></a><figcaption>SG-6010HB · Separate reference model · Owner-supplied rendering</figcaption></figure>
 </div>
 
-**These actuator models are public reference platforms, not the boundary of SigGear's robot-joint capability.** Customer-specific joint designs, interfaces and production programs may remain confidential. A project can start from a target joint envelope, torque / speed requirement, motor / encoder / driver architecture or customer drawing / STEP model.
+**Public reference models.** Custom joints: submit envelope, torque/speed, motor, feedback, driver or CAD for review. Confidential designs are not published.
 
 [**Custom Robot Joint Development**](../../custom-engineering/robot-joint-actuator-development.md){ .md-button .md-button--primary }
 [**Custom Manufacturing & Volume Production**](../../custom-engineering/custom-transmission-manufacturing.md){ .md-button }
 
-**Select a public model and download its engineering files.** Rated / peak torque values are different duty ratings.
+Rated torque and peak torque are different duty ratings.
 
 [**All 6 Robot Joint Datasheets, 2D & STEP**](../../engineering-resources/robot-joint-actuators/quick-downloads.md){ .md-button .md-button--primary }
 [**Supplier Evaluation Checklist**](../../selection-guides/robot-joint-supplier-evaluation.md){ .md-button }
 [**CAN / Encoder / Driver Guide**](../../selection-guides/robot-joint-can-encoder-driver-selection.md){ .md-button }
-
 
 <small>**Scope:** All Datasheets are public reference copies. Available 2D PDFs are engineering references, not manufacturing-controlled drawings. SG-8021 STEP represents the **driver-equipped** variant. Confirm drawing revision, interfaces and duty cycle before production. [Cycloidal joint modules](../cycloidal-joint-modules/index.md). [Separate SG-6010HB model](sg6010hb.md) is not part of the six-standard-model download matrix.</small>

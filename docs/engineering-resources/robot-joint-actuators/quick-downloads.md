@@ -29,7 +29,7 @@ description: Select six SigGear planetary and cycloidal robot joint modules by s
   <figure><a href="/SigGear-product-docs/products/cycloidal-joint-modules/cpm100-25/" aria-label="Open CPM-100-25 product details"><img src="/SigGear-product-docs/assets/images/products/cycloidal-joint-modules/cpm100-25/cpm100-25-no-driver-output-angle.webp" alt="CPM-100-25: standard no-driver reference image" loading="lazy" decoding="async"></a><figcaption><strong>CPM-100-25</strong> · Standard no-driver reference image</figcaption></figure>
 </div>
 
-**Select a model, compare rated torque and speed, then download PDF / 2D / STEP.** Six models · 6 Datasheets · 4 available 2D reference PDFs · 8 full-assembly STEP variants.
+**6 models · 6 datasheets · 4 available 2D reference PDFs · 8 full-assembly STEP variants.**
 
 [**How to Evaluate a Robot Joint Actuator Supplier**](../../selection-guides/robot-joint-supplier-evaluation.md){ .md-button .md-button--primary }
 [**Robot Joint Selection Guide**](../../selection-guides/robot-joint-actuator-selection-guide.md){ .md-button }
@@ -37,15 +37,14 @@ description: Select six SigGear planetary and cycloidal robot joint modules by s
 
 ## Need a Joint That Does Not Match These Six Models?
 
-The six public models are reference platforms, not the limit of SigGear's custom joint capability.
+Custom joints can start from your mechanism, envelope or CAD.
 
 [**Review My Mechanism / STEP**](mailto:luffy@siggear.com?subject=SigGear%20Engineering%20Inquiry%20-%20Drawing%20or%20STEP){ .md-button .md-button--primary }
 [**Custom Robot Joint Development**](../../custom-engineering/robot-joint-actuator-development.md){ .md-button }
 [**Encoder / Driver / Communication Review**](../../selection-guides/robot-joint-can-encoder-driver-selection.md){ .md-button }
 [**Prototype → Volume Production**](mailto:luffy@siggear.com?subject=SigGear%20Engineering%20Inquiry%20-%20Prototype%20to%20Production){ .md-button }
 
-**Manufacturing proof:** [Manufacturing & Quality Evidence](../../company/manufacturing-and-quality-evidence.md) · [Source-Backed Manufacturing Facts](../../company/source-backed-manufacturing-facts.md) · [Equipment & Inspection Capability](../../company/manufacturing-equipment-inspection-capability.md)
-
+**Manufacturing evidence:** [Manufacturing & Quality Evidence](../../company/manufacturing-and-quality-evidence.md) · [Source-Backed Manufacturing Facts](../../company/source-backed-manufacturing-facts.md) · [Equipment & Inspection Capability](../../company/manufacturing-equipment-inspection-capability.md)
 
 <details markdown="1">
 <summary>Additional simplified STEP downloads</summary>
