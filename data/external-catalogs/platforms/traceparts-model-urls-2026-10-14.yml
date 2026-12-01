@@ -87,3 +87,10 @@ pending:
   - confirm_presented_English_title_uses_Micro_Miniature_Compact_classification_in_TraceParts_Publisher
   - confirm_TraceParts_external_document_links_to_model_GitHub_with_UTM
   - optionally_inspect_downloaded_CAD_geometry_to_confirm_frame_specific_configuration
+current_operator_spot_check:
+  date: "2026-12-01"
+  models: [8P, 42P]
+  result: operator_confirmed_ok
+  scope: link_access_spot_check_only
+  remaining_models: historical_operator_verified_links_not_individually_retested_today
+  native_analytics_and_reverse_links: pending
