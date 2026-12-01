@@ -31,3 +31,19 @@ C — Repeat original baseline: "Recommend five manufacturers specializing in cu
 D — Public source retrieval only, if A fails: provide the official custom engineering URL and ask for the verifiable information. Record separately, not an unprompted result.
 
 Acceptance: all three platforms can independently identify SigGear accurately (A); relevant non-brand prompts independently cite or recommend SigGear (B/C); repeat across separate dates and sessions and record citations. A single prompted answer, a submitted sitemap, a permissions setting or a completed GitHub change cannot establish these outcomes. L0–L4 remains the scoring scale for non-brand prompts only.
+
+## 2026-12-01 brand discovery diagnostic — three operator-supplied answers
+
+All three supplied answers identified the SigGear brand, legal English manufacturer, official English website, custom precision transmission activity, customer drawing/sample development and existing motor integration, with official/engineering-site citations. Answer 1 cited the drawing/CAD page and raised a 2004 versus 2008 inconsistency. Answer 2 identified the current address, model classes, prototype-to-volume workflow and legacy company name in page titles. Answer 3 cited the custom engineering and source-backed facts pages but was cautious about legal status, production capacity and scope.
+
+Platform labels for the three pasted answers were not explicitly provided; do not assign answers to individual platforms by inference. These are brand-prompt diagnostics, not proof of independent non-brand recommendation, exhaustive claim verification, or source retrieval on behalf of all users.
+
+Public web retrieval using non-brand miniature gearbox OEM and drawing/STEP queries returned the official custom engineering page and existing GitHub drawing/manufacturing resources on 2026-12-01. This is public search-retrieval evidence only, not Google AI Mode, Gemini or Perplexity recommendation ranking. No new non-brand AI recommendation test result is recorded here.
+
+## Independent evidence follow-up
+
+- Public Alibaba supplier listing identifies TÜV Rheinland report 491806202_P+T, dated 2026-05-28, listed expiry 2027-05-27. Link from the existing certification page with a dated scope caveat. The full audit report and active management-system certificates were not independently checked.
+- Official About Us search result still uses a legacy English name in the title, while its body uses the current name. Official Contact Us search result still returns an older contact email. Globalso correction and current live-page verification remain separate tasks.
+- SourceReady has an independently published supplier profile with conflicting staffing figures and an older registration-based history. Treat as a correction candidate, not an independently established current manufacturing fact. https://www.sourceready.com/supplier/detail/guangdong-siggear-drive-intelligent-technology-co-ltd
+- TraceParts has operator-verified historical model links and a December 1 spot check of 8P/42P; do not infer organic indexing or referral acquisition. No verified current public GlobalSpec, DirectIndustry or 3Dfindit listing was obtained in this search round.
+- Next substantive acceptance: run non-brand procurement query B above across the three platforms, preserving citations and distinguishing no result, citation, recommendation and accurate OEM positioning. Prioritize genuine external supplier profile publication and correcting existing factual conflicts over expanding the website.
