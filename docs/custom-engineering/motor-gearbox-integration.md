@@ -9,7 +9,7 @@ description: Match a SigGear 8–42 mm planetary gearbox to an existing BLDC, DC
 
 [**Download all 12 Gearbox Datasheets / 2D / STEP**](../engineering-resources/planetary-gearboxes/public-cad-release-v1.md){ .md-button .md-button--primary }
 [**Motor Datasheet PDFs**](../engineering-resources/motors/index.md){ .md-button }
-[**Request Existing-Motor Review**](../request-cad-sample-quote.md?start=existing_motor&path=gearbox_only){ .md-button }
+[**Email Us for Existing-Motor Review**](mailto:luffy@siggear.com?subject=SigGear%20Engineering%20Inquiry%20-%20Existing%20Motor){ .md-button }
 
 ## Direct Model Files — Datasheet PDF / 2D / Full STEP
 
