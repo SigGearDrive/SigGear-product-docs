@@ -5,7 +5,7 @@ description: Find SigGear 8P–42P precision planetary gearhead models, plus rob
 
 # SigGear Product Model Index
 
-Use this page to locate the canonical public page for a SigGear product model or published series. Specifications must be read from the linked canonical page and confirmed for the quoted configuration.
+Choose a model for its canonical specifications and released files; confirm the ordered configuration.
 
 ## Robot Joint Actuators
 
@@ -26,7 +26,7 @@ Use this page to locate the canonical public page for a SigGear product model or
 
 ## 8P–42P Precision Planetary Gearheads (8–42 mm)
 
-The 12 published frame sizes cover **Micro (8–16 mm)**, **Miniature (20–32 mm)** and **Compact (36–42 mm)** precision planetary gearheads. Model pages give direct Datasheet PDF, original 2D drawing and full STEP links, plus stage/ratio tables. Confirm configuration-dependent length and motor interface.
+**12 models:** Micro (8–16 mm), Miniature (20–32 mm), Compact (36–42 mm). Model pages: PDF, original 2D, full STEP and stage/ratio tables; confirm length and motor interface.
 
 | Model | Public page |
 | --- | --- |

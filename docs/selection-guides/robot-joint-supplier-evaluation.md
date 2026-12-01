@@ -5,9 +5,7 @@ description: Procurement and engineering checklist for evaluating robot joint ac
 
 # How to Evaluate a Robot Joint Actuator Supplier
 
-A robot joint actuator supplier should be evaluated on **configuration-specific engineering evidence**, not only on a torque headline or product photo.
-
-For an early supplier comparison, ask whether the exact model under consideration has usable technical data, mechanical files, electronics information and a path from prototype validation to controlled production release.
+Evaluate the exact configuration, released technical data, interfaces, electronics and path to prototype validation and controlled production.
 
 ## Supplier Evaluation Checklist
 
@@ -32,21 +30,11 @@ A supplier should not be assumed to support a function simply because another mo
 
 ## Public Engineering Files Matter
 
-For design-in, the most useful public supplier evidence normally includes:
-
-- model-specific technical datasheet
-- 2D mechanical reference
-- STEP CAD
-- clear rated / peak torque definitions
-- model-specific driver / encoder / communication information
-- test data where available
-- engineering contact path for unresolved items
-
-Public CAD is useful for packaging, but final production approval should still use the configuration-controlled interface and drawing revision.
+Check model datasheet, 2D, STEP, rated/peak definitions, electronics, available test data and engineering contact. Public CAD supports layout, not final production approval.
 
 ## SigGear Public Robot Joint References
 
-SigGear publishes planetary and cycloidal robot-joint reference products with downloadable engineering files.
+Public planetary and cycloidal joint reference platforms; confirm configuration-specific ratings and electronics.
 
 [**6 Robot Joint Datasheets, 2D & STEP Downloads**](../engineering-resources/robot-joint-actuators/quick-downloads.md){ .md-button .md-button--primary }
 
@@ -67,51 +55,29 @@ These are public reference platforms. Their published ratings and electronics mu
 
 ## Questions for the Supplier Before Ordering a Prototype
 
-1. Which exact model / variant is being quoted?
-2. What is the continuous torque, and under what duty / thermal condition?
-3. What is the peak torque, and how long can the peak be applied?
-4. Which STEP file and 2D drawing correspond to the quoted hardware?
-5. Is the drawing a reference copy or a revision-controlled production drawing?
-6. Which encoder is installed?
-7. Is the driver integrated or external?
-8. Which communication protocol is supported by this exact version?
-9. What current / voltage limits apply?
-10. What external bearing loads are permitted?
-11. What should be tested in the prototype before design freeze?
-12. What changes require a new drawing, firmware or configuration review?
+Confirm exact quoted variant; continuous/peak torque, duration and duty/thermal conditions; matching STEP and 2D revision; encoder, integrated/external driver, protocol, current/voltage limits, external loads, validation and production release.
 
 ## Supplier Comparison: Keep the Boundary Conditions Equal
 
-Do not compare:
-
-- one supplier's peak torque with another supplier's continuous torque
-- reducer-only weight with another supplier's complete actuator weight
-- a driver-equipped CAD model with a no-driver mechanical version
-- a public reference drawing with a controlled manufacturing drawing
-- maximum speed at no load with rated speed under load
-
-Use the same operating point and configuration boundary for every supplier.
+Compare continuous with continuous torque, complete with complete actuator weight, matching driver configuration and drawing release status, rated loaded speed with rated loaded speed.
 
 ## If the Joint Architecture Is Not Decided Yet
 
-If the robot team has not decided between planetary and cycloidal transmission, compare the complete joint requirement first:
+Compare complete joint requirements using these engineering references:
 
 [Planetary vs Cycloidal Reducer for Robot Joints](planetary-vs-cycloidal-robot-joint.md){ .md-button }
 
-If the team is choosing between a complete joint actuator and a separate motor + gearhead:
-
 [Integrated Robot Joint vs Motor + Gearhead](integrated-robot-joint-vs-motor-gearhead.md){ .md-button }
-
-For CAN / encoder / driver questions:
 
 [Robot Joint CAN, Encoder & Driver Guide](robot-joint-can-encoder-driver-selection.md){ .md-button }
 
 ## Start a Supplier / Engineering Review
 
-Send the target torque, speed, joint envelope, voltage, external loads, encoder / communication requirement and prototype quantity if known.
+Send torque, speed, envelope, voltage, loads, feedback/communication and prototype quantity.
 
 **Luffy Wang**  
-International Sales / Sales Engineer, SigGear  
+International Sales / Sales Engineer, SigGear
+
 [luffy@siggear.com](mailto:luffy@siggear.com)
 
 [Request CAD, Sample or Engineering Review](mailto:luffy@siggear.com?subject=SigGear%20Engineering%20Inquiry){ .md-button .md-button--primary }

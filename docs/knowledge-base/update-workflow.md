@@ -1,6 +1,6 @@
 # SigGear Knowledge Base Update and Review Workflow
 
-Use this workflow for new models, specification changes, new application pages, corrected claims and documentation maintenance.
+Workflow for new models, corrections, application pages and documentation.
 
 ## Content Status
 
@@ -39,29 +39,13 @@ One person may perform more than one role, but technical review must be explicit
 
 ## New Product Page Minimum Content
 
-A new model page should include:
-
-- Exact model name and product type
-- Product overview without unsupported superlatives
-- Included and optional configuration boundaries
-- Key specifications with units
-- Rated and peak conditions where applicable
-- Mechanical, electrical, encoder, driver and communication sections as applicable
-- External-load and thermal limitations where supported
-- Product images with descriptive alternative text
-- Application guidance
-- Inquiry information and links to related pages
-
-Missing data must be omitted or clearly marked as requiring confirmation. Do not estimate it from a similar model.
+Exact model/type → released downloads → approved real photos or clearly labeled CAD references → core specifications with units → rated/peak and configuration boundaries → applicable mechanical/electrical/feedback/load/thermal data → application and email. Missing values remain omitted or marked for confirmation; never infer from another model.
 
 ## Search and Retrieval Checklist
 
-- Use the official model number in the H1 heading and body.
-- Include common product-family and application terms naturally.
-- Link the model from the [product model index](product-model-index.md).
-- Add the page to `mkdocs.yml` navigation.
-- Link to related product, application and selection pages.
-- Avoid duplicate pages targeting the same model and intent.
+Official model number in H1/body; natural family/application terms; link model index, navigation, related products, applications and selection guides. Avoid duplicate model/intent pages.
+
+[product model index](product-model-index.md)
 
 ## Required Checks
 
@@ -82,4 +66,3 @@ For a safety-relevant, materially misleading or confidential disclosure:
 2. Record the reason and affected pages.
 3. Complete technical review before adding a replacement claim.
 4. Check cached summaries and other pages for the same statement.
-

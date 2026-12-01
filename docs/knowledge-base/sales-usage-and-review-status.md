@@ -1,12 +1,10 @@
 # SigGear Sales Usage and Technical Review Status
 
-This page defines how the current public product data may be used in customer communication. It helps sales staff, distributors and AI assistants avoid wrong parameters, unsupported compatibility claims and overpromising.
+Public sales-claim and engineering-review boundaries.
 
 ## Current Review State
 
-All current product records have a complete inventory of the claims on their canonical public pages. The records are suitable for public product summaries and preliminary selection within the boundaries below.
-
-Controlled drawing numbers, test-report identifiers, internal approval records and reviewer identities are not stored in this public repository. Their absence here does not mean that no source exists. Final selection and quotation still require reconciliation with the current controlled source and ordered configuration.
+Public records inventory canonical claims for preliminary selection, not final approval. Controlled drawings, tests, approvals and reviewer identities remain private; confirm the controlled source and ordered configuration before quotation.
 
 ## Product Review Matrix
 

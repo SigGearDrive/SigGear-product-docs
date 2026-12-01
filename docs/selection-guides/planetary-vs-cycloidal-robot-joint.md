@@ -5,9 +5,11 @@ description: Compare planetary and cycloidal reducer architectures for robot joi
 
 # Planetary vs Cycloidal Reducer for Robot Joints
 
-There is no universal rule that makes a planetary or cycloidal reducer the better choice for every robot joint. The correct architecture depends on the complete joint requirement: torque, speed, ratio, size, external loads, backlash target, thermal condition, backdrivability, motor selection, encoder / driver architecture and prototype constraints.
+Compare the actual torque-speed cycle, ratio, envelope, loads, backlash, thermal conditions, backdrivability, motor/control and prototype constraints. Neither architecture is universally better.
 
-SigGear publishes both [planetary robot joint actuators](../products/robot-joint-actuators/index.md) and [cycloidal joint modules](../products/cycloidal-joint-modules/index.md). The comparison below is an engineering screening guide, not a substitute for configuration-specific validation.
+[planetary robot joint actuators](../products/robot-joint-actuators/index.md)
+
+[cycloidal joint modules](../products/cycloidal-joint-modules/index.md)
 
 ## Quick Comparison
 
@@ -27,30 +29,15 @@ Do not select a transmission architecture from one row alone.
 
 ## When a Planetary Solution Is Worth Evaluating
 
-A planetary solution may be a practical starting point when the project needs:
-
-- a coaxial compact transmission
-- a wide choice of frame sizes and ratios
-- a gearbox-only solution for an existing motor
-- a motor + gearhead assembly
-- an integrated actuator based on a planetary transmission
-- a small-diameter transmission for hands, grippers, instruments or compact axes
-
-SigGear publishes 8P through 42P planetary gearhead platforms and separate planetary robot-joint actuator references.
+Coaxial compact design, broad ratio/frame options, existing motor, gearhead-only or integrated assembly, small hands/grippers and auxiliary axes. SigGear public references: 8P–42P and planetary joint actuators.
 
 [Browse 8–42 mm Planetary Gearheads](../products/planetary-gearboxes/8-42mm-planetary-gear-reducer.md){ .md-button .md-button--primary }
+
 [Browse Planetary Robot Joint Actuators](../products/robot-joint-actuators/index.md){ .md-button }
 
 ## When a Cycloidal Solution Is Worth Evaluating
 
-A cycloidal solution may be worth evaluating when the project architecture favors:
-
-- high reduction in a compact joint arrangement
-- a dedicated joint-module structure
-- a different load path from a conventional multi-stage planetary gearbox
-- a robot-joint package where the reducer, bearings, motor and electronics are reviewed together
-
-SigGear currently publishes CPM-78-39, CPM-80-25 and CPM-100-25 as cycloidal joint-module references. Their specifications belong to the listed configurations only.
+Compact high reduction, joint-specific load path, integrated bearings/motor/electronics. CPM-78-39, CPM-80-25 and CPM-100-25 ratings apply to their listed configurations.
 
 [Browse Cycloidal Joint Modules](../products/cycloidal-joint-modules/index.md){ .md-button .md-button--primary }
 
@@ -58,35 +45,35 @@ SigGear currently publishes CPM-78-39, CPM-80-25 and CPM-100-25 as cycloidal joi
 
 ### 1. Continuous and Peak Torque
 
-Define continuous torque, peak torque, peak duration and repetition. Do not compare one supplier's continuous rating with another supplier's short-duration peak value.
+Compare continuous torque, peak torque, duration and repetition under equivalent duty.
 
 ### 2. Output Speed
 
-Confirm rated and maximum output speed at the required torque. Maximum torque and maximum speed may not be available at the same operating point.
+Confirm rated/maximum speed at required torque; maximum torque and speed may not coincide.
 
 ### 3. Installation Envelope
 
-Compare the complete installed diameter, thickness, motor length, output interface, connectors, driver space and cable bend radius.
+Compare installed diameter, thickness, motor length, output, connectors, driver and cable bend radius.
 
 ### 4. External Loads
 
-A robot joint can apply radial, axial and overturning loads in addition to output torque. Check the complete bearing and housing arrangement rather than only the reducer torque rating.
+Check radial, axial and overturning loads against the bearing/housing arrangement.
 
 ### 5. Backlash, Accuracy and Repeatability
 
-These are different specifications. Use the exact published or confirmed value for the selected configuration and test method.
+Different specifications: use exact configuration and test-method values.
 
 ### 6. Backdrivability and Holding Behavior
 
-Backdrivability depends on ratio, friction, preload, motor cogging, brake state, lubrication and the complete mechanism. It should be tested in the actual or representative joint.
+Depends on ratio, friction, preload, cogging, brake, lubrication and mechanism; test the actual joint.
 
 ### 7. Thermal and Duty Cycle
 
-Define continuous motion, holding time, peak events, rest time, ambient temperature and cooling path. Joint packaging can strongly affect thermal behavior.
+Specify motion/hold/peak/rest cycles, ambient temperature and cooling path.
 
 ### 8. Encoder, Driver and Communication
 
-Confirm whether the project requires motor commutation feedback, output position feedback, integrated driver, external driver, CAN, RS485, EtherCAT or another interface. These functions are model- and configuration-specific.
+Confirm motor/output feedback, integrated/external driver and CAN/RS485/EtherCAT for the selected hardware.
 
 ## SigGear Public Reference Platforms
 
@@ -100,23 +87,12 @@ Public PDF datasheets, available 2D references and STEP files for the standard j
 
 ## What to Send for an Architecture Review
 
-Provide the information already available:
-
-1. robot type and joint position
-2. continuous torque
-3. peak torque and peak duration
-4. rated and maximum output speed
-5. maximum diameter and thickness
-6. radial / axial / overturning loads if known
-7. voltage and controller current limits
-8. encoder and communication requirement
-9. brake or power-off requirement
-10. prototype quantity and expected production volume
-
-If several items are still unknown, send the mechanism, CAD screenshot or joint concept first.
-
-[Robot Joint Actuator Selection Guide](robot-joint-actuator-selection-guide.md){ .md-button }
-[Custom Robot Joint Development](../custom-engineering/robot-joint-actuator-development.md){ .md-button }
-[Request Engineering Review](mailto:luffy@siggear.com?subject=SigGear%20Engineering%20Inquiry){ .md-button .md-button--primary }
+Send robot/joint, continuous/peak torque and duration, rated/max speed, diameter/thickness, external loads, voltage/current limits, feedback/communication, brake/power-off needs and prototype/volume quantities. CAD or concept is sufficient to start.
 
 **Contact:** Luffy Wang · International Sales / Sales Engineer, SigGear · luffy@siggear.com
+
+[Robot Joint Actuator Selection Guide](robot-joint-actuator-selection-guide.md){ .md-button }
+
+[Custom Robot Joint Development](../custom-engineering/robot-joint-actuator-development.md){ .md-button }
+
+[Request Engineering Review](mailto:luffy@siggear.com?subject=SigGear%20Engineering%20Inquiry){ .md-button .md-button--primary }
