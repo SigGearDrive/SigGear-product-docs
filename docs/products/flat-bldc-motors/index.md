@@ -5,16 +5,16 @@ description: Explore SigGear flat BLDC motor and integrated joint-drive families
 
 # Flat BLDC Motors and Joint Drives
 
+[**Joint Module PDF / 2D / STEP**](../../engineering-resources/robot-joint-actuators/quick-downloads.md){ .md-button .md-button--primary }
+[**Motor Datasheet PDFs**](../../engineering-resources/motors/index.md){ .md-button }
+
+![SG-6010HB compact planetary joint actuator, owner-supplied CAD rendering](../../assets/images/products/robot-joint-actuators/sg6010hb/sg6010hb-front-reference.avif){ width="320" loading="lazy" }
+
+*Integrated joint reference: SG-6010HB CAD rendering, not a standalone motor photo.*
+
 ## Product Overview
 
-SigGear supplies flat motor and integrated joint-drive solutions for robots, exoskeletons and compact automation systems.
-
-The standard flat joint-drive families are distinguished by their transmission structure:
-
-- **SigGear-Horse:** planetary transmission core
-- **SigGear-Tiger:** cycloidal-pinwheel transmission core
-
-These products are intended for applications that require a short axial package and integrated mechanical and electrical functions. Final motor, reducer, driver, encoder and communication configurations are confirmed for the selected model and quotation.
+Compact flat BLDC and integrated joint-drive solutions: SigGear-Horse (planetary), SigGear-Tiger (cycloidal pinwheel). Confirm motor, reducer, driver, encoder and communication for the ordered model.
 
 ## Standard Product Families
 
@@ -25,53 +25,25 @@ These products are intended for applications that require a short axial package 
 
 ## Typical Applications
 
-- Humanoid robot joints
-- Exoskeleton joints
-- Quadruped robot joints
-- Robotic arms
-- Rehabilitation equipment
-- Compact rotary axes
-- Research and education platforms
+Humanoids, exoskeletons, quadrupeds, robot arms, rehabilitation, compact rotary axes and research platforms.
 
 ## Integration Options
 
-Depending on the selected model and project requirements, available configurations may include:
-
-- Motor and transmission assembly
-- Integrated driver
-- Magnetic encoder
-- CAN communication
-- RS485 or other project-specific communication interfaces
-- Custom cables and connectors
-- Custom mounting and output interfaces
-- Customer branding and labeling
-
-Driver, encoder, protocol and closed-loop-control functions must be confirmed in the quotation and technical agreement. They must not be assumed from the product-family name alone.
+Motor/transmission, driver, magnetic encoder, CAN/RS485 or other communication, cables, connectors, mounting/output interfaces and branding subject to review. Driver, encoder, protocol and closed-loop functions must be confirmed in quotation/technical agreement.
 
 ## Selection Information Required
 
-Please provide:
-
-- Application and joint position
-- Required continuous and peak torque
-- Required output speed and motion cycle
-- Operating voltage
-- Maximum outer diameter and thickness
-- Weight target
-- Radial and axial load conditions
-- Driver and encoder requirements
-- Communication interface
-- Prototype quantity and estimated annual volume
+Application/joint, continuous/peak torque, speed/cycle, voltage, diameter/thickness, weight, radial/axial loads, driver/encoder, communication, prototype and annual volume.
 
 ## Motor and Transmission Integration
 
-For projects that start from a motor, target output motion or installation envelope rather than a fixed joint-drive model, use the motor + gearbox integration path.
+Start from motor, target motion or envelope.
 
 [Motor + Gearbox Integration Engineering](../../custom-engineering/motor-gearbox-integration.md){ .md-button .md-button--primary }
 
 ## Custom Robot Joint Development
 
-For robotics teams whose torque, speed, size, motor, encoder, driver or mounting requirements do not match an existing joint-drive model, use the custom robot joint development path.
+Review custom torque, speed, size, motor, control and mounting requirements.
 
 [Custom Robot Joint & Compact Actuator Development](../../custom-engineering/robot-joint-actuator-development.md){ .md-button .md-button--primary }
 
@@ -85,7 +57,7 @@ For robotics teams whose torque, speed, size, motor, encoder, driver or mounting
 
 ## Engineering Documents
 
-STEP models, detailed drawings, interface documents, noise-test records and service-life information are supplied after model selection and application review.
+Configuration-specific STEP, drawings, interfaces, noise and life records require model selection and review.
 
 ## Contact SigGear
 
