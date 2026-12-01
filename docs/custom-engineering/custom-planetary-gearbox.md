@@ -1,5 +1,5 @@
 ---
-title: Custom Planetary Gearbox Engineering | Ratio, Shaft & Housing | SigGear
+title: "Custom Planetary Gearhead Engineering | SigGear"
 description: Custom planetary gearhead engineering for special ratios, shafts, flanges, housings, compact envelopes and operating requirements. SigGear evaluates feasibility, prototypes and OEM manufacturing.
 ---
 
