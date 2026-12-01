@@ -1,5 +1,5 @@
 ---
-title: Planetary Gearbox for Existing Motor | Motor + Gearbox Matching | SigGear
+title: "Custom Gearbox for Existing Motors | SigGear"
 description: Match a SigGear 8–42 mm planetary gearbox to an existing BLDC, DC, stepper or servo motor. Direct 12-model Datasheet PDF, 2D and full STEP downloads, motor files and an OEM review path.
 ---
 
