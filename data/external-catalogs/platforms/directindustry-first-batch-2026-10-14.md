@@ -1,5 +1,7 @@
 # DirectIndustry first-batch publication copy — SigGear planetary gearboxes
 
+> **2026-12-01 update:** For current names, verified full-assembly references, approved images and platform publication checkpoints, use [the current external-platform handoff](external-platform-current-handoff-2026-12-01.md). The material below records the historical onboarding state; it is not the current import specification.
+
 **Version:** 2026-10-14 · **Status:** ready for DirectIndustry editorial/account-review, not published on DirectIndustry · **Authoritative data:** `data/products/{model}-planetary-gearbox.yml` and existing SigGear docs
 
 ## Selection and terminology
