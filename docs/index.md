@@ -18,6 +18,7 @@ A significant part of SigGear's engineering and manufacturing work is **customer
 
 SigGear's core capability is therefore broader than the public catalog:
 
+- precision gears and transmission components
 - custom planetary gearboxes and compact reducers
 - custom cycloidal transmissions and robot joint modules
 - motor + gearbox integration around a customer-selected motor
@@ -37,6 +38,7 @@ SigGear's core capability is therefore broader than the public catalog:
 
 | What you already have | Start here |
 | --- | --- |
+| **An idea or application, without a finished design** | [Concept & Application Review](custom-engineering/start-with-your-problem.md) |
 | **An existing motor** | [Custom Gearbox for an Existing Motor](custom-engineering/custom-planetary-gearbox.md) |
 | **A drawing / STEP model / physical sample** | [Custom Gearbox From Drawing / STEP](custom-engineering/custom-gearbox-from-drawing-cad.md) |
 | **An existing gearbox that needs replacement / redesign** | [Existing Gearbox Replacement & Redesign](custom-engineering/replacement-planetary-gearhead.md) |
@@ -45,6 +47,9 @@ SigGear's core capability is therefore broader than the public catalog:
 A project does not need to match a catalog model before SigGear can review it.
 [**Manufacturing & Quality Evidence**](company/manufacturing-and-quality-evidence.md){ .md-button }
 [**Prototype → Production**](custom-engineering/prototype-to-production.md){ .md-button }
+[**Confidential Engineering & NDA**](custom-engineering/confidential-engineering.md){ .md-button }
+
+Engineering evidence: [Equipment & Inspection](company/manufacturing-equipment-inspection-capability.md) · [Testing & Validation](engineering-center/testing-and-validation-evidence.md).
 
 ## Standard Products Are Public Engineering References
 

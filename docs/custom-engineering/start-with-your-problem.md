@@ -144,6 +144,8 @@ If an NDA is required before detailed drawings are shared, the first discussion 
 
 Detailed STEP models, drawings and project files can be exchanged after the appropriate confidentiality process is agreed.
 
+[Confidential Engineering & NDA](confidential-engineering.md).
+
 ## What SigGear Can Develop or Review
 
 Depending on engineering feasibility:
