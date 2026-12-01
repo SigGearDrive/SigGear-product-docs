@@ -1,11 +1,11 @@
 ---
-title: "8–42 mm Precision Planetary Gearheads | 12 Models & CAD | SigGear"
-description: "SigGear supplies 12 precision planetary gearhead sizes (miniature planetary gearboxes), Ø8–42 mm. Compare stage-dependent ratios, rated torque and direct PDF, 2D and STEP CAD."
+title: "8–42 mm Planetary Gearhead Ratio & Torque Table | SigGear"
+description: "Compare 12 planetary gearhead sizes by stage-dependent reduction ratio and rated allowable torque, with direct model files."
 ---
 
 # Precision Planetary Gearheads | 8–42 mm
 
-## All 12 Gearhead Models — Direct Downloads
+## Compare All 12 Gearhead Models — Ratio, Torque & Files
 
 | Model | Reduction ratio · rated allowable torque* | Datasheet | 2D Drawing PDF | Full Assembly STEP | Simplified STEP |
 | --- | --- | --- | --- | --- | --- |
@@ -25,8 +25,6 @@ description: "SigGear supplies 12 precision planetary gearhead sizes (miniature 
 
 ## 12 Gearhead Models | Authentic Product Lineup
 
-This is a **real SigGear group photograph of the 8–42 mm planetary gearhead range**. The photo shows the products together for visual comparison; do not infer a specific reduction ratio, motor compatibility or performance rating from appearance alone. Use each model's controlled PDF datasheet, 2D drawing and STEP file above for engineering evaluation.
-
 <figure class="siggear-planetary-lineup">
   <img src="/SigGear-product-docs/assets/images/products/planetary-gearboxes/siggear-8-42mm-planetary-gearheads-real-lineup.jpg" alt="Actual SigGear 8–42 mm precision planetary gearheads, 12 model sizes photographed together in a single product lineup" width="2048" height="1365" loading="lazy" decoding="async">
   <figcaption>SigGear precision planetary gearhead family · 12 sizes, 8P–42P · Original product lineup photograph.</figcaption>
@@ -34,12 +32,8 @@ This is a **real SigGear group photograph of the 8–42 mm planetary gearhead ra
 
 **Browse each model's individual photo and technical files:** [Micro 8–16 mm](micro-planetary-gearheads-8-16mm.md) · [Miniature 20–32 mm](miniature-planetary-gearheads-20-32mm.md) · [Compact 36–42 mm](compact-planetary-gearheads-36-42mm.md)
 
-**SigGear OEM supply:** precision planetary gearheads (gearhead-only or motor + gearhead assemblies), **8 mm to 42 mm** in 12 Micro / Miniature / Compact frame sizes.
-
 [**Download Datasheets, 2D Drawings & STEP**](../../engineering-resources/planetary-gearboxes/public-cad-release-v1.md){ .md-button .md-button--primary }
 [**Find Ratio, Torque & Downloads**](../../selection-guides/planetary-gearhead-quick-selector.md){ .md-button }
-
-**Looking for a miniature planetary gearbox?** [Compare 20P–32P (Ø20–32 mm)](miniature-planetary-gearheads-20-32mm.md) · [Micro Ø8–16 mm](micro-planetary-gearheads-8-16mm.md) · [Compact Ø36–42 mm](compact-planetary-gearheads-36-42mm.md)
 
 *Ratio and rated-torque ranges span different stages; the maximum rated torque does **not** apply to every ratio. Use each model's stage table before selecting a load.*
 
