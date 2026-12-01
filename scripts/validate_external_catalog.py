@@ -6,6 +6,7 @@ from __future__ import annotations
 from pathlib import Path
 
 import yaml
+import json
 
 ROOT = Path(__file__).resolve().parents[1]
 CATALOG_PATH = ROOT / "data" / "external-catalogs" / "planetary-gearboxes.yml"
@@ -29,6 +30,10 @@ def main() -> None:
     if len(records) != len(EXPECTED_MODELS):
         fail(f"expected {len(EXPECTED_MODELS)} planetary records, found {len(records)}")
 
+    release_manifest = json.loads((ROOT / "docs/assets/downloads/full-assembly-release-manifest.json").read_text(encoding="utf-8"))
+    releases = {item["model"]: item for item in release_manifest["models"]}
+    if set(releases) != set(EXPECTED_MODELS) or any(item.get("status") != "assembled_and_validated" for item in releases.values()):
+        fail("full assembly manifest does not cover all 12 validated models")
     seen = []
     for entry in records:
         source_rel = entry.get("source_record")
@@ -74,6 +79,10 @@ def main() -> None:
         public_raw = cad.get("public_raw_assembly_step")
         full_step_rel = cad.get("public_full_assembly_step_path")
         full_step_status = cad.get("public_full_assembly_step_status")
+        if public_raw is not True or full_step_rel != "docs/" + releases[reference]["published_path"]:
+            fail(f"{reference}: public full-assembly record must agree with release manifest")
+        if not str(entry.get("external_name", "")).endswith("Precision Planetary Gearhead"):
+            fail(f"{reference}: external name must follow Gearhead naming policy")
         if public_raw is True:
             if full_step_status != "released" or not full_step_rel:
                 fail(f"{reference}: public full-assembly STEP requires released status and a path")
