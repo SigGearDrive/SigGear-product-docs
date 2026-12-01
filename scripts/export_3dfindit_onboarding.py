@@ -39,6 +39,8 @@ FIELDS = [
     "Public_STEP_FileName",
     "Public_STEP_URL",
     "Public_CAD_Configuration",
+    "GitHub_Full_Assembly_STEP_URL",
+    "Full_Assembly_External_Import_Status",
     "Product_Page_URL",
     "Datasheet_URL",
     "Mechanical_Interface_URL",
@@ -97,6 +99,8 @@ def build_rows() -> list[dict]:
                 "Public_STEP_FileName": step_name,
                 "Public_STEP_URL": step_url,
                 "Public_CAD_Configuration": "simplified 4-stage reference",
+                "GitHub_Full_Assembly_STEP_URL": docs_url(base, cad["public_full_assembly_step_path"]) if cad.get("public_raw_assembly_step") else "",
+                "Full_Assembly_External_Import_Status": "Separate review required; published reference configuration only",
                 "Product_Page_URL": tracked_url(
                     docs_url(base, product["canonical_page"]),
                     source=tracking["utm_source"],
