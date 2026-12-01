@@ -6,6 +6,9 @@ This knowledge base is the controlled public information layer for SigGear produ
 
 | Need | Start here |
 | --- | --- |
+| Start a custom transmission or OEM project | [Six engineering starting points](../custom-engineering/index.md) |
+| Find released PDF, 2D and STEP files | [Engineering Center](../engineering-center/index.md) |
+| Verify manufacturing and inspection capability | [Manufacturing & quality evidence](../company/manufacturing-and-quality-evidence.md) |
 | Find a specific product model | [Product model index](product-model-index.md) |
 | Understand the structured product records | [Product data dictionary](product-data-dictionary.md) |
 | Check what sales may state or must confirm | [Sales usage and review status](sales-usage-and-review-status.md) |
@@ -46,7 +49,7 @@ The knowledge base currently covers:
 
 - Integrated planetary robot joint actuators
 - Integrated cycloidal joint modules
-- Planetary gearboxes from 6 mm to 42 mm
+- Planetary gearheads from 8 mm to 42 mm
 - Micro gear motor solution families
 - Flat BLDC motor and joint-drive solution families
 - Hub gear motors
