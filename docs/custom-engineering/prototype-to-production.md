@@ -17,7 +17,6 @@ For production planning, share your prototype and pilot quantities, expected bat
 
 **Project-specific boundary:** Company-wide evidence does not establish model-specific capacity, lead time, lifetime or inspection plans.
 
-[Discuss Prototype → Volume Project](mailto:luffy@siggear.com?subject=SigGear%20Engineering%20Inquiry%20-%20Prototype%20to%20Production){ .md-button .md-button--primary }
 [Send Your Drawing or Requirement](mailto:luffy@siggear.com?subject=Prototype%20to%20Production%20Transmission%20Project){ .md-button }
 
 ## A Custom Transmission Project Is Not Finished When the First Sample Moves
@@ -104,6 +103,7 @@ Not every parameter can be changed independently, and not every requested change
 Confirm repeatable component manufacturing, assembly, inspection, production scheduling and delivery. Capacity and lead time remain project-specific.
 
 [Custom Manufacturing & Volume Production](custom-transmission-manufacturing.md){ .md-button .md-button--primary }
+[OEM Volume Manufacturing & Delivery](oem-volume-manufacturing-delivery.md){ .md-button }
 
 ## Existing Platforms Can Shorten the Development Path
 

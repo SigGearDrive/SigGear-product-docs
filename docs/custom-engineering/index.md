@@ -15,6 +15,8 @@ Custom precision transmission development and OEM manufacturing, from gears to i
 
 Engineering review → prototype → refinement → repeatable manufacturing. Published products are reference platforms; confidential customer designs are not disclosed.
 
+**Engineering scope:** [Individual precision gears](custom-precision-gear-manufacturing.md) · [Planetary gearheads](custom-planetary-gearbox.md) / [Cycloidal transmissions](custom-cycloidal-transmission.md) · [Motor + gearhead](motor-gearbox-integration.md) · [Integrated joint and compact drive systems](robot-joint-actuator-development.md).
+
 ## Choose Your Starting Point
 
 | Your situation | Engineering resources |
@@ -26,7 +28,7 @@ Engineering review → prototype → refinement → repeatable manufacturing. Pu
 | I need a special ratio, shaft, housing or operating performance. | [Custom Planetary Gearhead Engineering](custom-planetary-gearbox.md) |
 | I need pilot production or repeatable volume manufacturing. | [OEM Volume Manufacturing & Delivery](oem-volume-manufacturing-delivery.md) |
 
-Further resources: [Failure & Durability Redesign](gearbox-failure-analysis-durability-redesign.md) · [Custom Manufacturing](custom-transmission-manufacturing.md) · [Prototype to Production](prototype-to-production.md).
+Further resources: [Custom Precision Gear Manufacturing](custom-precision-gear-manufacturing.md) · [Failure & Durability Redesign](gearbox-failure-analysis-durability-redesign.md) · [Custom Manufacturing](custom-transmission-manufacturing.md) · [Prototype to Production](prototype-to-production.md) · [Confidential Engineering & NDA](confidential-engineering.md).
 
 ## Start With the Motion Problem, Not the Catalog
 

@@ -85,11 +85,15 @@ Public engineering files support preliminary evaluation; controlled production f
 | Download released STEP and interface data | [Robot Joint Datasheets / 2D / STEP](#robot-joint-actuator-downloads) |
 | Prepare and run a sample evaluation | [Sample Validation Workflow](sample-validation-workflow.md) |
 | Prepare for a design freeze | [Design-In Checklist](design-in-checklist.md) |
+| Prepare a pilot build after confirmed Design Freeze | [Pilot Preparation Review](pilot-preparation-review.md) |
+| Review pilot results before production release | [Production Release Review](production-release-review.md) |
 | Qualify a custom gearbox supplier | [Custom Gearbox Manufacturer Supplier Qualification](../selection-guides/custom-gearbox-manufacturer-supplier-qualification.md) |
 | Verify real manufacturing and inspection evidence | [Manufacturing & Quality Evidence](../company/manufacturing-and-quality-evidence.md) |
 | Verify company-level factory, equipment and shipment facts | [Source-Backed Manufacturing Facts](../company/source-backed-manufacturing-facts.md) |
 | Review gear processing, CMM and test equipment | [Manufacturing Equipment & Inspection Capability](../company/manufacturing-equipment-inspection-capability.md) |
 | Review real test / metrology capability and released test records | [Testing, Metrology & Validation Evidence](testing-and-validation-evidence.md) |
+| Review published quality-system and factory assessment information | [Certification & Factory Assessment Overview](../company/certifications.md) |
+| Discuss confidentiality before sharing protected project files | [Confidential Engineering & NDA](../custom-engineering/confidential-engineering.md) |
 | Request configuration-specific files or a sample | [Request STEP, Sample or Engineering Review](mailto:luffy@siggear.com?subject=SigGear%20Engineering%20Inquiry) |
 
 ## Public vs. Configuration-Specific Documentation

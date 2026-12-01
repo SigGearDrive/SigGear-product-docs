@@ -1,11 +1,14 @@
 ---
-title: "Custom Gearbox & Precision Transmission Manufacturer | SigGear"
-description: "SigGear is a custom gearbox and precision transmission manufacturer for OEM projects. Start from an existing motor, customer drawing, existing gearbox replacement / redesign, robot joint requirement or prototype-to-volume production plan."
+title: "Precision Transmission Engineering & Manufacturing | SigGear"
+description: "SigGear develops and manufactures custom precision gears, gearheads and drive systems, from concept and prototype to OEM volume production. Access public engineering files and CAD."
 ---
 
-# SigGear | Custom Precision Transmission Manufacturing
+# SigGear | Precision Transmission Engineering & Manufacturing
 
-**Precision Transmission Engineering & Manufacturing · Since 2008**
+**SIGGEAR · SINCE 2008**
+
+**From Individual Gears to Complete Drive Systems.**  
+**From Your Concept to Volume Production.**
 
 SigGear develops custom precision gears, planetary gearheads, cycloidal reducers and integrated drive systems, from concept and prototype to OEM volume manufacturing.
 
@@ -73,7 +76,7 @@ SigGear develops custom precision gears, planetary gearheads, cycloidal reducers
 | Special ratio, interface or performance | [Custom planetary engineering](custom-engineering/custom-planetary-gearbox.md) |
 | Pilot or volume production | [OEM manufacturing & delivery](custom-engineering/oem-volume-manufacturing-delivery.md) |
 
-[Custom engineering overview](custom-engineering/index.md) · [Custom manufacturing](custom-engineering/custom-transmission-manufacturing.md) · [Prototype to production](custom-engineering/prototype-to-production.md)
+[Custom engineering overview](custom-engineering/index.md) · [Custom precision gear manufacturing](custom-engineering/custom-precision-gear-manufacturing.md) · [Custom cycloidal transmission](custom-engineering/custom-cycloidal-transmission.md) · [Custom robot joint development](custom-engineering/robot-joint-actuator-development.md) · [Custom manufacturing](custom-engineering/custom-transmission-manufacturing.md) · [Prototype to production](custom-engineering/prototype-to-production.md) · [Confidential Engineering & NDA](custom-engineering/confidential-engineering.md)
 
 ## Manufacturing & Quality
 
@@ -82,7 +85,7 @@ SigGear develops custom precision gears, planetary gearheads, cycloidal reducers
   <figure class="siggear-company-evidence-card"><a href="/SigGear-product-docs/assets/images/evidence/inspection/siggear-cmm-inspection-equipment.jpg" title="View original equipment photo"><img src="/SigGear-product-docs/assets/images/evidence/inspection/siggear-cmm-inspection-equipment.jpg" alt="Real coordinate measuring machine and inspection probe" width="600" height="900" loading="lazy" decoding="async"></a><figcaption><strong>Coordinate measuring machine (CMM)</strong><span>Original equipment photo</span></figcaption></figure>
 </div>
 
-[Manufacturing & quality evidence](company/manufacturing-and-quality-evidence.md) · [Source-backed manufacturing facts](company/source-backed-manufacturing-facts.md) · [Supplier qualification guide](selection-guides/custom-gearbox-manufacturer-supplier-qualification.md)
+[Manufacturing & quality evidence](company/manufacturing-and-quality-evidence.md) · [Source-backed manufacturing facts](company/source-backed-manufacturing-facts.md) · [Supplier qualification guide](selection-guides/custom-gearbox-manufacturer-supplier-qualification.md) · [Equipment & Inspection](company/manufacturing-equipment-inspection-capability.md) · [Testing & Validation](engineering-center/testing-and-validation-evidence.md)
 
 Public products are reference platforms, not the limit of SigGear's capabilities. Customer-specific designs remain confidential; project feasibility and performance require engineering review.
 

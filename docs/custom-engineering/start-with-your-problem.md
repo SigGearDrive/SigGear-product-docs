@@ -43,6 +43,8 @@ Old unit/drawing, motor, speed, load/duty, failure photos, service hours/cycles,
 
 Share non-sensitive application, motion, envelope, torque/speed and volume first. Agree confidentiality before exchanging detailed drawings.
 
+[Confidential Engineering & NDA](confidential-engineering.md).
+
 ## What SigGear Can Develop or Review
 
 Planetary gearheads, cycloidal reducers, robot joints, motor + gearhead assemblies; review ratio, shafts, flanges, housing, mounting, bearings, feedback/control and cables subject to feasibility.

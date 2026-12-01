@@ -5,7 +5,6 @@ description: SigGear is a custom precision transmission manufacturer for OEM pro
 
 # Custom Precision Transmission Manufacturer — From Drawing or Motor to Volume Production
 
-
 **Start a custom transmission project with the information already available.** An existing motor, drawing/STEP, failed reducer or prototype forecast is enough for an initial engineering review.
 
 [**Match My Motor**](mailto:luffy@siggear.com?subject=SigGear%20Engineering%20Inquiry%20-%20Existing%20Motor){ .md-button .md-button--primary }
@@ -17,6 +16,7 @@ description: SigGear is a custom precision transmission manufacturer for OEM pro
 
 **Prefer standard engineering files first?** [Planetary Gearbox PDF / 2D / STEP](../engineering-resources/planetary-gearboxes/public-cad-release-v1.md) · [Motor PDFs](../engineering-resources/motors/index.md) · [Joint Module PDF / STEP](../engineering-resources/robot-joint-actuators/quick-downloads.md)
 
+**Supply scope:** [Individual precision gears](custom-precision-gear-manufacturing.md), [planetary gearheads](custom-planetary-gearbox.md), [cycloidal transmissions](custom-cycloidal-transmission.md), [motor + gearhead assemblies](motor-gearbox-integration.md) or [integrated joint / actuator development](robot-joint-actuator-development.md). Sensing and control integration are evaluated where applicable; final supply scope is agreed per project.
 
 ## The Public Catalog Is Only the Visible Part of SigGear
 

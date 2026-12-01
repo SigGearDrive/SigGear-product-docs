@@ -192,6 +192,8 @@ nav:
           - Motor & Gearhead Integration: custom-engineering/motor-gearbox-integration.md
           - Custom Ratio, Interface & Performance: custom-engineering/custom-planetary-gearbox.md
           - OEM Volume Manufacturing & Delivery: custom-engineering/oem-volume-manufacturing-delivery.md
+      - Confidential Engineering & NDA: custom-engineering/confidential-engineering.md
+      - Custom Precision Gear Manufacturing: custom-engineering/custom-precision-gear-manufacturing.md
       - Further Engineering Resources:
           - Gearbox Failure & Durability Redesign: custom-engineering/gearbox-failure-analysis-durability-redesign.md
           - Custom Cycloidal Transmission: custom-engineering/custom-cycloidal-transmission.md
@@ -200,45 +202,45 @@ nav:
           - Prototype to Design-In and Production: custom-engineering/prototype-to-production.md
   - Applications:
       - Applications Overview: applications/index.md
-      - Planetary Gearheads & Small Mechanisms:
-          - Planetary Gearbox Application Families: applications/planetary-gearbox-application-families.md
-          - Electric Pruning Shears Planetary Gearbox: applications/electric-pruning-shears-planetary-gearbox.md
-          - Electric Screwdrivers and Fastening Tools: applications/powered-screwdriver-planetary-gearbox.md
-          - Motorized Curtain and Blind Planetary Gearboxes: applications/electric-curtain-blind-window-opener-gear-motors.md
-          - Smart Toilet and Bidet Planetary Gear Motors: applications/smart-toilet-bidet-planetary-gear-motors.md
-          - Dexterous Hands and Robot Grippers: applications/robot-gripper-gear-motors.md
-          - Precision Instruments and Optical Mechanisms: applications/precision-instruments-optical-mechanisms.md
-          - Medical Device Micro Gear Motors: applications/medical-device-micro-gear-motors.md
-          - Laboratory Automation and Diagnostic Equipment: applications/laboratory-automation-diagnostic-equipment-gear-motors.md
-          - Smart Hardware Gear Motors: applications/smart-hardware-gear-motors.md
-          - Automatic Pet Feeders, Litter Boxes and Pet Doors: applications/smart-pet-feeder-litter-box-planetary-gearheads.md
-      - Robotics and Joint Drive Applications:
-          - Humanoid Robot Joint Actuators: applications/humanoid-robot-joint-actuators.md
-          - Robotic Arm Joint Actuators: applications/robotic-arm-joint-actuators.md
-          - Exoskeleton Joint Actuators: applications/exoskeleton-joint-actuators.md
-          - Quadruped Robot Joint Gearboxes: applications/quadruped-robot-joint-gearboxes.md
-          - AGV and AMR Wheel Drive Gearboxes: applications/agv-amr-wheel-drive-gearboxes.md
-          - Micro Robotics Gear Motors: applications/micro-robotics-gear-motors.md
-      - Automation and Precision Equipment:
-          - Industrial Automation Servo Planetary Gearboxes: applications/industrial-automation-servo-planetary-gearboxes.md
-          - Packaging Labeling and Conveyor Gear Motors: applications/packaging-labeling-conveyor-gear-motors.md
-          - Semiconductor Electronics and Inspection Equipment: applications/semiconductor-electronics-inspection-equipment-gear-motors.md
-          - Optical Imaging and Camera Module Gear Motors: applications/optical-imaging-camera-module-gear-motors.md
-          - Pump Valve Fluid Control Gear Motors: applications/pump-valve-fluid-control-gear-motors.md
-      - Smart Home, Building and Consumer Mechanisms:
-          - Access Control Smart Lock and Security Gear Motors: applications/access-control-smart-lock-security-gear-motors.md
-          - Consumer Appliance and Home Device Gear Motors: applications/consumer-appliance-home-device-gear-motors.md
-          - HVAC Smart Vent and Damper Gear Motors: applications/hvac-smart-vent-damper-gear-motors.md
-          - Furniture Seating and Adjustable Mechanism Gear Motors: applications/furniture-seating-adjustable-mechanism-gear-motors.md
-      - Commercial and Device Mechanisms:
-          - Office Automation and Business Equipment Gear Motors: applications/office-automation-business-equipment-gear-motors.md
-          - Vending Dispensing and Kiosk Gear Motors: applications/vending-dispensing-kiosk-gear-motors.md
-          - Food Beverage and Coffee Equipment Gear Motors: applications/food-beverage-coffee-equipment-gear-motors.md
-          - Stage Lighting Display and Signage Gear Motors: applications/stage-lighting-display-signage-gear-motors.md
-      - Mobility, Energy and Outdoor Equipment:
-          - Automotive and Vehicle Small Motion Gear Motors: applications/automotive-vehicle-small-motion-gear-motors.md
-          - Energy Battery and Charging Equipment Actuators: applications/energy-battery-charging-equipment-actuators.md
-          - Agriculture and Outdoor Equipment Gear Motors: applications/agriculture-outdoor-equipment-gear-motors.md
+      - Garden Tools & Powered Mechanisms:
+          - Pruning Shears: applications/electric-pruning-shears-planetary-gearbox.md
+          - Electric Screwdrivers: applications/powered-screwdriver-planetary-gearbox.md
+          - Agriculture & Outdoor Equipment: applications/agriculture-outdoor-equipment-gear-motors.md
+      - Smart Home & Appliances:
+          - Curtains & Blinds: applications/electric-curtain-blind-window-opener-gear-motors.md
+          - Smart Toilets & Bidets: applications/smart-toilet-bidet-planetary-gear-motors.md
+          - Pet Feeders & Litter Boxes: applications/smart-pet-feeder-litter-box-planetary-gearheads.md
+          - Smart Locks & Latches: applications/access-control-smart-lock-security-gear-motors.md
+          - Home Appliances: applications/consumer-appliance-home-device-gear-motors.md
+          - Furniture & Seating: applications/furniture-seating-adjustable-mechanism-gear-motors.md
+          - HVAC Dampers & Vents: applications/hvac-smart-vent-damper-gear-motors.md
+          - Smart Hardware: applications/smart-hardware-gear-motors.md
+      - Dispensing & Automation:
+          - Coffee & Food Equipment: applications/food-beverage-coffee-equipment-gear-motors.md
+          - Vending & Dispensing: applications/vending-dispensing-kiosk-gear-motors.md
+          - Pumps & Valves: applications/pump-valve-fluid-control-gear-motors.md
+          - Office Automation: applications/office-automation-business-equipment-gear-motors.md
+          - Labeling & Conveyors: applications/packaging-labeling-conveyor-gear-motors.md
+          - Industrial Automation: applications/industrial-automation-servo-planetary-gearboxes.md
+          - Electronics Inspection: applications/semiconductor-electronics-inspection-equipment-gear-motors.md
+      - Robotics & Mobility:
+          - Robot Grippers & Dexterous Hands: applications/robot-gripper-gear-motors.md
+          - Micro Robotics: applications/micro-robotics-gear-motors.md
+          - Robotic Arms: applications/robotic-arm-joint-actuators.md
+          - Humanoid Joints: applications/humanoid-robot-joint-actuators.md
+          - Quadruped Joints: applications/quadruped-robot-joint-gearboxes.md
+          - Exoskeleton Joints: applications/exoskeleton-joint-actuators.md
+          - AGV / AMR Drives: applications/agv-amr-wheel-drive-gearboxes.md
+      - Medical, Optical & Laboratory:
+          - Medical Devices: applications/medical-device-micro-gear-motors.md
+          - Laboratory Automation: applications/laboratory-automation-diagnostic-equipment-gear-motors.md
+          - Imaging & Camera Modules: applications/optical-imaging-camera-module-gear-motors.md
+          - Precision Instruments: applications/precision-instruments-optical-mechanisms.md
+      - Automotive, Energy & Display:
+          - Automotive Mechanisms: applications/automotive-vehicle-small-motion-gear-motors.md
+          - Charging & Battery Equipment: applications/energy-battery-charging-equipment-actuators.md
+          - Lighting & Signage: applications/stage-lighting-display-signage-gear-motors.md
+      - Planetary Application Reference: applications/planetary-gearbox-application-families.md
   - Manufacturing & Company:
       - About SigGear: company/about-siggear.md
       - Manufacturing & Quality Evidence: company/manufacturing-and-quality-evidence.md
@@ -345,8 +347,8 @@ nav:
           - Product Data Dictionary: knowledge-base/product-data-dictionary.md
           - Product FAQ: knowledge-base/product-faq.md
           - Product Model Index: knowledge-base/product-model-index.md
-          - Sales Usage and Review Status: knowledge-base/sales-usage-and-review-status.md
-          - Sales Usage and Technical Review Status: knowledge-base/sales-usage-and-technical-review-status.md
+          - Sales Claim Rules: knowledge-base/sales-usage-and-review-status.md
+          - Model Review Matrix: knowledge-base/sales-usage-and-technical-review-status.md
           - Update Workflow: knowledge-base/update-workflow.md
       - Sales & Inquiry Guidance:
           - Sales Overview: sales/index.md
