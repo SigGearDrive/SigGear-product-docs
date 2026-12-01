@@ -96,12 +96,12 @@ def build_rows(classification_category_id: str) -> list[dict]:
 
         product_name = entry["external_name"]
         short_description = (
-            f"{entry['external_name']}; 1-4 stage planetary gearbox family with "
+            f"{entry['external_name']}; 1-4 stage planetary gearhead family with "
             f"published ratio range {specs.get('reduction_ratio_range', '')} and "
             f"rated allowable torque range {specs.get('rated_allowable_torque_range', '')}."
         )
         part_description = (
-            f"{model} series reference. Public CAD is a simplified 4-stage reference "
+            f"{model} series reference. Platform CAD is a simplified 4-stage reference "
             "for preliminary Design-In; final stage, ratio and interface are configuration-dependent."
         )
 
