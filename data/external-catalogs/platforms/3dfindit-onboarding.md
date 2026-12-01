@@ -4,12 +4,12 @@
 
 **Guangdong SigGear Drive Intelligent Technology Co., Ltd.**  
 Brand: **SigGear**  
-Contact: **Wanrong Wang — International Sales / Sales Engineer**  
+Contact: **Luffy Wang — International Sales / Sales Engineer**  
 Email: **luffy@siggear.com**
 
 ## Product scope for evaluation
 
-SigGear wants to evaluate publishing its **8–42 mm miniature and compact planetary gearbox range** on 3Dfindit.
+SigGear wants to evaluate publishing its **8–42 mm Micro, Miniature and Compact Precision Planetary Gearheads** on 3Dfindit.
 
 The current standard series contains 12 family references:
 
@@ -22,10 +22,11 @@ For all 12 series:
 - public product page;
 - public engineering datasheet;
 - public mechanical-interface reference;
-- simplified public STEP model;
+- simplified 4-stage public STEP reference;
+- separate original Full Assembly STEP and original 2D Drawing PDF from the public GitHub engineering center;
 - gearbox-only and motor-matching engineering path.
 
-The currently released STEP for every series is a **simplified 4-stage reference** intended for preliminary packaging and mechanical Design-In.
+The existing external-platform import baseline remains the **simplified 4-stage reference** intended for preliminary packaging and mechanical Design-In. GitHub also publishes original Full Assembly STEP references for all 12 families. Full assemblies are separate reference configurations, not universal 1–4 stage or ratio-specific production CAD. Confirm any external-platform full-assembly import separately.
 
 ## Important configuration logic
 
@@ -49,7 +50,9 @@ Please advise whether the best implementation should be:
 
 ## Existing engineering source
 
-Website:  
+Official manufacturer website: https://www.siggear.com/
+
+Engineering documentation center:  
 https://siggeardrive.github.io/SigGear-product-docs/
 
 8–42 mm series:  
