@@ -4,7 +4,7 @@ provider: CADENAS
 catalog_source: data/external-catalogs/planetary-gearboxes.yml
 
 project_scope:
-  catalog_name: SigGear Miniature & Compact Planetary Gearboxes
+  catalog_name: SigGear Micro, Miniature & Compact Planetary Gearheads
   product_families: 12
   series:
     - 8P
@@ -44,10 +44,12 @@ tracking:
   note: tracked page/document links identify 3Dfindit-origin website visits; direct STEP file URLs remain untagged because static file fetches do not run site analytics
 
 current_cad_assets:
-  one_public_step_per_series: true
+  external_import_reference_per_series: simplified_4_stage_reference
+  github_full_assembly_step_12_series: true
+  full_assembly_external_import: separate_platform_review_required
   public_step_configuration: simplified_4_stage_reference
   intended_use: preliminary_packaging_and_design_in
-  detailed_internal_geometry_public: false
+  detailed_internal_geometry_in_external_reference: false
   final_configuration_cad: controlled_request_only
 
 recommended_cadenas_scope:
@@ -71,9 +73,10 @@ assets_ready:
   datasheets: true
   mechanical_interface_pages: true
   simplified_step_12_series: true
+  github_full_assembly_step_12_series: true
   official_logo: docs/assets/brand/siggear-official-wordmark-white-background.png
 
 assets_pending:
   approved_official_logo: false
-  expanded_real_product_photos: true
+  additional_external_platform_photo_angles: optional_review_required
   final_public_part_number_logic: engineering_and_commercial_confirmation_required

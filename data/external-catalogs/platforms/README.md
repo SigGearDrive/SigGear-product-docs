@@ -1,5 +1,7 @@
 # TraceParts Smart-Publishing Mapping
 
+> **2026-12-01 update:** For current names, verified full-assembly references, approved images and platform publication checkpoints, use [the current external-platform handoff](external-platform-current-handoff-2026-12-01.md). The material below records the historical onboarding state; it is not the current import specification.
+
 This directory contains the mapping layer from SigGear's controlled product data to TraceParts Smart-Publishing fields.
 
 ## Current status
