@@ -1,9 +1,9 @@
 ---
-title: Planetary Gearbox Datasheets, STEP & Mechanical Interfaces | SigGear
-description: Download original 8P–42P SigGear planetary gearhead Datasheet PDF, 2D outline drawing and full assembly STEP directly for all 12 published sizes; open individual mechanical interface data.
+title: "Planetary Gearhead Online Specs & Interfaces | SigGear"
+description: "Open stage-specific online specifications and mechanical interface information for all 12 planetary gearheads, with direct files."
 ---
 
-# Planetary Gearbox Engineering Resources
+# Planetary Gearhead Engineering Resources
 
 ## 12 Models — Direct Datasheet / Drawing / STEP
 
@@ -32,8 +32,6 @@ description: Download original 8P–42P SigGear planetary gearhead Datasheet PDF
   <figcaption>Original SigGear 8–42 mm planetary gearhead lineup photograph · Select a model for its own image and engineering data.</figcaption>
 </figure>
 
-**All 12 SigGear 8–42 mm planetary Gearhead models have public Datasheet PDFs, 2D outline PDFs and Full Assembly STEP files.** Select a diameter and open the exact file directly—no login or inquiry form.
-
 [**Complete Planetary Download Center**](public-cad-release-v1.md){ .md-button .md-button--primary }
 [**Motor Datasheet PDFs**](../motors/index.md){ .md-button }
 [**Ratio / Torque Selector**](../../selection-guides/planetary-gearhead-quick-selector.md){ .md-button }
@@ -42,10 +40,4 @@ description: Download original 8P–42P SigGear planetary gearhead Datasheet PDF
 
 ## Standard Reference or Custom Motor Match?
 
-The 12 sizes are public reference products. An OEM request can start from an existing motor, a drawing / physical sample, a special shaft or flange, or a planned prototype-to-volume program. Engineering review determines which configuration is appropriate.
-
-[**Existing Motor — Engineering Review**](../../request-cad-sample-quote.md?start=existing_motor&path=gearbox_only){ .md-button .md-button--primary }
-[**Drawing / STEP / Sample**](../../request-cad-sample-quote.md?start=drawing_cad){ .md-button }
-[**Motor + Gearbox Integration**](../../custom-engineering/motor-gearbox-integration.md){ .md-button }
-
-**Other resources:** [All 12 Models](../../products/planetary-gearboxes/8-42mm-planetary-gear-reducer.md) · [Manufacturing & Inspection Evidence](../../company/manufacturing-equipment-inspection-capability.md)
+[Motor & Gearhead Integration](../../custom-engineering/motor-gearbox-integration.md) · [Drawing / STEP Review](../../custom-engineering/custom-gearbox-from-drawing-cad.md) · [All 12 Model Specifications](../../products/planetary-gearboxes/8-42mm-planetary-gear-reducer.md) · [Manufacturing & Inspection Evidence](../../company/manufacturing-equipment-inspection-capability.md)

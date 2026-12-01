@@ -1,5 +1,5 @@
 ---
-title: Custom Cycloidal Gearbox & Reducer Engineering | SigGear
+title: "Custom Cycloidal Reducer Engineering | SigGear"
 description: Custom cycloidal gearbox and reducer engineering for compact robot joints, motor integration, mechanical interfaces, prototypes and design refinement.
 ---
 

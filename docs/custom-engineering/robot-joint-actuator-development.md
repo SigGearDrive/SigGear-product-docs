@@ -1,5 +1,5 @@
 ---
-title: Custom Robot Joint Actuator Manufacturer | Humanoid OEM Development | SigGear
+title: "Custom Robot Joint Actuator Development | SigGear"
 description: SigGear develops custom robot joint actuators for humanoid, quadruped, robot arm and exoskeleton OEM projects. Start from a robot mechanism or STEP model, torque-speed targets, motor/controller architecture or prototype-to-volume requirements.
 ---
 

@@ -1,5 +1,5 @@
 ---
-title: OEM Gearbox Volume Manufacturing & Delivery Planning | SigGear
+title: "OEM Gearbox Manufacturing & Delivery | SigGear"
 description: SigGear supports applicable custom gearbox and precision transmission programs from prototype and design freeze through repeatable batch manufacturing, inspection, production scheduling and delivery planning.
 ---
 
