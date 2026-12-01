@@ -5,7 +5,7 @@ description: "Compare SigGear 8P, 10P and 12P micro planetary gearheads for opti
 
 # Filter Wheel & Optical Stage Micro Gearheads
 
-**SigGear is an OEM supplier of Ø8–42 mm planetary gearheads, DC/BLDC motors and motor + gearhead assemblies.**
+**SigGear is an OEM supplier: Ø8–42 mm planetary gearheads, DC/BLDC motors & assemblies.**
 
 <div class="siggear-app-quick" markdown="1">
 
@@ -21,9 +21,9 @@ description: "Compare SigGear 8P, 10P and 12P micro planetary gearheads for opti
 
 **Application:** A filter wheel indexes discrete positions; an optical stage reverses frequently.
 
-**Check:** Check lost motion, feedback, step size and vibration settling.
+**Check:** lost motion, feedback, step size and vibration settling.
 
-*Candidate sizes only. Rated torque and length depend on the selected stage/ratio; verify motor coupling and mechanical interface. No application certification is implied.*
+*Candidate sizes only. Rated torque and length depend on the selected stage/ratio; confirm motor/interface. No application certification is implied.*
 
 [Motor PDFs](../engineering-resources/motors/index.md) · [Gearhead CAD](../engineering-resources/planetary-gearboxes/public-cad-release-v1.md) · [Motor + Gearhead](../custom-engineering/motor-gearbox-integration.md) · [Selector](../selection-guides/planetary-gearhead-quick-selector.md) · [Contact](mailto:luffy@siggear.com?subject=SigGear%20Engineering%20Inquiry)
 

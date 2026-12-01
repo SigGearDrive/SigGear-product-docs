@@ -5,7 +5,7 @@ description: "Compare SigGear micro DC/BLDC motor and 10P–20P gearhead options
 
 # Smart Hardware Compact Gear Motors
 
-**SigGear is an OEM supplier of Ø8–42 mm planetary gearheads, DC/BLDC motors and motor + gearhead assemblies.**
+**SigGear is an OEM supplier: Ø8–42 mm planetary gearheads, DC/BLDC motors & assemblies.**
 
 <div class="siggear-app-quick" markdown="1">
 
@@ -21,9 +21,9 @@ description: "Compare SigGear micro DC/BLDC motor and 10P–20P gearhead options
 
 **Application:** A cabinet latch needs low-voltage release; an IoT rotary adjuster needs controlled travel.
 
-**Check:** Check battery peak and standby current, cam force, noise and shaft package.
+**Check:** battery peak and standby current, cam force, noise and shaft package.
 
-*Candidate sizes only. Rated torque and length depend on the selected stage/ratio; verify motor coupling and mechanical interface. Not a certified door lock.*
+*Candidate sizes only. Rated torque and length depend on the selected stage/ratio; confirm motor/interface. Not a certified door lock.*
 
 [Motor PDFs](../engineering-resources/motors/index.md) · [Gearhead CAD](../engineering-resources/planetary-gearboxes/public-cad-release-v1.md) · [Motor + Gearhead](../custom-engineering/motor-gearbox-integration.md) · [Selector](../selection-guides/planetary-gearhead-quick-selector.md) · [Contact](mailto:luffy@siggear.com?subject=SigGear%20Engineering%20Inquiry)
 
