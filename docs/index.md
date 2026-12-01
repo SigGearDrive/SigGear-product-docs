@@ -80,6 +80,10 @@ SigGear develops custom precision gears, planetary gearheads, cycloidal reducers
 
 ## Manufacturing & Quality
 
+**3,400+** custom projects since 2008 · **1,418+** prototype sets developed January–November 2026 · **380** employees · **20** R&D and engineering personnel.
+
+[Company-reported statistics and scope (November 30, 2026)](company/source-backed-manufacturing-facts.md#company-reported-manufacturing-statistics-november-2026).
+
 <div class="siggear-company-evidence-grid">
   <figure class="siggear-company-evidence-card"><a href="/SigGear-product-docs/assets/images/evidence/manufacturing/siggear-cnc-machining-workshop.jpg" title="View original equipment photo"><img src="/SigGear-product-docs/assets/images/evidence/manufacturing/siggear-cnc-machining-workshop.jpg" alt="CNC machines and operator in the actual machining workshop" width="2048" height="1366" loading="lazy" decoding="async"></a><figcaption><strong>CNC machining workshop</strong><span>Original equipment photo</span></figcaption></figure>
   <figure class="siggear-company-evidence-card"><a href="/SigGear-product-docs/assets/images/evidence/inspection/siggear-cmm-inspection-equipment.jpg" title="View original equipment photo"><img src="/SigGear-product-docs/assets/images/evidence/inspection/siggear-cmm-inspection-equipment.jpg" alt="Real coordinate measuring machine and inspection probe" width="600" height="900" loading="lazy" decoding="async"></a><figcaption><strong>Coordinate measuring machine (CMM)</strong><span>Original equipment photo</span></figcaption></figure>
