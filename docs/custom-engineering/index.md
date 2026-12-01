@@ -29,7 +29,7 @@ SigGear's core capability is to take a transmission requirement from **engineeri
 | I need a special ratio, shaft, housing or operating performance. | [Custom Planetary Gearhead Engineering](custom-planetary-gearbox.md) |
 | I need pilot production or repeatable volume manufacturing. | [OEM Volume Manufacturing & Delivery](oem-volume-manufacturing-delivery.md) |
 
-Further resources: [Failure & Durability Redesign](gearbox-failure-analysis-durability-redesign.md) · [Custom Manufacturing](custom-transmission-manufacturing.md) · [Prototype to Production](prototype-to-production.md) · [Confidential Engineering & NDA](confidential-engineering.md).
+Further resources: [Custom Precision Gear Manufacturing](custom-precision-gear-manufacturing.md) · [Failure & Durability Redesign](gearbox-failure-analysis-durability-redesign.md) · [Custom Manufacturing](custom-transmission-manufacturing.md) · [Prototype to Production](prototype-to-production.md) · [Confidential Engineering & NDA](confidential-engineering.md).
 
 ## Start With the Motion Problem, Not the Catalog
 
