@@ -18,6 +18,8 @@ The public SigGear catalog is not the full scope of the company's work. Many cus
 
 SigGear's core capability is to take a transmission requirement from **engineering review → prototype → design refinement → repeatable manufacturing**, using standard products as public starting points where useful.
 
+**Engineering scope:** [Individual precision gears](custom-precision-gear-manufacturing.md) · [Planetary gearheads](custom-planetary-gearbox.md) / [Cycloidal transmissions](custom-cycloidal-transmission.md) · [Motor + gearhead](motor-gearbox-integration.md) · [Integrated joint and compact drive systems](robot-joint-actuator-development.md).
+
 ## Choose Your Starting Point
 
 | Your situation | Engineering resources |
