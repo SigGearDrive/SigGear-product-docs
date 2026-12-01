@@ -1,10 +1,11 @@
 schema_version: 1
 catalog_id: siggear-8-42mm-planetary-gearboxes
-catalog_title: SigGear Miniature & Compact Planetary Gearboxes
+catalog_title: SigGear Micro, Miniature & Compact Planetary Gearheads
 brand: SigGear
 manufacturer:
   legal_name: Guangdong SigGear Drive Intelligent Technology Co., Ltd.
-  website: https://siggeardrive.github.io/SigGear-product-docs/
+  website: https://www.siggear.com/
+  engineering_website: https://siggeardrive.github.io/SigGear-product-docs/
   contact_name: Wanrong Wang
   contact_role: International Sales / Sales Engineer
   contact_email: luffy@siggear.com
@@ -18,6 +19,8 @@ distribution_scope:
   publication_unit: product_family_reference
   final_ordering_configuration: configuration_dependent
   public_cad_policy: simplified_external_interface_reference_only
+  github_full_assembly_reference: 12_published_original_assemblies
+  external_full_assembly_import: separate_platform_review_required
   controlled_cad_policy: request_after_model_stage_ratio_and_motor_interface_review
 
 shared_classification:
@@ -44,48 +47,48 @@ records:
   - source_record: data/products/8p-planetary-gearbox.yml
     catalog_reference: 8P
     market_size_class: micro
-    external_name: SigGear 8P 8 mm Micro Planetary Gearbox
+    external_name: SigGear 8P 8 mm Micro Precision Planetary Gearhead
   - source_record: data/products/10p-planetary-gearbox.yml
     catalog_reference: 10P
     market_size_class: micro
-    external_name: SigGear 10P 10 mm Micro Planetary Gearbox
+    external_name: SigGear 10P 10 mm Micro Precision Planetary Gearhead
   - source_record: data/products/12p-planetary-gearbox.yml
     catalog_reference: 12P
     market_size_class: micro
-    external_name: SigGear 12P 12 mm Micro Planetary Gearbox
+    external_name: SigGear 12P 12 mm Micro Precision Planetary Gearhead
   - source_record: data/products/14p-planetary-gearbox.yml
     catalog_reference: 14P
     market_size_class: micro
-    external_name: SigGear 14P 14 mm Micro Planetary Gearbox
+    external_name: SigGear 14P 14 mm Micro Precision Planetary Gearhead
   - source_record: data/products/16p-planetary-gearbox.yml
     catalog_reference: 16P
     market_size_class: micro
-    external_name: SigGear 16P 16 mm Micro Planetary Gearbox
+    external_name: SigGear 16P 16 mm Micro Precision Planetary Gearhead
   - source_record: data/products/20p-planetary-gearbox.yml
     catalog_reference: 20P
     market_size_class: miniature
-    external_name: SigGear 20P 20 mm Miniature Planetary Gearbox
+    external_name: SigGear 20P 20 mm Miniature Precision Planetary Gearhead
   - source_record: data/products/22p-planetary-gearbox.yml
     catalog_reference: 22P
     market_size_class: miniature
-    external_name: SigGear 22P 22 mm Miniature Planetary Gearbox
+    external_name: SigGear 22P 22 mm Miniature Precision Planetary Gearhead
   - source_record: data/products/24p-planetary-gearbox.yml
     catalog_reference: 24P
     market_size_class: miniature
-    external_name: SigGear 24P 24 mm Miniature Planetary Gearbox
+    external_name: SigGear 24P 24 mm Miniature Precision Planetary Gearhead
   - source_record: data/products/28p-planetary-gearbox.yml
     catalog_reference: 28P
     market_size_class: miniature
-    external_name: SigGear 28P 28 mm Miniature Planetary Gearbox
+    external_name: SigGear 28P 28 mm Miniature Precision Planetary Gearhead
   - source_record: data/products/32p-planetary-gearbox.yml
     catalog_reference: 32P
     market_size_class: miniature
-    external_name: SigGear 32P 32 mm Miniature Planetary Gearbox
+    external_name: SigGear 32P 32 mm Miniature Precision Planetary Gearhead
   - source_record: data/products/36p-planetary-gearbox.yml
     catalog_reference: 36P
     market_size_class: compact
-    external_name: SigGear 36P 36 mm Compact Planetary Gearbox
+    external_name: SigGear 36P 36 mm Compact Precision Planetary Gearhead
   - source_record: data/products/42p-planetary-gearbox.yml
     catalog_reference: 42P
     market_size_class: compact
-    external_name: SigGear 42P 42 mm Compact Planetary Gearbox
+    external_name: SigGear 42P 42 mm Compact Precision Planetary Gearhead
