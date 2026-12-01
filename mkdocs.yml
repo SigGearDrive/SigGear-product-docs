@@ -98,7 +98,6 @@ extra_javascript:
   - assets/javascripts/design-in-review.js
   - assets/javascripts/pilot-preparation.js
   - assets/javascripts/production-release.js
-  - assets/javascripts/organization-schema.js
 
 markdown_extensions:
   - admonition
