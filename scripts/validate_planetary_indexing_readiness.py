@@ -204,6 +204,54 @@ def check_custom_engineering_entry_readiness() -> None:
             "Homepage schema lost approved engineering positioning")
 
 
+def check_static_company_entity() -> None:
+    """Validate the static organization and two public hub-motor identities."""
+    official = "https://www.siggear.com/"
+    entity_id = official + "#organization"
+    legal_name = "Guangdong SigGear Drive Intelligent Technology Co., Ltd."
+    for target in ("/", "/company/about-siggear/", "/contact/"):
+        html = html_path(target).read_text(encoding="utf-8")
+        matches = re.findall(
+            r'<script type="application/ld\+json" data-siggear-seo-schema="organization">(.*?)</script>',
+            html, re.S,
+        )
+        require(len(matches) == 1, f"Expected one static Organization: {target}")
+        org = json.loads(matches[0])
+        require(org.get("@type") == "Organization" and org.get("@id") == entity_id
+                and org.get("url") == official and org.get("legalName") == legal_name
+                and org.get("alternateName") == "SigGear", f"Wrong organization identity: {target}")
+        require(org.get("email") == "luffy@siggear.com"
+                and (org.get("contactPoint") or {}).get("email") == "luffy@siggear.com",
+                f"Organization contact mismatch: {target}")
+        require(org.get("foundingDate") == "2008" and
+                (org.get("address") or {}).get("postalCode") == "523590",
+                f"Company facts mismatch: {target}")
+        require(org.get("logo") == BASE + "/assets/brand/siggear-official-wordmark-white-background.png",
+                "Unexpected company logo")
+        require((SITE / "assets/brand/siggear-official-wordmark-white-background.png").is_file(),
+                "Missing published official logo")
+        require(set(org.get("sameAs", [])) == {
+            "https://github.com/SigGearDrive",
+            "https://www.youtube.com/@siggeardrive",
+            "https://www.linkedin.com/company/siggear-gearbox/",
+        }, f"Corporate profile mismatch: {target}")
+        require("organization-schema.js" not in html, f"Legacy dynamic Organization loader: {target}")
+
+    for slug, identifier in (("sg2877", "SG-2877"), ("sg2878", "SG-2878")):
+        target = f"/products/hub-gear-motors/{slug}/"
+        html = html_path(target).read_text(encoding="utf-8")
+        match = re.search(
+            r'<script type="application/ld\+json" data-siggear-seo-schema="model-page">(.*?)</script>',
+            html, re.S,
+        )
+        require(bool(match), f"Hub model ItemPage missing: {target}")
+        model = json.loads(match.group(1))
+        require(model.get("@type") == "ItemPage"
+                and (model.get("publisher") or {}).get("@id") == entity_id
+                and (model.get("mainEntity") or {}).get("identifier") == identifier,
+                f"Hub model identity mismatch: {target}")
+
+
 def check_sitemap_membership() -> None:
     sitemap = SITE / "sitemap.xml"
     require(sitemap.is_file(), "Generated sitemap.xml missing")
@@ -355,6 +403,7 @@ def main() -> None:
     check_model_specific_search_metadata()
     check_priority_gearhead_hub_metadata()
     check_custom_engineering_entry_readiness()
+    check_static_company_entity()
     check_sitemap_membership()
     check_robots()
     check_source_hub_links()
