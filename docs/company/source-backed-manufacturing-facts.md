@@ -9,6 +9,10 @@ This page collects **publicly verifiable company-level manufacturing facts** tha
 
 It is intentionally separate from model-specific product claims.
 
+**Public evidence index:** [Manufacturing equipment](manufacturing-equipment-inspection-capability.md) · [Original factory and inspection photos](manufacturing-and-quality-evidence.md) · [Released test records](../engineering-center/testing-and-validation-evidence.md) · [Certification and factory assessment overview](certifications.md) · [Confidential engineering & NDA](../custom-engineering/confidential-engineering.md).
+
+Published company figures retain their original source dates; historical figures are not a statement of current staffing, capacity or project counts.
+
 ## 1. Standard Products and Custom Products Are Both Part of SigGear
 
 SigGear's official 2025 product catalog separates the business into:
@@ -43,7 +47,7 @@ This is the strongest public source for SigGear's **prototype → pilot → repe
 
 [Open the Official 2025 Catalog](https://www.siggear.com/uploads/Catalog-of-SigGear-20250516.pdf){ .md-button .md-button--primary }
 
-## 3. Factory Scale: Current Public Source Is 20,000+ m²
+## 3. Factory Scale: November 2025 Public Source Is 20,000+ m²
 
 SigGear's newer official company profile, published in November 2025, states that the company operates from a standalone factory of **over 20,000 square meters** in Sunflower Smart Park, Xiegang Town, Dongguan.
 
@@ -58,7 +62,7 @@ Official sources:
 
 The May 2025 catalog predates the September 2025 relocation / expansion and therefore contains an older factory-area figure.
 
-For current public company descriptions, use the **newer 20,000+ m² source** rather than the older catalog-area figure.
+When citing published factory area, use the **November 2025 20,000+ m² source** rather than the older catalog-area figure. This is a dated public-source figure.
 
 ## 4. Public Shipment Evidence
 
