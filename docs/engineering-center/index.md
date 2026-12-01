@@ -5,6 +5,12 @@ description: Download SigGear motor datasheets, 8–42 mm planetary gearbox engi
 
 # SigGear Engineering Center
 
+[**Planetary Gearheads · PDF / 2D / STEP**](../engineering-resources/planetary-gearboxes/public-cad-release-v1.md){ .md-button .md-button--primary }
+[**Motor Datasheets · PDF**](../engineering-resources/motors/index.md){ .md-button }
+[**Robot Joint & Cycloidal Modules · PDF / 2D / STEP**](../engineering-resources/robot-joint-actuators/quick-downloads.md){ .md-button }
+
+[Custom Engineering & OEM](../custom-engineering/index.md) · [Manufacturing & Quality Evidence](../company/manufacturing-and-quality-evidence.md) · [Testing & Validation Evidence](testing-and-validation-evidence.md)
+
 SigGear's public engineering resources are designed to support both **standard-product evaluation and custom transmission development**. The released products are public reference platforms; many customer-specific products and production programs remain confidential.
 
 This Engineering Center is organized around the way an engineer normally evaluates a transmission product:
@@ -12,10 +18,6 @@ This Engineering Center is organized around the way an engineer normally evaluat
 **find a relevant model -> check the published data -> evaluate the mechanical interface -> test a sample -> freeze the configuration for design-in.**
 
 Use the public resources below for preliminary engineering evaluation. Robot actuator and planetary gearbox engineering documents include public datasheets, STEP models, mechanical-interface references and measured test data where released. Configuration-specific production drawings, driver/firmware documentation and other controlled files are supplied according to the selected product and project stage.
-
-[**Robot Joint Files · PDF / 2D / STEP**](../engineering-resources/robot-joint-actuators/quick-downloads.md){ .md-button .md-button--primary }
-[**8–42 mm Planetary Gearbox Downloads**](../products/planetary-gearboxes/8-42mm-planetary-gear-reducer.md){ .md-button }
-[**Motor Datasheets · 37 PDFs**](../engineering-resources/motors/index.md){ .md-button }
 
 ## Start by What You Need to Do
 

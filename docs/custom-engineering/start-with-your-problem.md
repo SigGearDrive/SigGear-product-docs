@@ -16,6 +16,10 @@ Many precision transmission projects do not start with a catalog model.
 
 They start with a practical engineering problem:
 
+> **“I have an idea or an application, but no complete design.”**
+
+A short description of the required motion, available space and operating conditions is enough to begin a feasibility discussion. Share target speed, estimated load or duty cycle if known. Drawings, a selected motor and a confirmed ratio are not prerequisites.
+
 > **“Here is my motor.”**
 
 > **“Here is our drawing.”**

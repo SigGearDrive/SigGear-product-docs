@@ -168,7 +168,6 @@ nav:
           - Overview: products/robot-joint-actuators/index.md
           - SG6010C: products/robot-joint-actuators/sg6010c.md
           - SG6010HB: products/robot-joint-actuators/sg6010hb.md
-          - SG6010HB: products/robot-joint-actuators/sg6010hb.md
           - SG6010D: products/robot-joint-actuators/sg6010d.md
           - SG8021: products/robot-joint-actuators/sg8021.md
       - Cycloidal Joint Modules:
@@ -186,21 +185,19 @@ nav:
           - Overview: products/flat-bldc-motors/index.md
   - Custom Engineering & OEM:
       - Overview: custom-engineering/index.md
-      - Start Your Project:
-          - Start With Your Motor / Drawing / Problem: custom-engineering/start-with-your-problem.md
-          - Custom Gearbox From Drawing / STEP: custom-engineering/custom-gearbox-from-drawing-cad.md
-      - Gearhead Design & Redesign:
-          - Custom Planetary Gearbox: custom-engineering/custom-planetary-gearbox.md
-          - Existing Gearbox Replacement & Redesign: custom-engineering/replacement-planetary-gearhead.md
+      - Choose Your Project:
+          - Concept & Application Review: custom-engineering/start-with-your-problem.md
+          - Build-to-Print / Drawing / STEP: custom-engineering/custom-gearbox-from-drawing-cad.md
+          - Sample Replacement & Redesign: custom-engineering/replacement-planetary-gearhead.md
+          - Motor & Gearhead Integration: custom-engineering/motor-gearbox-integration.md
+          - Custom Ratio, Interface & Performance: custom-engineering/custom-planetary-gearbox.md
+          - OEM Volume Manufacturing & Delivery: custom-engineering/oem-volume-manufacturing-delivery.md
+      - Further Engineering Resources:
           - Gearbox Failure & Durability Redesign: custom-engineering/gearbox-failure-analysis-durability-redesign.md
-          - Motor + Gearbox Integration: custom-engineering/motor-gearbox-integration.md
-      - Robot Joints & Cycloidal Drives:
           - Custom Cycloidal Transmission: custom-engineering/custom-cycloidal-transmission.md
           - Robot Joint & Compact Actuator: custom-engineering/robot-joint-actuator-development.md
-      - Prototype to OEM Volume Production:
           - Custom Manufacturing & Volume Production: custom-engineering/custom-transmission-manufacturing.md
           - Prototype to Design-In and Production: custom-engineering/prototype-to-production.md
-          - OEM Volume Manufacturing & Delivery: custom-engineering/oem-volume-manufacturing-delivery.md
   - Applications:
       - Applications Overview: applications/index.md
       - Planetary Gearheads & Small Mechanisms:
