@@ -40,6 +40,8 @@ Use the public resources below for preliminary engineering evaluation. Robot act
 | Verify company-level factory, equipment and shipment facts | [Source-Backed Manufacturing Facts](../company/source-backed-manufacturing-facts.md) |
 | Review gear processing, CMM and test equipment | [Manufacturing Equipment & Inspection Capability](../company/manufacturing-equipment-inspection-capability.md) |
 | Review real test / metrology capability and released test records | [Testing, Metrology & Validation Evidence](testing-and-validation-evidence.md) |
+| Review published quality-system and factory assessment information | [Certification & Factory Assessment Overview](../company/certifications.md) |
+| Discuss confidentiality before sharing protected project files | [Confidential Engineering & NDA](../custom-engineering/confidential-engineering.md) |
 | Request configuration-specific files or a sample | [Request STEP, Sample or Engineering Review](mailto:luffy@siggear.com?subject=SigGear%20Engineering%20Inquiry) |
 
 ## Robot Joint Actuator Downloads
