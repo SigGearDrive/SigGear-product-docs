@@ -8,6 +8,12 @@ Yes. Send target motion, space and known speed/load or conditions. Drawing, moto
 
 [Concept & application review](../custom-engineering/start-with-your-problem.md)
 
+## Can SigGear manufacture individual precision gears, not only complete gearheads?
+
+Yes, subject to engineering and manufacturing feasibility. Start with a drawing, STEP, authorized sample or application requirement; confirm gear geometry, material, tolerances, inspection and quantity per project.
+
+[Custom precision gear manufacturing](../custom-engineering/custom-precision-gear-manufacturing.md)
+
 ## Can SigGear manufacture from my drawing or STEP model?
 
 Yes. Drawings, STEP or authorized samples support manufacturability, interface and prototype review. Confirm material, tolerances and production requirements.
@@ -47,6 +53,8 @@ Use public reference products, original equipment photos, released files and sou
 [Equipment & inspection capability](../company/manufacturing-equipment-inspection-capability.md)
 
 [Source-backed facts](../company/source-backed-manufacturing-facts.md)
+
+[Arrange confidentiality before sharing protected files](../custom-engineering/confidential-engineering.md)
 
 [luffy@siggear.com](mailto:luffy@siggear.com?subject=SigGear%20Engineering%20Inquiry)
 
