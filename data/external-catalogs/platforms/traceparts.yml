@@ -1,6 +1,11 @@
 schema_version: 1
 platform: TraceParts
 publishing_method: Smart-Publishing
+existing_public_listing_register: data/external-catalogs/platforms/traceparts-model-urls-2026-10-14.yml
+existing_listing_policy: preserve_existing_Product_ID_and_PartNumber
+cad_import_policy: simplified_4_stage_reference
+separate_github_full_assembly_release: 12_published_reference_assemblies
+full_assembly_external_import: separate_platform_review_required
 catalog_source: data/external-catalogs/planetary-gearboxes.yml
 
 official_template_status:
