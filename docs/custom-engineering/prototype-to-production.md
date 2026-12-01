@@ -5,12 +5,19 @@ description: Follow the custom gearbox development workflow from feasibility and
 
 # Custom Gearbox & Transmission: Prototype to Volume Production
 
-A working prototype is not production approval. Each project progresses through configuration review, validation and agreed manufacturing milestones.
+## “We Need 20 Prototypes and Later Thousands in Production. Can SigGear Review This?”
 
-[**Sample Validation Workflow**](../engineering-center/sample-validation-workflow.md){ .md-button .md-button--primary }
-[**Design-In Checklist**](../engineering-center/design-in-checklist.md){ .md-button }
-[**Pilot Preparation Review**](../engineering-center/pilot-preparation-review.md){ .md-button }
-[**Production Release Review**](../engineering-center/production-release-review.md){ .md-button }
+**Yes.** SigGear reviews prototype quantity, expected annual volume, motor/mechanism, output targets, envelope and schedule for applicable custom gearbox and precision transmission programs. Prototype validation, design freeze, inspection definition and pilot preparation precede repeat production.
+
+**Public production evidence:** The official 2025 catalog describes sample development, small-batch verification, mass production and delivery. [Review source-backed manufacturing facts](../company/source-backed-manufacturing-facts.md).
+
+For production planning, share your prototype and pilot quantities, expected batch size, target launch date and any packaging or inspection requirements. SigGear reviews the controlled configuration, drawing revision, material and assembly requirements with the customer before a pilot or repeat manufacturing decision. A successful first sample alone is not production approval.
+
+[Discuss Prototype → Volume Project](mailto:luffy@siggear.com?subject=SigGear%20Engineering%20Inquiry%20-%20Prototype%20to%20Production){ .md-button .md-button--primary }
+
+**Project-specific boundary:** Company-wide evidence does not establish model-specific capacity, lead time, lifetime or inspection plans.
+
+[Send Your Drawing or Requirement](mailto:luffy@siggear.com?subject=Prototype%20to%20Production%20Transmission%20Project){ .md-button }
 
 ## Typical Development Path
 
