@@ -5,7 +5,9 @@ description: "Compare 12 planetary gearhead sizes by stage-dependent reduction r
 
 # Precision Planetary Gearheads | 8–42 mm
 
-## Compare All 12 Gearhead Models — Ratio, Torque & Files
+## All 12 Gearhead Models — Direct Downloads
+
+Compare nominal outer diameters from **8 mm to 42 mm**, reduction ratios and rated allowable torque.
 
 | Model | Reduction ratio · rated allowable torque* | Datasheet | 2D Drawing PDF | Full Assembly STEP | Simplified STEP |
 | --- | --- | --- | --- | --- | --- |
