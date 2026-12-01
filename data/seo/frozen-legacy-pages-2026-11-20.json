@@ -6,8 +6,9 @@
   "pages": [
     {
       "path": "docs/custom-engineering/motor-gearbox-integration.md",
-      "git_blob_sha": "9e0cc811df353fff46bb7f1a11cc1a65eb23a4bf",
-      "contact_email_exception": "2026-11-23: owner explicitly requested all published SigGear contact emails become luffy@siggear.com; only prior contact address changed, engineering/SEO text preserved."
+      "git_blob_sha": "c926df97b0ba2ea1d3309e9cc6fbb501539c350d",
+      "contact_email_exception": "2026-11-23: owner explicitly requested all published SigGear contact emails become luffy@siggear.com; only prior contact address changed, engineering/SEO text preserved.",
+      "keyword_mapping_exception": "2026-12-01: Owner explicitly requested the three SEO optimizations in 05.07, including the motor integration search title. Frontmatter title only; body, specifications, downloads and URL unchanged. Source remains frozen."
     },
     {
       "path": "docs/applications/planetary-gearbox-application-families.md",
@@ -21,8 +22,9 @@
     },
     {
       "path": "docs/engineering-resources/planetary-gearboxes/index.md",
-      "git_blob_sha": "314518f7e644b23273727214d78dab60312586c1",
-      "layout_order_exception": "2026-11-23: owner explicitly requested product documentation to place engineering file downloads first, corresponding real product imagery immediately below, and configuration/customization material afterward; this page's sections are reordered with no changed data, downloads or URLs. The page remains frozen after this approved layout change."
+      "git_blob_sha": "1f39bfe9d9a3876fca133ba0b17a9039ac4f48f2",
+      "layout_order_exception": "2026-11-23: owner explicitly requested product documentation to place engineering file downloads first, corresponding real product imagery immediately below, and configuration/customization material afterward; this page's sections are reordered with no changed data, downloads or URLs. The page remains frozen after this approved layout change.",
+      "keyword_mapping_exception": "2026-12-01: Owner explicitly requested 05.07 differentiation of the four planetary resource pages. Clarify online specifications/interface role and remove repeated marketing copy; all original direct download links, data rows, genuine image and URL retained. Source remains frozen."
     },
     {
       "path": "docs/selection-guides/miniature-planetary-gearbox-selection-guide.md",
