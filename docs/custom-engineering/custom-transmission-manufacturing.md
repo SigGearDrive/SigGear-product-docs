@@ -25,7 +25,9 @@ From individual precision gears to complete drive systems. SigGear reviews the m
 
 ## Source-Backed Company Manufacturing Facts
 
-2025 catalog: standard and non-standard customization, sample development, small-batch verification, mass production and delivery. 2025 company profile: factory over 20,000 m²; Q1 2025 shipments exceeded 550,000 units (historical company-wide figures, not model-specific capacity).
+**3,400+** custom projects since 2008 · **1,418+** prototype sets developed January–November 2026 · **380** employees · **20** R&D and engineering personnel (company-reported, November 30, 2026).
+
+2025 public sources: factory over 20,000 m²; Q1 shipments exceeded 550,000 units. These are historical company-wide figures, not current model-specific capacity.
 
 [Source-Backed Manufacturing Facts](../company/source-backed-manufacturing-facts.md) · [Supplier Qualification Guide](../selection-guides/custom-gearbox-manufacturer-supplier-qualification.md)
 
