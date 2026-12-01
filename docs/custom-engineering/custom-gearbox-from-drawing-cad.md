@@ -1,5 +1,5 @@
 ---
-title: Custom Gearbox Manufacturer From Customer Drawing, STEP or Sample | SigGear
+title: "Custom Gearbox from Drawing or STEP | SigGear"
 description: Can SigGear manufacture or modify a custom gearbox from a customer drawing, STEP model or physical sample? Yes. Review can cover interfaces, ratio, shaft, flange, housing, load, prototype validation and repeat production.
 ---
 
