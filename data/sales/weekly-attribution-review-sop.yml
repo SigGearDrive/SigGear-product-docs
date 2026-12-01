@@ -34,6 +34,7 @@ data_sources:
     role: planetary_search_identity_change_log
   ga4:
     metrics:
+      - email_click
       - sessions
       - active_users
       - cad_download_click
@@ -55,6 +56,9 @@ data_sources:
     custom_dimensions:
       - inquiry_origin
     interpretation:
+      email_click: mailto_click_only_not_sent_or_received_email
+      legacy_public_form: historical_only_since_2026_11_23
+      event_overlap: do_not_sum_email_click_and_planetary_inquiry_click_as_distinct_contacts
       inquiry_origin: first_party_entry_page_or_unknown_not_proof_of_ai_referral
       online_submit_attempt: not_proof_of_inbox_receipt_or_qualified_lead
     role: site_engineering_intent_and_project_lifecycle
