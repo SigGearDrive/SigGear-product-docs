@@ -1,6 +1,6 @@
 ---
-title: 8–42 mm Planetary Gearbox STEP, 2D & Datasheet Downloads | SigGear
-description: Download all 12 SigGear planetary gearbox PDF datasheets, original 2D outline drawings and full assembly STEP files for 8P–42P, with model-specific specifications.
+title: "Planetary Gearhead STEP, 2D & PDF Downloads | SigGear"
+description: "Download all 12 SigGear 8–42 mm planetary gearhead datasheet PDFs, original 2D drawings and full assembly STEP files without registration."
 ---
 
 # 8–42 mm Planetary Gearbox STEP & Datasheet Downloads
@@ -37,18 +37,7 @@ description: Download all 12 SigGear planetary gearbox PDF datasheets, original 
 
 ## If the Standard STEP Does Not Fit Your Project
 
-The 12 published models are public reference platforms. A custom project can start from the real constraint instead of forcing the mechanism to fit a standard model.
-
-[**I Already Have a Motor**](../../custom-engineering/custom-planetary-gearbox.md){ .md-button .md-button--primary }
-[**I Have a Drawing / STEP**](../../custom-engineering/custom-gearbox-from-drawing-cad.md){ .md-button }
-[**Replace / Redesign Existing Gearbox**](../../custom-engineering/gearbox-failure-analysis-durability-redesign.md){ .md-button }
-[**Prototype → Volume Production**](../../custom-engineering/oem-volume-manufacturing-delivery.md){ .md-button }
-
-**Have a model in mind or need a custom version?** [**Request a sample / engineering quote**](mailto:luffy@siggear.com?subject=SigGear%20Engineering%20Inquiry%20-%20Product%20Inquiry){ .md-button }
-
-**Factory proof:** [Manufacturing & Quality Evidence](../../company/manufacturing-and-quality-evidence.md) · [Source-Backed Manufacturing Facts](../../company/source-backed-manufacturing-facts.md) · [Equipment & Inspection Capability](../../company/manufacturing-equipment-inspection-capability.md)
-
-**Choose by diameter:** [Micro 8–16 mm](../../products/planetary-gearboxes/micro-planetary-gearheads-8-16mm.md) · [Miniature 20–32 mm](../../products/planetary-gearboxes/miniature-planetary-gearheads-20-32mm.md) · [Compact 36–42 mm](../../products/planetary-gearboxes/compact-planetary-gearheads-36-42mm.md) · [Motor-only PDFs](../motors/index.md)
+[Custom Engineering](../../custom-engineering/index.md) · [Motor Integration](../../custom-engineering/motor-gearbox-integration.md) · [Email luffy@siggear.com](mailto:luffy@siggear.com)
 
 **Jump to model:** [8P](#8p-downloads) · [10P](#10p-downloads) · [12P](#12p-downloads) · [14P](#14p-downloads) · [16P](#16p-downloads) · [20P](#20p-downloads) · [22P](#22p-downloads) · [24P](#24p-downloads) · [28P](#28p-downloads) · [32P](#32p-downloads) · [36P](#36p-downloads) · [42P](#42p-downloads)
 
