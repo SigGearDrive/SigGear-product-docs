@@ -18,12 +18,18 @@ The public SigGear catalog is not the full scope of the company's work. Many cus
 
 SigGear's core capability is to take a transmission requirement from **engineering review → prototype → design refinement → repeatable manufacturing**, using standard products as public starting points where useful.
 
-[Start With Your Motor / Drawing / Problem](start-with-your-problem.md){ .md-button .md-button--primary }
-[Custom Gearbox From Drawing / STEP](custom-gearbox-from-drawing-cad.md){ .md-button }
-[Gearbox Failure & Durability Redesign](gearbox-failure-analysis-durability-redesign.md){ .md-button }
-[OEM Volume Manufacturing & Delivery](oem-volume-manufacturing-delivery.md){ .md-button }
-[Custom Manufacturing & Volume Production](custom-transmission-manufacturing.md){ .md-button }
-[Prototype → Design-In → Production](prototype-to-production.md){ .md-button }
+## Choose Your Starting Point
+
+| Your situation | Engineering resources |
+| --- | --- |
+| I have a concept or a motion problem, but no finished design. | [Concept & Application Review](start-with-your-problem.md) |
+| I have drawings or a STEP model. | [Build-to-Print Review](custom-gearbox-from-drawing-cad.md) |
+| I need to replace or improve an existing gearbox. | [Sample Replacement & Redesign](replacement-planetary-gearhead.md) |
+| I have a motor and need a matching gearhead. | [Motor & Gearhead Integration](motor-gearbox-integration.md) |
+| I need a special ratio, shaft, housing or operating performance. | [Custom Planetary Gearhead Engineering](custom-planetary-gearbox.md) |
+| I need pilot production or repeatable volume manufacturing. | [OEM Volume Manufacturing & Delivery](oem-volume-manufacturing-delivery.md) |
+
+Further resources: [Failure & Durability Redesign](gearbox-failure-analysis-durability-redesign.md) · [Custom Manufacturing](custom-transmission-manufacturing.md) · [Prototype to Production](prototype-to-production.md).
 
 ## Start With the Motion Problem, Not the Catalog
 
