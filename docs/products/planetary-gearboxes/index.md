@@ -1,9 +1,9 @@
 ---
-title: Precision Planetary Gearboxes 8–42 mm | SigGear
-description: Explore SigGear 8–42 mm precision planetary gearboxes in 12 Micro, Miniature and Compact sizes. Compare models, PDF datasheets, 2D drawings and full STEP files.
+title: "Precision Planetary Gearhead Series | SigGear"
+description: "Browse the Micro, Miniature and Compact planetary gearhead families, 8–42 mm, with real product photos and engineering file access."
 ---
 
-# Precision Planetary Gearboxes
+# Precision Planetary Gearheads
 
 [**All 12 PDFs, 2D drawings & full STEP files**](../../engineering-resources/planetary-gearboxes/public-cad-release-v1.md){ .md-button .md-button--primary }
 
@@ -16,10 +16,7 @@ description: Explore SigGear 8–42 mm precision planetary gearboxes in 12 Micro
   <figcaption>Original SigGear 8–42 mm planetary gearhead lineup photograph · Select a model for its own image and engineering data.</figcaption>
 </figure>
 
-**These 8–42 mm planetary gearboxes are public reference platforms.** Choose a size, inspect rated torque and download original engineering files. If the project requires a different ratio, shaft, motor interface, flange, housing or production configuration, SigGear can review a custom gearbox / gearhead rather than limiting the project to the standard catalogue.
-
-[**Custom Manufacturing & Volume Production**](../../custom-engineering/custom-transmission-manufacturing.md){ .md-button .md-button--primary }
-[**Custom Planetary Gearbox Engineering**](../../custom-engineering/custom-planetary-gearbox.md){ .md-button }
+The 12 published sizes are public reference platforms. [Custom gearhead engineering](../../custom-engineering/custom-planetary-gearbox.md) is available for project-specific requirements.
 
 | Planetary gearbox series | Sizes | Select and download |
 | --- | --- | --- |
