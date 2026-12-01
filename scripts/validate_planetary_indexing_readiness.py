@@ -123,6 +123,8 @@ def check_priority_gearhead_hub_metadata() -> None:
     """Prevent priority hubs and OEM application articles from losing SEO titles."""
     priority_sources = [
         "index.md",
+        "custom-engineering/custom-precision-gear-manufacturing.md",
+        "custom-engineering/confidential-engineering.md",
         "products/planetary-gearboxes/index.md",
         "products/planetary-gearboxes/8-42mm-planetary-gear-reducer.md",
         "selection-guides/planetary-gearhead-quick-selector.md",
@@ -159,6 +161,47 @@ def check_priority_gearhead_hub_metadata() -> None:
         expected_description = f'<meta name="description" content="{html_escape(description, quote=True)}">'
         require(expected_title in built, f"Priority page title lost to nav label: {source_rel}")
         require(expected_description in built, f"Priority page description lost: {source_rel}")
+
+
+def check_custom_engineering_entry_readiness() -> None:
+    """Check new engineering entries and the homepage publisher, not rankings."""
+    targets = [
+        "/",
+        "/custom-engineering/custom-precision-gear-manufacturing/",
+        "/custom-engineering/confidential-engineering/",
+    ]
+    root = ElementTree.parse(SITE / "sitemap.xml").getroot()
+    ns = {"sm": "http://www.sitemaps.org/schemas/sitemap/0.9"}
+    urls = {node.findtext("sm:loc", default="", namespaces=ns)
+            for node in root.findall("sm:url", ns)}
+    for target in targets:
+        built = html_path(target)
+        require(built.is_file(), f"Engineering entry missing: {target}")
+        html = built.read_text(encoding="utf-8")
+        expected = BASE + target
+        require(expected in urls, f"Engineering entry absent from sitemap: {target}")
+        require(f'<link rel="canonical" href="{expected}">' in html,
+                f"Incorrect engineering entry canonical: {target}")
+        require(not re.search(r'<meta[^>]+name=["\']robots["\'][^>]+noindex', html, re.I),
+                f"Unexpected noindex: {target}")
+
+    home = html_path("/").read_text(encoding="utf-8")
+    script = re.search(
+        r'<script type="application/ld\+json" data-siggear-seo-schema="engineering-home">(.*?)</script>',
+        home, re.S,
+    )
+    require(bool(script), "Engineering homepage WebPage JSON-LD missing")
+    schema = json.loads(script.group(1))
+    require(schema.get("@type") == "WebPage" and schema.get("url") == BASE + "/",
+            "Incorrect engineering homepage schema identity")
+    publisher = schema.get("publisher") or {}
+    require(publisher.get("@id") == "https://www.siggear.com/#organization"
+            and publisher.get("@type") == "Organization"
+            and publisher.get("url") == "https://www.siggear.com/"
+            and publisher.get("name") == "Guangdong SigGear Drive Intelligent Technology Co., Ltd.",
+            "Engineering homepage publisher differs from model-page company identity")
+    require("Precision Transmission Engineering & Manufacturing" in schema.get("name", ""),
+            "Homepage schema lost approved engineering positioning")
 
 
 def check_sitemap_membership() -> None:
@@ -311,6 +354,7 @@ def main() -> None:
     check_built_pages_and_canonicals()
     check_model_specific_search_metadata()
     check_priority_gearhead_hub_metadata()
+    check_custom_engineering_entry_readiness()
     check_sitemap_membership()
     check_robots()
     check_source_hub_links()

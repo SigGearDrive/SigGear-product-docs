@@ -101,6 +101,8 @@ def _planetary_model_source_metadata(page) -> dict:
     product = _product_by_src.get(src)
     priority_hubs = {
         "index.md",
+        "custom-engineering/custom-precision-gear-manufacturing.md",
+        "custom-engineering/confidential-engineering.md",
         "products/planetary-gearboxes/index.md",
         "products/planetary-gearboxes/8-42mm-planetary-gear-reducer.md",
         "products/planetary-gearboxes/micro-planetary-gearheads-8-16mm.md",
@@ -431,6 +433,30 @@ def _planetary_series_schema(page, config) -> dict | None:
     return schema
 
 
+def _engineering_home_schema(page, config) -> dict | None:
+    """Identify the engineering homepage and its actual company publisher."""
+    if page.file.src_uri != "index.md":
+        return None
+
+    metadata = _planetary_model_source_metadata(page)
+    url = _absolute(config, page.url)
+    return {
+        "@context": "https://schema.org",
+        "@type": "WebPage",
+        "@id": url + "#webpage",
+        "name": str(metadata.get("title") or page.title),
+        "description": str(metadata.get("description") or ""),
+        "url": url,
+        "inLanguage": "en",
+        "publisher": {
+            "@id": "https://www.siggear.com/#organization",
+            "@type": "Organization",
+            "name": "Guangdong SigGear Drive Intelligent Technology Co., Ltd.",
+            "url": "https://www.siggear.com/",
+        },
+    }
+
+
 def _json_script(schema: dict, marker: str) -> str:
     payload = json.dumps(schema, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
     return (
@@ -474,6 +500,10 @@ def on_post_page(output: str, page, config, **kwargs) -> str:
     output = _restore_planetary_model_head(output, page, config)
 
     blocks = []
+    engineering_home = _engineering_home_schema(page, config)
+    if engineering_home:
+        blocks.append(_json_script(engineering_home, "engineering-home"))
+
     breadcrumb = _breadcrumbs(page, config)
     if breadcrumb:
         blocks.append(_json_script(breadcrumb, "breadcrumb"))
