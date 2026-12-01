@@ -7,6 +7,8 @@ Public reference for products, engineering downloads, application selection and 
 | Need | Start here |
 | --- | --- |
 | Start a custom transmission or OEM project | [Six engineering starting points](../custom-engineering/index.md) |
+| Develop an individual precision gear or component | [Custom precision gear manufacturing](../custom-engineering/custom-precision-gear-manufacturing.md) |
+| Arrange confidentiality before sharing project files | [Confidential engineering & NDA](../custom-engineering/confidential-engineering.md) |
 | Find released PDF, 2D and STEP files | [Engineering Center](../engineering-center/index.md) |
 | Verify manufacturing and inspection capability | [Manufacturing & quality evidence](../company/manufacturing-and-quality-evidence.md) |
 | Find a specific product model | [Product model index](product-model-index.md) |
