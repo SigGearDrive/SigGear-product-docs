@@ -45,7 +45,7 @@ No registration or inquiry is required to open the public engineering files. Com
 
 ## Planetary Gearbox for BLDC, DC, Stepper or Servo Motors
 
-Motor type alone is not proof of interchangeability. SigGear reviews the **actual** motor operating point, input geometry, duty cycle, continuous load, available ratios and expected test conditions. A published gearhead is a reference platform; special pinions, adapters or interfaces may need custom feasibility review.
+Motor type or diameter alone is not proof of compatibility. Verify loaded operating point, geometry, duty, torque, available ratios and test conditions.
 
 ## 8P–42P Existing-Motor Design-In Workflow
 
@@ -80,14 +80,15 @@ SigGear publishes 32P and 42P motor-integration guides for engineering evaluatio
 
 ## What to Send First
 
-For an initial review, the smallest useful package is **a motor drawing or model, target output speed/load, available space and shaft/mounting requirements**. If known, include your duty cycle, prototype quantity and expected annual volume. Missing values can be confirmed during engineering review.
+Send motor drawing/model, output speed/load, envelope and interfaces; include duty, prototype quantity and annual volume where known.
 
-[**Send Existing Motor / Drawing**](../request-cad-sample-quote.md?start=existing_motor&path=gearbox_only){ .md-button .md-button--primary }
-[**Request Motor + Gearbox Assembly**](../request-cad-sample-quote.md?path=motor_gearbox){ .md-button }
+[**Send Existing Motor / Drawing**](../request-cad-sample-quote.md?start=existing_motor&path=gearbox_only) · [**Request Motor + Gearbox Assembly**](../request-cad-sample-quote.md?path=motor_gearbox)
 
 ## Confidential Development Projects
 
-Public files and [manufacturing / inspection evidence](../company/manufacturing-equipment-inspection-capability.md) help qualify SigGear without disclosing customer designs. Confidential STEP files, drawings and NDA-controlled details can be exchanged privately after the appropriate arrangement.
+Public files and manufacturing evidence support qualification; confidential drawings are exchanged privately after the appropriate arrangement.
+
+[manufacturing / inspection evidence](../company/manufacturing-equipment-inspection-capability.md)
 
 ## Discuss Your Motor + Gearbox Project
 

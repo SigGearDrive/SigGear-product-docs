@@ -11,6 +11,10 @@ description: Need 20 prototypes and later repeat production? SigGear supports cu
 
 **Public production evidence:** The official 2025 catalog describes sample development, small-batch verification, mass production and delivery. [Review source-backed manufacturing facts](../company/source-backed-manufacturing-facts.md).
 
+For production planning, share your prototype and pilot quantities, expected batch size, target launch date and any packaging or inspection requirements. SigGear reviews the controlled configuration, drawing revision, material and assembly requirements with the customer before a pilot or repeat manufacturing decision. A successful first sample alone is not production approval.
+
+[Discuss Prototype → Volume Project](mailto:luffy@siggear.com?subject=SigGear%20Engineering%20Inquiry%20-%20Prototype%20to%20Production){ .md-button .md-button--primary }
+
 **Project-specific boundary:** Company-wide evidence does not establish model-specific capacity, lead time, lifetime or inspection plans.
 
 [Discuss Prototype → Volume Project](mailto:luffy@siggear.com?subject=SigGear%20Engineering%20Inquiry%20-%20Prototype%20to%20Production){ .md-button .md-button--primary }

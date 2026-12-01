@@ -30,51 +30,15 @@ This is an engineering review path, not a promise that every failure can be solv
 
 ## Typical Failure Symptoms to Document
 
-Useful observations can include:
-
-- gear tooth wear
-- pitting or surface damage
-- chipped or broken teeth
-- worn sun gear, planet gear or ring gear
-- carrier or pin damage
-- bearing damage
-- shaft damage
-- increasing backlash over time
-- abnormal noise or vibration
-- overheating
-- lubricant contamination or loss
-- reduced output torque
-- intermittent jamming
-- failure after a repeatable number of cycles
-
-A symptom does not by itself identify the root cause.
-
-For example, tooth wear may relate to load, material, heat treatment, gear geometry, lubrication, alignment, duty cycle, speed, shock load, contamination or several factors together.
+Document tooth wear/pitting/breakage, sun/planet/ring gear, carrier/pin, bearing/shaft damage, backlash growth, noise/vibration, heat, lubricant, torque loss, jamming and failure cycles. Symptoms alone do not establish root cause.
 
 ## What to Send
 
-For a useful first review, provide whatever is available:
-
-1. **failed gearbox / reducer model**
-2. **physical sample**, if available
-3. **old drawing or STEP model**
-4. **photos of worn or broken components**
-5. **motor model and drawing**
-6. **loaded motor speed**
-7. **required output speed / ratio**
-8. **continuous and peak load**
-9. **duty cycle and peak duration**
-10. **approximate operating hours or cycles before failure**
-11. **radial / axial load**, if applied
-12. **operating environment**, if relevant
-13. **what must remain unchanged** — motor, envelope, shaft, mounting or ratio
-14. **prototype quantity and expected production volume**
-
-If detailed files are confidential, the first discussion can begin with non-sensitive dimensions, operating conditions and failure symptoms.
+Send failed unit/model, drawings/STEP/photos, motor and loaded speed, output speed/ratio, continuous/peak load and duration, duty, hours/cycles, radial/axial loads, temperature, lubrication, fixed interfaces and quantities.
 
 ## What the Engineering Review May Examine
 
-Depending on the evidence and the design, possible review areas include:
+Evaluate the following against project evidence. Photos alone do not establish material, heat treatment or lifetime.
 
 | Area | Questions |
 | --- | --- |
@@ -91,105 +55,40 @@ Depending on the evidence and the design, possible review areas include:
 | Assembly | Are alignment, preload, fits or assembly conditions relevant? |
 | Environment | Temperature, contamination or other external conditions where applicable |
 
-The review should be based on project evidence. SigGear does not infer a material, treatment or lifetime claim from photographs alone.
-
 ## Keep the Motor — Redesign the Transmission
 
-Many replacement projects need to keep the existing motor, electronics and machine interfaces.
+Preserve required motor shaft, pilot, bolt pattern, diameter/length, output shaft/flange, speed and machine interface; review internal changes.
 
-In that case the redesigned transmission may need to preserve:
-
-- motor shaft
-- locating pilot
-- mounting-hole pattern
-- total diameter
-- total assembly length
-- output shaft / flange
-- output speed
-- customer mounting interface
-
-while changing one or more internal transmission details.
-
-[Custom Planetary Gearbox for an Existing Motor](custom-planetary-gearbox.md){ .md-button .md-button--primary }
+[Custom Planetary Gearbox for an Existing Motor](custom-planetary-gearbox.md)
 
 ## What SigGear Needs Before Suggesting a Redesign
 
-The first engineering task is to separate **failure evidence** from assumptions.
+Distinguish observations from assumptions. Provide failed parts, motor/loaded speed, ratio, duty/load, failure history, fixed dimensions and prototype quantity.
 
-A useful initial package can be as simple as:
-
-- the failed gearbox or reducer
-- photos of the damaged gear, bearing, shaft or carrier
-- the motor model / drawing and loaded operating speed
-- the required output speed or ratio
-- continuous load and any short-duration peak event
-- approximate hours or cycles before failure
-- the dimensions / interfaces that must remain unchanged
-- prototype quantity and expected production volume
-
-SigGear does not need a finished redesign specification before the first review.
-
-[**Send Failed Gearbox / Evidence for Review**](mailto:luffy@siggear.com?subject=SigGear%20Engineering%20Inquiry%20-%20Replacement%20Gearhead){ .md-button .md-button--primary }
+[**Send Failed Gearbox / Evidence for Review**](mailto:luffy@siggear.com?subject=SigGear%20Engineering%20Inquiry%20-%20Replacement%20Gearhead)
 
 ## From Failure Evidence to Prototype
 
-A practical development path can be:
-
-**Failed Unit / Evidence**  
-→ **Operating-Condition Review**  
-→ **Interface Measurement / Drawing Review**  
-→ **Preliminary Redesign**  
-→ **Prototype**  
-→ **Representative Load / Duty Testing**  
-→ **Design Refinement**
-
-The prototype should be tested against the failure mode that matters to the application rather than only checked for mechanical fit.
+**Failed unit → Operating review → Interface/drawing review → Redesign → Prototype → Representative load/duty test → Refinement.** Validate the relevant failure mode, not just fit.
 
 ## Manufacturing and Inspection Evidence
 
-A durability redesign is only useful if the revised transmission can be manufactured and inspected repeatably.
+Published evidence includes hobbing, shaping, grinding, CNC, CMM, gear/backlash inspection, dynamometer and life testing.
 
-SigGear publishes company-level evidence for gear-processing, dimensional-inspection and test resources including gear hobbing, gear shaping, gear grinding, CNC machining, CMM, gear testing, backlash inspection, dynamometer and life-test capability.
-
-[Gear Manufacturing, CMM & Inspection Capability](../company/manufacturing-equipment-inspection-capability.md){ .md-button }
-[Manufacturing & Quality Evidence](../company/manufacturing-and-quality-evidence.md){ .md-button }
+[Gear Manufacturing, CMM & Inspection Capability](../company/manufacturing-equipment-inspection-capability.md) · [Manufacturing & Quality Evidence](../company/manufacturing-and-quality-evidence.md)
 
 ## From Redesign to Repeat Production
 
-If the replacement is intended for an ongoing product, production requirements should be considered before the redesign is frozen.
+Confirm controlled interfaces, manufacturing and inspection points, material/process, pilot, batches and delivery.
 
-That can include:
-
-- controlled interfaces
-- repeatable component manufacturing
-- inspection points
-- material / process definition where applicable
-- pilot preparation
-- batch manufacturing
-- production delivery planning
-
-[Prototype → Volume Production](prototype-to-production.md){ .md-button }
-[OEM Volume Manufacturing & Delivery Planning](oem-volume-manufacturing-delivery.md){ .md-button }
+[Prototype → Volume Production](prototype-to-production.md) · [OEM Volume Manufacturing & Delivery Planning](oem-volume-manufacturing-delivery.md)
 
 ## What SigGear Does Not Claim From a Failure Photo
 
-SigGear does not automatically claim:
-
-- the exact root cause
-- a guaranteed lifetime
-- zero future wear
-- a perfect replacement
-- 100% compatibility
-- one universal material or heat-treatment solution
-
-Those conclusions require configuration-specific engineering evidence and validation.
+No guaranteed root cause, lifetime, zero wear, perfect compatibility or universal material/heat treatment from photographs. Validate against the configuration and test evidence.
 
 ## Start With the Failed Part
 
-Send the failed gearbox, drawing, motor information, photographs or operating details you already have.
+Email the failed part, drawing, motor or operating evidence.
 
-**Luffy Wang**  
-International Sales / Sales Engineer, SigGear  
-[luffy@siggear.com](mailto:luffy@siggear.com)
-
-[**Start Failure / Durability Review**](mailto:luffy@siggear.com?subject=SigGear%20Engineering%20Inquiry%20-%20Replacement%20Gearhead){ .md-button .md-button--primary }
+[luffy@siggear.com](mailto:luffy@siggear.com) · [**Start Failure / Durability Review**](mailto:luffy@siggear.com?subject=SigGear%20Engineering%20Inquiry%20-%20Replacement%20Gearhead)

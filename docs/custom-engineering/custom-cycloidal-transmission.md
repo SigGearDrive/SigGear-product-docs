@@ -7,94 +7,35 @@ description: Custom cycloidal gearbox and reducer engineering for compact robot 
 
 ## Start From the Joint Requirement, Not the Transmission Assumption
 
-You do not need to decide in advance that the project must use a cycloidal reducer.
+Send continuous/peak torque and duration, speed, diameter/thickness, external loads, motor, duty, backlash/positioning, driver/encoder/communication and prototype/production quantities.
 
-For a compact robot joint, actuator or rotary mechanism, the first engineering review should start from the actual requirements:
-
-- continuous and peak torque
-- required output speed
-- installation diameter and axial length
-- load direction and external loads
-- motor or motor constraints
-- duty cycle
-- backlash / positioning requirement
-- driver, encoder and communication needs
-- prototype and expected production quantity
-
-SigGear can review these inputs and determine whether an existing cycloidal platform, a modified cycloidal configuration, a planetary solution or another arrangement should be evaluated.
-
-[Send Your Joint Requirement](mailto:luffy@siggear.com?subject=Custom%20Cycloidal%20Transmission%20Engineering%20Review){ .md-button .md-button--primary }
-[Request Engineering Review](mailto:luffy@siggear.com?subject=SigGear%20Engineering%20Inquiry){ .md-button }
+[Send Your Joint Requirement](mailto:luffy@siggear.com?subject=Custom%20Cycloidal%20Transmission%20Engineering%20Review) · [Request Engineering Review](mailto:luffy@siggear.com?subject=SigGear%20Engineering%20Inquiry)
 
 ## When a Cycloidal Structure May Be Worth Evaluating
 
-A cycloidal transmission may be considered when a project needs a compact rotary joint with a relatively high torque requirement, limited axial space, controlled backlash and a mechanical architecture that can accommodate the selected cycloidal platform.
-
-This does not mean that cycloidal transmission is always the better choice. Final suitability depends on the complete operating condition, including:
-
-- torque-speed cycle
-- peak duration
-- installation envelope
-- radial and axial loads
-- efficiency requirement
-- thermal condition
-- noise requirement
-- motor and controller selection
-- shock or impact loading
-- required service life
-
-For projects where these trade-offs are still unclear, the engineering review should compare the actual application requirements rather than choosing the transmission type from a general rule.
+Consider cycloidal for compact high-torque rotary joints; compare torque-speed cycle, peak duration, envelope, radial/axial loads, efficiency, backlash, thermal behavior and control before selecting.
 
 ## Common Custom Cycloidal Project Situations
 
 ### The current catalog joint does not fit
 
-The project may require a different:
-
-- outer diameter
-- axial thickness
-- mounting pattern
-- locating feature
-- output interface
-- rear housing
-- cable or connector arrangement
-- driver / encoder configuration
-
-The first step is to identify which requirements are fixed and which can be adjusted.
+Review diameter/thickness, mounting/locating features, output interface, rear housing, connector and driver/encoder.
 
 ### The motor or controller is already selected
 
-A project may start from a customer-selected motor, driver or control architecture.
-
-In that case, useful starting information includes:
-
-- motor drawing and dimensions
-- operating voltage
-- motor speed
-- current / power information
-- shaft and mounting interface
-- driver type
-- encoder or sensor requirement
-- communication interface
-- available total assembly space
-
-The motor, reducer and interface need to be reviewed as one system rather than as independent parts.
+Send motor drawing, voltage, speed, current/power, shaft/mounting, driver, encoder, communication and assembly envelope.
 
 ### The customer needs the reducer or mechanical module only
 
-Some projects use the customer's own motor, encoder or controller. Others require an integrated motor + reducer + driver configuration.
-
-The exact supply scope depends on the selected platform and project requirements and must be confirmed during engineering review.
+Reducer-only, customer motor/control or integrated drive: confirm supply scope for the selected platform.
 
 ### The torque requirement is known but the architecture is not
 
-If you know the output torque, speed and available space but are not sure whether to use a planetary or cycloidal structure, send those conditions first.
-
-SigGear can compare the available reference platforms and identify what needs to be calculated or tested before the transmission structure is fixed.
+Compare architectures against torque, speed, envelope and representative operating conditions.
 
 ## Existing SigGear Cycloidal Reference Platforms
 
-SigGear currently publishes several cycloidal joint-module reference products.
+Published model values do not apply to custom configurations without confirmation.
 
 | Reference model | Published transmission | Published reference data |
 | --- | --- | --- |
@@ -102,32 +43,19 @@ SigGear currently publishes several cycloidal joint-module reference products.
 | [CPM-100-25](../products/cycloidal-joint-modules/cpm100-25.md) | Cycloidal pinwheel, 25:1 | 100 mm OD, 25 Nm rated torque, 75 Nm peak torque, 60 rpm rated output speed |
 | [CPM-78-39](../products/cycloidal-joint-modules/cpm78-39.md) | Cycloidal pinwheel, 39:1 | 78.7 mm OD, 20 Nm rated torque, 52 Nm peak torque, 48 rpm rated output speed |
 
-These values belong to the published reference models only. They must not be transferred to a new diameter, ratio, motor or custom configuration without engineering confirmation.
-
 ## CPM-80-25 as a Public Engineering Reference
 
-CPM-80-25 currently has the most complete public cycloidal Engineering Pack on the SigGear site.
+![CPM-80-25 without integrated driver — public reference image](../assets/images/products/cycloidal-joint-modules/cpm80-25/cpm80-25-no-driver-output-angle.webp){ width="420" loading="lazy" }
 
-Public resources include:
+*Public reference: CPM-80-25, without integrated driver.*
 
-- technical datasheet
-- mechanical-interface reference
-- simplified STEP for the no-driver configuration
-- simplified STEP for the integrated-driver reference configuration
-- measured performance data
+Datasheet, mechanical interface, simplified STEP (with/without driver) and measured performance data are released. Test points at 24/36/48 V are not continuous ratings. Published rated torque: **10 Nm**; peak: **50 Nm**. Confirm current limits, duty, peak duration, temperature and installation.
 
-[View CPM-80-25](../products/cycloidal-joint-modules/cpm80-25.md){ .md-button .md-button--primary }
-[View CPM-80-25 Datasheet](../engineering-resources/cpm80-25/datasheet.md){ .md-button }
-[View Mechanical Interface](../engineering-resources/cpm80-25/mechanical-interface.md){ .md-button }
-[View Measured Performance Data](../engineering-resources/cpm80-25/performance-test-data.md){ .md-button }
-
-The measured performance page contains test points at 24 V, 36 V and 48 V. These measured points are engineering evidence from the released test source and must not be treated as universal continuous operating ratings for a different configuration.
-
-The public rated output torque for CPM-80-25 remains **10 Nm**, with **50 Nm** published peak output torque for preliminary product selection. Peak duration and application suitability require review of the actual current limit, duty cycle, thermal condition and installation.
+[View CPM-80-25](../products/cycloidal-joint-modules/cpm80-25.md) · [View CPM-80-25 Datasheet](../engineering-resources/cpm80-25/datasheet.md) · [View Mechanical Interface](../engineering-resources/cpm80-25/mechanical-interface.md) · [View Measured Performance Data](../engineering-resources/cpm80-25/performance-test-data.md)
 
 ## What Can Be Reviewed for a Custom Project
 
-Depending on the reference platform and engineering feasibility, the following areas may be reviewed:
+Review the following configuration-dependent parameters together; changes can affect performance, life, thermal limits and cost.
 
 | Engineering area | Examples |
 | --- | --- |
@@ -140,95 +68,34 @@ Depending on the reference platform and engineering feasibility, the following a
 | Performance target | torque, speed, backlash, external loads and duty cycle |
 | Assembly | cable, connector and rear-housing arrangement where applicable |
 
-Not every item can be modified independently. A requested change may affect size, torque, speed, efficiency, life, thermal behavior, control hardware or cost.
-
 ## Integrated Driver or External Driver?
 
-The SigGear cycloidal reference products do not all use the same electronics.
-
-For example:
-
-- **CPM-80-25** can be supplied with or without an integrated driver, with driver / encoder / communication details confirmed for the selected configuration.
-- **CPM-100-25** can be supplied with or without an integrated driver, with the final driver / encoder / connector arrangement confirmed in the quotation.
-- **CPM-78-39** uses Hall sensors in its standard catalog configuration and does **not** include an integrated driver or absolute encoder as a standard claim.
-
-Do not assume CAN, RS485, absolute encoder or closed-loop control across all cycloidal models. The electronics must be matched to the quoted configuration.
+**CPM-80-25 / CPM-100-25:** with or without integrated driver; confirm encoder, communication and connectors. **CPM-78-39:** standard Hall sensors, no standard integrated driver or absolute encoder. Do not generalize CAN, RS485 or closed-loop control.
 
 ## What to Send First
 
-A complete specification is not required for the first discussion.
-
-Start with the information you already have:
-
-1. **Application** — robot joint, actuator or other rotary mechanism
-2. **Torque** — continuous and peak requirement if known
-3. **Peak duration** — if a peak torque is important
-4. **Speed** — required output speed
-5. **Installation space** — maximum diameter and axial length
-6. **External loads** — radial / axial / impact conditions if relevant
-7. **Motor / controller** — existing motor or preferred electrical architecture
-8. **Interface** — mounting, shaft, flange or drawing if already defined
-9. **Project stage** — concept, prototype, pilot or production planning
-10. **Quantity** — prototype quantity and expected production volume if known
-
-If torque is not yet defined, send the mechanism geometry, load, arm length or other information that describes the joint.
-
-If the transmission type is not yet defined, send the operating conditions and let the engineering review start from the application.
+Application, continuous/peak torque and duration, speed, envelope, external loads, motor/control, duty, feedback/communication, prototype and volume requirements.
 
 ## Engineering Development Path
 
-A custom cycloidal project may move through:
-
-**Application / Joint Requirement**  
-→ **Feasibility Review**  
-→ **Cycloidal vs. Alternative Transmission Evaluation**  
-→ **Motor / Interface Review**  
-→ **Configuration Drawing**  
-→ **Prototype or Sample**  
-→ **Mechanical / Electrical Test**  
-→ **Parameter or Interface Refinement**  
-→ **Design Confirmation**  
-→ **Pilot Preparation**  
-→ **Production**
-
-The exact sequence depends on the maturity of the customer's design and how much of the motor, control and mechanical architecture has already been fixed.
+**Requirement → Feasibility → Architecture → Motor/interface → Drawing → Prototype → Test → Refinement → Design confirmation → Pilot → Production.**
 
 ## Applications
 
-Cycloidal transmission may be evaluated for compact rotary joints and mechanisms in areas such as:
-
-- humanoid robots
-- quadruped robots
-- robotic arms
-- exoskeletons
-- rehabilitation robots
-- compact industrial rotary axes
-- other mechanisms requiring a compact high-torque joint drive
-
-These are application areas where cycloidal transmission may be relevant. They are not statements that SigGear has a public customer case in every listed application.
+Humanoid and quadruped robots, arms, exoskeletons, rehabilitation and compact rotary axes. Potential applications, not public customer cases.
 
 ## Confidential Custom Projects
 
-Many custom transmission projects involve unreleased products, proprietary mechanisms or customer drawings and therefore cannot be shown publicly.
-
-SigGear uses public reference products, CAD resources, interface drawings and measured test data to demonstrate real engineering capability without exposing confidential customer designs.
+Confidential customer designs are not published; released CAD, interfaces and test data are public reference evidence.
 
 ## Not Sure Whether to Use Planetary or Cycloidal?
 
-Send the application, required output motion and installation constraints first.
+Share torque, speed, space and application before selecting transmission architecture.
 
-The engineering discussion should determine which transmission approach deserves further evaluation.
-
-[Open Custom Precision Transmission Engineering](index.md){ .md-button }
-[View Custom Planetary Gearhead Engineering](custom-planetary-gearbox.md){ .md-button }
+[Open Custom Precision Transmission Engineering](index.md) · [View Custom Planetary Gearhead Engineering](custom-planetary-gearbox.md)
 
 ## Discuss Your Cycloidal Transmission Project
 
-Send the information you already have — even if the ratio, motor or final transmission structure is not defined yet.
+Email the requirements already available.
 
-**Luffy Wang**  
-International Sales / Sales Engineer, SigGear  
-[luffy@siggear.com](mailto:luffy@siggear.com)
-
-[Request Engineering Review](mailto:luffy@siggear.com?subject=SigGear%20Engineering%20Inquiry){ .md-button .md-button--primary }
-[Send Your Joint Requirement](mailto:luffy@siggear.com?subject=Custom%20Cycloidal%20Transmission%20Engineering%20Review){ .md-button }
+[luffy@siggear.com](mailto:luffy@siggear.com) · [Request Engineering Review](mailto:luffy@siggear.com?subject=SigGear%20Engineering%20Inquiry) · [Send Your Joint Requirement](mailto:luffy@siggear.com?subject=Custom%20Cycloidal%20Transmission%20Engineering%20Review)
