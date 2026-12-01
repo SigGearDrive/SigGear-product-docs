@@ -38,6 +38,8 @@ FIELDS = [
     "datasheet_url",
     "mechanical_interface_url",
     "public_step_url",
+    "github_full_assembly_step_url",
+    "github_full_assembly_scope",
     "public_cad_configuration",
     "public_cad_use",
     "controlled_cad_status",
@@ -83,7 +85,7 @@ def build_rows() -> list[dict]:
         step_path = cad.get("public_simplified_step_path", "")
         step_url = base.rstrip("/") + "/" + step_path.removeprefix("docs/") if step_path else ""
 
-        subject = quote(f"{model} Planetary Gearbox Engineering Review")
+        subject = quote(f"{model} Planetary Gearhead Engineering Review")
         inquiry_url = f"mailto:{manufacturer['contact_email']}?subject={subject}"
 
         rows.append(
@@ -108,6 +110,8 @@ def build_rows() -> list[dict]:
                 "datasheet_url": datasheet_url,
                 "mechanical_interface_url": mechanical_url,
                 "public_step_url": step_url,
+                "github_full_assembly_step_url": public_url(base, cad["public_full_assembly_step_path"]) if cad.get("public_raw_assembly_step") else "",
+                "github_full_assembly_scope": "Published reference assembly; separate external platform import review; not universal configuration CAD",
                 "public_cad_configuration": shared["cad_configuration_public"],
                 "public_cad_use": shared["cad_use"],
                 "controlled_cad_status": catalog["distribution_scope"]["controlled_cad_policy"],
