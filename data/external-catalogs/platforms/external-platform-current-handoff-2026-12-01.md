@@ -37,18 +37,22 @@ SigGear is a custom precision transmission manufacturer, supporting customer con
 
 | Platform | Evidence/status as of December 2 | Authorized next action |
 | --- | --- | --- |
-| GlobalSpec / Engineering360 | No current SigGear public supplier listing found in this search; not proof that an account/listing is absent. GlobalSpec's Product Discovery program is paid; inquiry is free. Public maxon Gearboxes and Gearheads datasheet listings and FAULHABER product announcements were found. | Ask sales for existing account/listing status, public manufacturer profile, first four product families, custom services category, indexed public pages, file/link support, pricing and lead reporting. |
+| GlobalSpec / Engineering360 | No current SigGear public supplier listing found in this search; not proof that an account/listing is absent. GlobalSpec's Product Discovery program is paid; inquiry is free. Public maxon Gearboxes and Gearheads datasheet listings and FAULHABER product announcements were found. | Operator already contacted GlobalSpec and confirmed paid admission; defer enrollment and further sales outreach until internal documentation and official website are ready and the operator authorizes the next stage. |
 | Alibaba Verified Supplier | Public listing confirms TÜV Rheinland assessment reference 491806202_P+T, May 28, 2026, listed expiry May 27, 2027. Listing reports legal registration 2021-04-21, 232 employees, 19 R&D engineers and 14,450 m² facility. These may differ in entity, scope and time from newer company-wide figures. | Authorized account owner/assessor to verify scope and update current profile, retaining original assessment. Do not replace historical verified values or interpret gear-motor EMC verification as blanket CE certification. |
 | TraceParts | Existing 12 model IDs retained, historical operator-confirmed STEP AP203 downloads, December 1 spot check 8P/42P. December 2 external web retrieval could not open the two direct model URLs; no evidence that operator-facing links are broken. | Request publisher review of manufacturer description, current three-class Gearhead titles, original technical documents and tracked reverse links. Keep original IDs/URLs. |
-| DirectIndustry | Official exhibitor form exists; current publication/subscription not confirmed. | Follow up existing exhibitor enquiry, not duplicate registration; ask for written terms and sample publicly accessible listing. |
-| 3Dfindit | Manufacturer catalog publication offered by CADENAS; no SigGear manufacturer listing verified. | Confirm existing contact/account; request first-phase catalog feasibility, costs, public discoverability and analytics. |
+| DirectIndustry | Official exhibitor form exists; current publication/subscription not confirmed. | Operator already contacted DirectIndustry and confirmed paid admission; defer enrollment and further sales outreach under the same readiness gate. |
+| 3Dfindit | Manufacturer catalog publication offered by CADENAS; no SigGear manufacturer listing verified. | Operator already contacted CADENAS/3Dfindit and confirmed paid admission; defer enrollment and further sales outreach under the same readiness gate. |
 | Editorial / industry media | No independently commissioned SigGear feature verified in this round. | Offer factual, source-linked company/technology briefing; no manufactured endorsements, confidential examples or paid link schemes. |
 
-### GlobalSpec first enquiry / follow-up
+### Operator decision — paid platforms deferred (December 2, 2026)
+
+The operator confirms all three platforms (GlobalSpec, DirectIndustry and 3Dfindit / CADENAS) have already been contacted and require payment for admission. Do not repeat outreach, registration or purchase. Continue internal product documentation, real evidence assets, official website corrections and existing/free-channel optimization first. Resume paid enrollment only after the operator confirms readiness and approves the commercial decision. Existing Alibaba verification and TraceParts catalog maintenance can continue within authorized access without new paid commitments.
+
+### GlobalSpec enquiry draft — retained for later, not an active task
 
 Official listing program: https://advertising.globalspec.com/list-your-products/
 
-Sales contact publicly listed by GlobalSpec: sales@globalspec.com. Send via the authorized company mailbox or the official inquiry form. No message or form has been submitted by this repository update, and no paid order or terms have been accepted.
+Sales contact publicly listed by GlobalSpec: sales@globalspec.com. Retained for future use only; do not resend unless the operator requests it. No message or form has been submitted by this repository update, and no paid order or terms have been accepted.
 
 Subject: SigGear — Manufacturer Profile and Precision Gearhead Catalog Listing
 
@@ -108,8 +112,8 @@ The following exact values come from the current model YAML records. Ranges span
 ## External publishing checkpoints
 
 - **TraceParts:** maintain the 12 operator-supplied English URLs and their actual Product IDs/PartNumbers in `traceparts-model-urls-2026-10-14.yml`. Historical STEP AP203 download confirmation does not establish current availability. New Gearhead display names are editorial proposals only; no automatic rename/re-import or ID replacement. Confirm current links, titles, outbound tracked product links and native analytics in the publisher interface before restoring website direct links.
-- **DirectIndustry:** follow up the prior exhibitor enquiry; verify the actual account and subscription before publication. Do not duplicate registration or assume any paid terms.
-- **GlobalSpec:** confirm supplier account and official listing status before publishing. Use the current manufacturer identity and model master data.
-- **3Dfindit / CADENAS:** use the revised onboarding brief and generated manufacturer review matrix. No external listing is claimed live without evidence.
+- **DirectIndustry:** paid onboarding deferred by the operator on December 2; retain existing materials and prior contact history. Do not duplicate registration or assume any paid terms.
+- **GlobalSpec:** paid onboarding deferred by the operator on December 2; retain current manufacturer identity and model master data for future publication.
+- **3Dfindit / CADENAS:** paid onboarding deferred by the operator on December 2; retain the revised brief and manufacturer review matrix. No external listing is claimed live without evidence.
 - **Alibaba:** request a dated company-profile and verified-supplier scope review from the authorized operator / assessor. Distinguish brand/manufacturing history from legal registration date and current staffing/site figures from the date and scope of the original assessment. Do not edit or replace historical TÜV evidence.
 - **Acceptance:** capture actual published URLs, operator screenshots, data revision, valid outbound links, and platform lead/analytics status; mark unavailable checks as pending. Do not infer backlinks, leads or search rankings from prepared import files.
