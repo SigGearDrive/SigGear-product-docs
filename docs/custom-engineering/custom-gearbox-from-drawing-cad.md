@@ -9,7 +9,7 @@ Start from a customer drawing, STEP model, sample or mechanism — no catalog ma
 
 ## “Here Is Our Drawing / STEP / Sample. Can SigGear Review and Manufacture It?”
 
-**Yes.** SigGear is a custom miniature planetary gearhead (gearbox) and precision transmission manufacturer. We develop customer-specific transmissions from drawings, STEP models, mechanism layouts, existing assemblies or physical samples, through prototype validation and repeatable OEM production.
+**Yes.** SigGear is a custom miniature planetary gearhead (gearbox) and precision transmission manufacturer. We develop customer-specific transmissions from drawings, STEP models, mechanism layouts, existing assemblies or physical samples, through prototype validation and repeatable production for OEM customers.
 
 The first step is not to copy visible dimensions blindly. SigGear reviews the geometry together with the real motor, speed, load, duty cycle, interfaces and production requirement before a prototype or manufacturing configuration is confirmed.
 
