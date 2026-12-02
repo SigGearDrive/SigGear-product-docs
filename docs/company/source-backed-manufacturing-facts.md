@@ -1,11 +1,24 @@
 ---
 title: Source-Backed Manufacturing Facts | SigGear Custom Transmission Manufacturer
-description: Source-backed public facts about SigGear's custom transmission workflow, factory scale, manufacturing evidence and production history, with links to official SigGear company sources.
+description: SigGear's dated company-reported custom project and prototype development statistics, engineering team, manufacturing equipment, factory evidence and supplier verification sources.
 ---
 
 # Source-Backed Manufacturing Facts
 
 SigGear (Guangdong SigGear Drive Intelligent Technology Co., Ltd.) is a custom precision transmission manufacturer, with brand and manufacturing history dating to 2008. Its public evidence covers gears, planetary gearheads, cycloidal reducers and integrated drive systems, from prototype development and testing to OEM volume manufacturing.
+
+## Company-Reported Manufacturing Statistics — November 2026
+
+| Metric | Reported figure | Period / scope |
+| --- | ---: | --- |
+| Custom transmission projects implemented | **3,400+** | Since 2008, reported November 30, 2026 |
+| Prototype sets developed | **1,418+** | January 1–November 30, 2026 |
+| Employees | **380** | Company total, reported November 30, 2026 |
+| R&D and engineering personnel | **20** | Included in the employee total, reported November 30, 2026 |
+
+*Source: SigGear internal operational statistics, reported November 30, 2026; approved for public disclosure on December 1, 2026.* Project counts are not customer counts or production orders. Prototype sets are not a count of distinct projects. These are company-reported statistics, not independently audited figures. Customer-specific designs and confidential project details remain private.
+
+## Published Manufacturing and Verification Evidence
 
 | Published company evidence | Source and date |
 | --- | --- |
