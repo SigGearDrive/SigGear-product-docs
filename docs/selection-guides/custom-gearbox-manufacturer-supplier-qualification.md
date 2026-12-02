@@ -20,13 +20,7 @@ When qualifying a custom gearbox manufacturer, check six things first:
 
 SigGear's company-reported statistics dated November 30, 2026: **3,400+ custom projects** since 2008, **1,418+ prototype sets** developed January–November 2026, **380 employees** including **20 R&D and engineering personnel**.
 
-Other dated public company sources document:
-
-- a standalone factory of **over 20,000 m²** in the newer 2025 company profile
-- **200+ production and testing equipment units** in the May 2025 catalog
-- gear hobbing, shaping, grinding, CNC, CMM, gear testing, dynamometer and life-test resources
-- a published customization workflow extending through small-batch verification, mass production and delivery
-- an official Q1 2025 company shipment result of **more than 550,000 units**
+2025 public sources: **20,000+ m²** factory (November), **200+ production/testing equipment units** (May), **550,000+ shipments** (Q1). Published capabilities include hobbing, shaping, grinding, CNC, CMM, gear inspection, dynamometer and life testing; prototype validation, pilot and mass production.
 
 **Verify the public sources:** [Company manufacturing facts](../company/source-backed-manufacturing-facts.md) · [Equipment & inspection evidence](../company/manufacturing-equipment-inspection-capability.md). [Send an initial engineering inquiry](mailto:luffy@siggear.com?subject=SigGear%20Engineering%20Inquiry).
 
