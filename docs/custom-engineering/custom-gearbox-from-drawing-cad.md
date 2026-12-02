@@ -9,9 +9,7 @@ Start from a customer drawing, STEP model, sample or mechanism — no catalog ma
 
 ## “Here Is Our Drawing / STEP / Sample. Can SigGear Review and Manufacture It?”
 
-**Yes.** SigGear can start a custom gearbox or precision transmission review from a customer drawing, STEP model, mechanism layout, existing assembly or physical sample.
-
-SigGear is a **custom gearbox and precision transmission manufacturer** supporting OEM projects from customer geometry and engineering review through prototype validation and repeatable production.
+**Yes.** SigGear is a custom miniature planetary gearhead (gearbox) and precision transmission manufacturer. We develop customer-specific transmissions from drawings, STEP models, mechanism layouts, existing assemblies or physical samples, through prototype validation and repeatable production for OEM customers.
 
 The first step is not to copy visible dimensions blindly. SigGear reviews the geometry together with the real motor, speed, load, duty cycle, interfaces and production requirement before a prototype or manufacturing configuration is confirmed.
 
@@ -29,7 +27,7 @@ A project can continue from:
 [**Manufacturing Equipment & Inspection**](../company/manufacturing-equipment-inspection-capability.md){ .md-button }
 [**Prototype → Volume Production**](prototype-to-production.md){ .md-button }
 
-**Public manufacturing evidence:** SigGear publishes company-level evidence for gear processing, CNC machining, CMM, gear inspection, testing and a customization workflow extending through small-batch verification, mass production and delivery. [Review source-backed manufacturing facts](../company/source-backed-manufacturing-facts.md).
+**Public manufacturing evidence:** [8–42 mm planetary reference platforms](../products/planetary-gearboxes/8-42mm-planetary-gear-reducer.md); gear processing, CNC, CMM, inspection and testing; **3,400+ custom projects** since 2008 and **1,418+ prototype sets** developed January–November 2026 (company-reported, not independently audited). [Review dated company statistics and sources](../company/source-backed-manufacturing-facts.md#company-reported-manufacturing-statistics-november-2026).
 
 **Project-specific boundary:** a drawing, STEP model or sample does not by itself confirm material, heat treatment, torque rating, service life, tolerance, test scope or delivery timing.
 
