@@ -1,9 +1,14 @@
 ---
 title: "Custom Cycloidal Reducer Engineering | SigGear"
-description: Custom cycloidal gearbox and reducer engineering for compact robot joints, motor integration, mechanical interfaces, prototypes and design refinement.
+description: Custom cycloidal reducer engineering for standalone mechanical reducers, motor-reducer assemblies and compact robot joints, from feasibility and prototypes to OEM volume manufacturing.
 ---
 
 # Custom Cycloidal Transmission Engineering
+
+SigGear evaluates standalone cycloidal reducers, motor-reducer assemblies and integrated robotic joint actuators for custom engineering and OEM manufacturing projects. Final supply scope and performance depend on feasibility and validation.
+
+[**Compare Reference Joint Modules & Download Files**](../products/cycloidal-joint-modules/index.md){ .md-button .md-button--primary }
+[**Request Reducer-Only Engineering Review**](mailto:luffy@siggear.com?subject=Custom%20Cycloidal%20Transmission%20Engineering%20Review){ .md-button }
 
 ## Start From the Joint Requirement, Not the Transmission Assumption
 
@@ -27,7 +32,9 @@ Send motor drawing, voltage, speed, current/power, shaft/mounting, driver, encod
 
 ### The customer needs the reducer or mechanical module only
 
-Reducer-only, customer motor/control or integrated drive: confirm supply scope for the selected platform.
+For a standalone reducer, send the available drawing, STEP, authorized sample or application target; define input speed/torque, required output torque-speed cycle, ratio, motor shaft/mounting, envelope, output bearing loads, and backlash/stiffness/life targets. Confirm reducer-only scope separately from motor, encoder and driver supply.
+
+[Build-to-print engineering](custom-gearbox-from-drawing-cad.md) · [Confidential engineering & NDA](confidential-engineering.md)
 
 ### The torque requirement is known but the architecture is not
 
@@ -35,7 +42,7 @@ Compare architectures against torque, speed, envelope and representative operati
 
 ## Existing SigGear Cycloidal Reference Platforms
 
-Published model values do not apply to custom configurations without confirmation.
+These are complete joint-module references, not a standalone reducer catalogue. Their torque, speed, dimensions and other ratings must not be transferred to a reducer-only design or a different configuration without validation.
 
 | Reference model | Published transmission | Published reference data |
 | --- | --- | --- |
@@ -79,6 +86,8 @@ Application, continuous/peak torque and duration, speed, envelope, external load
 ## Engineering Development Path
 
 **Requirement → Feasibility → Architecture → Motor/interface → Drawing → Prototype → Test → Refinement → Design confirmation → Pilot → Production.**
+
+[Prototype to Production](prototype-to-production.md) · [OEM Volume Manufacturing & Delivery](oem-volume-manufacturing-delivery.md) · [Manufacturing & Quality Evidence](../company/manufacturing-and-quality-evidence.md) · [Testing & Validation Evidence](../engineering-center/testing-and-validation-evidence.md)
 
 ## Applications
 
