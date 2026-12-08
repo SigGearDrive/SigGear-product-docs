@@ -23,14 +23,14 @@ description: Compare CPM-78-39, CPM-80-25 and CPM-100-25 by size, ratio, rated t
   <figure><a href="/SigGear-product-docs/products/cycloidal-joint-modules/cpm100-25/" aria-label="Open CPM-100-25 product"><img src="/SigGear-product-docs/assets/images/products/cycloidal-joint-modules/cpm100-25/cpm100-25-no-driver-output-angle.webp" alt="CPM-100-25: standard no-driver reference image" loading="lazy" decoding="async"></a><figcaption><strong>CPM-100-25</strong> · Standard no-driver reference image</figcaption></figure>
 </div>
 
-**Public reference models.** Custom ratios, interfaces, packaging and integrated configurations require engineering review; confidential projects are not published.
+**Public reference modules.** Need a standalone cycloidal reducer for your own motor or controller? Reducer-only, motor-reducer and integrated joint configurations can be evaluated for custom projects. Module ratings do not establish standalone reducer ratings; confidential designs are not published.
 
-[**Custom Cycloidal Transmission Engineering**](../../custom-engineering/custom-cycloidal-transmission.md){ .md-button .md-button--primary }
+[**Custom Cycloidal Reducer & Joint Engineering**](../../custom-engineering/custom-cycloidal-transmission.md){ .md-button .md-button--primary }
 [**Custom Manufacturing & Volume Production**](../../custom-engineering/custom-transmission-manufacturing.md){ .md-button }
 
 Driver and encoder variants have different mounting envelopes.
 
-[**All 6 Robot Joint Datasheets, 2D & STEP**](../../engineering-resources/robot-joint-actuators/quick-downloads.md){ .md-button .md-button--primary }
+[**All 7 Robot Joint Reference Datasheets & Available CAD**](../../engineering-resources/robot-joint-actuators/quick-downloads.md){ .md-button .md-button--primary }
 [**Supplier Evaluation Checklist**](../../selection-guides/robot-joint-supplier-evaluation.md){ .md-button }
 [**Planetary vs Cycloidal**](../../selection-guides/planetary-vs-cycloidal-robot-joint.md){ .md-button }
 
