@@ -13,15 +13,19 @@ Yes. SigGear evaluates the reducer, motor, feedback, driver and interfaces as on
 
 Public joint platforms are starting points; the custom configuration must satisfy the actual mechanism and operating conditions.
 
+[**7 Joint Reference Datasheets & Available CAD**](../engineering-resources/robot-joint-actuators/quick-downloads.md){ .md-button .md-button--primary }
+[**Motor Datasheets**](../engineering-resources/motors/index.md){ .md-button }
+[**12 Planetary Gearhead PDF / 2D / STEP**](../engineering-resources/planetary-gearboxes/public-cad-release-v1.md){ .md-button }
+
 [Send Your Joint Requirement](mailto:luffy@siggear.com?subject=Robot%20Joint%20and%20Compact%20Actuator%20Engineering%20Review) · [Humanoid and Bipedal Robot Joint Engineering](../applications/humanoid-robot-joint-actuators.md) · [Request Engineering Review](mailto:luffy@siggear.com?subject=SigGear%20Engineering%20Inquiry)
 
 ## What Can SigGear Supply?
 
-Reducer-only, motor + gearhead, planetary or cycloidal module, actuator with encoder/driver, or modified interface where feasible.
+Reducer-only, motor + gearhead, planetary or cycloidal module, actuator with encoder/driver, or modified interface where feasible. For mobile platforms, see [Geared Hub Motors & Mobile Drive Systems](../products/hub-gear-motors/index.md). Agree on customer-supplied components and SigGear supply scope before quotation.
 
 ## Project-Specific and OEM Development
 
-OEM review covers torque-speed cycle, packaging, interfaces, electronics and production plan.
+OEM review covers torque-speed cycle, packaging, interfaces, electronics and production plan. Start with a [concept or motion problem](start-with-your-problem.md), [drawing or STEP](custom-gearbox-from-drawing-cad.md), or an [authorized existing sample](replacement-planetary-gearhead.md). Confirm feasibility, prototype quantity, target annual volume and batch requirements.
 
 ## What the Engineering Review Starts With
 
@@ -108,13 +112,18 @@ Humanoids, quadrupeds, robot arms, exoskeletons, rehabilitation, service robotic
 
 **Requirement/CAD → Torque and motion → Architecture → Motor/control → Interface → Drawing → Prototype → Representative test → Refinement → Design freeze → Pilot → Production.**
 
+[Sample Validation](../engineering-center/sample-validation-workflow.md) · [Design-In Checklist](../engineering-center/design-in-checklist.md) · [Pilot Preparation](../engineering-center/pilot-preparation-review.md) · [Production Release](../engineering-center/production-release-review.md)
+
+[**OEM Volume Manufacturing & Delivery**](oem-volume-manufacturing-delivery.md){ .md-button .md-button--primary }
+[Manufacturing & Quality Evidence](../company/manufacturing-and-quality-evidence.md) · [Testing & Validation Evidence](../engineering-center/testing-and-validation-evidence.md). Confirm configuration-specific acceptance criteria, inspection, cost, capacity and delivery before production commitment.
+
 ## What to Send First
 
 Robot type/joint position, load/link geometry, torque/speed, envelope, voltage, motor/controller, encoder/communication, cycle, prototype and production quantity.
 
 ## Confidential Robotics Projects
 
-Customer CAD and proprietary robotics projects remain confidential. Released reference data can support initial evaluation.
+Customer CAD and proprietary robotics projects remain confidential. Released reference data can support initial evaluation. [Agree on confidentiality before sharing protected files](confidential-engineering.md).
 
 ## Discuss Your Robot Joint Project
 
