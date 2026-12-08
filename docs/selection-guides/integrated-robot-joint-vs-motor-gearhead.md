@@ -7,6 +7,12 @@ description: Compare an integrated robot joint actuator with a separate motor + 
 
 Choose by motor, controller, feedback, interfaces and packaging. SigGear supplies both integrated joint references and Ø8–42 mm gearheads for motor matching.
 
+[**Motor Datasheets**](../engineering-resources/motors/index.md){ .md-button }
+[**12 Gearhead PDF / 2D / STEP**](../engineering-resources/planetary-gearboxes/public-cad-release-v1.md){ .md-button }
+[**7 Joint Reference Datasheets & Available CAD**](../engineering-resources/robot-joint-actuators/quick-downloads.md){ .md-button }
+
+**Integrated Drive Systems — agree on the supply scope:** reducer-only, motor + planetary or cycloidal reducer, or a compact drive with configuration-specific feedback and control. Engineering review determines which components SigGear supplies and which are retained or supplied by the customer.
+
 ## Quick Decision Guide
 
 | Project situation | Practical starting point |
@@ -26,13 +32,14 @@ A compact motor/reducer/bearing package; encoder, driver, cables, connectors and
 
 ### Potential advantages
 
-Fewer separate interfaces, compact known envelope, released STEP for layout and system-level motor/reducer/feedback review.
+Fewer separate interfaces, compact known envelope, released STEP where available for layout and system-level motor/reducer/feedback review.
 
 ### Items still requiring confirmation
 
 Continuous/peak torque and duration, speed, driver/encoder, communication, brake/power-off behavior, external loads, thermal condition and connectors/cables.
 
 [Browse SigGear Robot Joint Actuators](../products/robot-joint-actuators/index.md){ .md-button .md-button--primary }
+[Cycloidal Joint Modules](../products/cycloidal-joint-modules/index.md) · [Encoder, Driver & Communication Guide](robot-joint-can-encoder-driver-selection.md)
 
 ## Separate Motor + Gearhead Architecture
 
@@ -81,5 +88,6 @@ Send joint/mechanism, existing motor/controller, torque, speed, envelope and pro
 **Contact:** Luffy Wang · International Sales / Sales Engineer, SigGear · luffy@siggear.com
 
 [Robot Joint Actuator Selection Guide](robot-joint-actuator-selection-guide.md){ .md-button }
+[Custom Robot Joint Development](../custom-engineering/robot-joint-actuator-development.md) · [Prototype to Production](../custom-engineering/prototype-to-production.md) · [OEM Volume Manufacturing & Delivery](../custom-engineering/oem-volume-manufacturing-delivery.md)
 
 [Request Engineering Review](mailto:luffy@siggear.com?subject=SigGear%20Engineering%20Inquiry){ .md-button .md-button--primary }

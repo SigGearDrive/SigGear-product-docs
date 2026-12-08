@@ -82,6 +82,8 @@ Public engineering files support preliminary evaluation; controlled production f
 | Find a DC or BLDC motor Datasheet by diameter / winding code | [37 Motor Datasheets · Ø8–32 mm](../engineering-resources/motors/index.md) |
 | Find a solution by application | [Browse Applications](../applications/index.md) |
 | Estimate robot-joint requirements | [Robot Joint Actuator Selection Guide](../selection-guides/robot-joint-actuator-selection-guide.md) |
+| Compare integrated drives and separate motor + gearhead systems | [Integrated Drive Systems](../selection-guides/integrated-robot-joint-vs-motor-gearhead.md) |
+| Match feedback, driver and communication | [CAN, Encoder & Driver Guide](../selection-guides/robot-joint-can-encoder-driver-selection.md) |
 | Download released STEP and interface data | [Robot Joint Datasheets / 2D / STEP](#robot-joint-actuator-downloads) |
 | Prepare and run a sample evaluation | [Sample Validation Workflow](sample-validation-workflow.md) |
 | Prepare for a design freeze | [Design-In Checklist](design-in-checklist.md) |
