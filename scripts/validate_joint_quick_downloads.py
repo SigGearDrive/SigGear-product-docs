@@ -206,6 +206,19 @@ def main() -> None:
                          ("SG-6010C", "SG-8021", "CPM-78-39"), "Download center")
     if "SG-6010HB" in first_table.group(1):
         raise ValueError("Separate SG-6010HB must not enter six-model matrix")
+
+    # Seven total reference models; preserve the six-model released-CAD table.
+    for entry_path, expected_count in (
+        (HUB, "7 reference models"),
+        ("products/robot-joint-actuators/", "4 reference models"),
+    ):
+        entry = page(entry_path).split("<article", 1)[-1]
+        top = entry.split('<div class="siggear-joint-media"', 1)[0]
+        if expected_count not in top or "No SG-6010HB STEP is approved for public release" not in top:
+            raise ValueError("Missing reference count or SG-6010HB CAD hold: " + entry_path)
+        asset("SG-6010HB", "joint-actuators/SG-6010HB_Public_Reference_Datasheet_Rev0.1.pdf", links(top, entry_path))
+        if any("sg-6010hb" in link.lower() and link.lower().endswith((".step", ".stp")) for link in links(entry, entry_path)):
+            raise ValueError("Unapproved SG-6010HB CAD link: " + entry_path)
     # The older joint selection guide must present real model assets in its
     # first specification table, not ten generic navigation buttons before
     # any usable file. Preserve the exact approved variants from the hub.

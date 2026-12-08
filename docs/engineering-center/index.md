@@ -15,7 +15,7 @@ Public engineering files support preliminary evaluation; controlled production f
 
 ## Robot Joint Actuator Downloads
 
-**Six standard models · 6 Datasheets · 4 released reference 2D PDFs · 8 original full-assembly STEP variants.** Select the exact driver/encoder version before using the STEP model.
+**7 reference models · 7 Datasheets · 4 released reference 2D PDFs · 8 original full-assembly STEP variants across 6 models.** Select the exact driver/encoder version before using the STEP model.
 
 <div class="siggear-joint-downloads" markdown="1">
 
@@ -34,7 +34,7 @@ Public engineering files support preliminary evaluation; controlled production f
 
 **Separate model — [SG-6010HB](../products/robot-joint-actuators/sg6010hb.md):** [**Download Reference Datasheet PDF**](../assets/downloads/joint-actuators/SG-6010HB_Public_Reference_Datasheet_Rev0.1.pdf) · [Mechanical Interface](../engineering-resources/sg6010hb/mechanical-interface.md) · [Request configuration-matched STEP / drawing](mailto:luffy@siggear.com?subject=SigGear%20Engineering%20Inquiry). **No SG-6010HB STEP is approved for public release.**
 
-[All six joint models and simplified STEP files](../engineering-resources/robot-joint-actuators/quick-downloads.md){ .md-button }
+[All seven joint reference models and available CAD](../engineering-resources/robot-joint-actuators/quick-downloads.md){ .md-button }
 
 ## Planetary Gearbox Engineering Files
 
