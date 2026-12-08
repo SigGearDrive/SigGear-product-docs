@@ -32,7 +32,15 @@ Both models use planetary reduction and Hall sensors; external controller requir
 
 ## Typical Applications
 
-AGV/AMR, rehabilitation and service robots, inspection platforms and compact transport mechanisms.
+Evaluate the complete wheel drive against the application, not just the catalogue motor torque.
+
+| Industry | Custom wheel-drive engineering focus |
+| --- | --- |
+| Industrial Automation | AGV / AMR traction, start-stop duty and wheel bearing loads |
+| Mobility & Transportation | Powered wheelchairs and mobility equipment: drive, braking, power-off behavior and system safety |
+| Lawn & Garden Robotics | Robotic lawn mowers and outdoor mobility: grade, uneven terrain, sealing and duty |
+
+Rehabilitation, service robots and inspection platforms can also be evaluated. These are application review directions, not a claim that either published model has been validated for every vehicle.
 
 ## Related AGV and AMR Resources
 
@@ -41,6 +49,10 @@ AGV/AMR, rehabilitation and service robots, inspection platforms and compact tra
 
 ## Selection Support
 
-Send vehicle weight, wheel diameter, driven-wheel count, speed, gradeability, voltage, duty, envelope and quantity. Configuration-matched 2D/3D CAD, cable definitions and controlled mounting drawings require engineering review.
+Send loaded vehicle weight, wheel diameter, driven-wheel count, speed, gradeability, acceleration, rolling resistance, voltage/current limits, duty, external loads, mounting envelope, braking/holding, environmental conditions and quantities. Confirm the required continuous wheel torque and peak duration per driven wheel.
+
+**Custom supply scope:** motor only, geared hub motor or application-specific drive assembly; wheel/tire, driver, feedback, brake and vehicle hardware are agreed per project. Catalogue protection ratings and bench observations do not establish vehicle-level suitability, safety or field durability. Configuration-matched 2D/3D CAD, cable definitions and controlled mounting drawings require engineering review.
+
+[Integrated Drive Systems](../../selection-guides/integrated-robot-joint-vs-motor-gearhead.md) · [Prototype to Production](../../custom-engineering/prototype-to-production.md) · [OEM Volume Manufacturing & Delivery](../../custom-engineering/oem-volume-manufacturing-delivery.md)
 
 [Contact Luffy Wang](../../contact.md)

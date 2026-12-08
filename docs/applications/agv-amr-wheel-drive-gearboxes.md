@@ -27,4 +27,4 @@ description: "SigGear supplies DC/BLDC motors, planetary gearheads and motor + g
 
 [Motor PDFs](../engineering-resources/motors/index.md) · [Gearhead CAD](../engineering-resources/planetary-gearboxes/public-cad-release-v1.md) · [Motor + Gearhead](../custom-engineering/motor-gearbox-integration.md) · [Selector](../selection-guides/planetary-gearhead-quick-selector.md) · [Contact](mailto:luffy@siggear.com?subject=SigGear%20Engineering%20Inquiry)
 
-**Related:** [Hub Gear Motor Models](../products/hub-gear-motors/index.md)
+**Traction references (not auxiliary axes):** [SG-2877 PDF](../assets/downloads/hub-gear-motors/SG-2877_Public_Reference_Datasheet_Rev0.1.pdf) · [SG-2878 PDF](../assets/downloads/hub-gear-motors/SG-2878_Public_Reference_Datasheet_Rev0.1.pdf) · [Hub Gear Motor Models](../products/hub-gear-motors/index.md). Verify wheel duty, controller and braking.
