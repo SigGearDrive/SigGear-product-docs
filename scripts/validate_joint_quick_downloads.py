@@ -373,6 +373,53 @@ def main() -> None:
                          str(len(published_motor_pdfs)))
     print("PASS Engineering Center: 10 motor diameter deep-links to 37 published PDFs, Draft scope retained")
 
+    # Keep the hub references distinct from controlled drawings and STEP.
+    hub_start = center_body.find('<h2 id="hub-motor-reference-downloads">')
+    hub_end = center_body.find('<h2 id="start-by-what-you-need-to-do">', hub_start)
+    if hub_start < 0 or hub_end <= hub_start or 'href="#hub-motor-reference-downloads"' not in center_body[:hub_start]:
+        raise ValueError("Engineering Center hub-motor quick download section missing")
+    hub_section = center_body[hub_start:hub_end]
+    hub_links = links(hub_section, center_path)
+    for model in ("SG-2877", "SG-2878"):
+        for suffix in ("_Public_Reference_Datasheet_Rev0.1.pdf", "_Source_Dimension_Reference_Rev0.1.pdf"):
+            asset(model, "hub-gear-motors/" + model + suffix, hub_links)
+    if any(x.lower().endswith((".step", ".stp", ".x_t")) for x in hub_links):
+        raise ValueError("Unapproved hub CAD linked from Engineering Center")
+    if hub_section.count("<td>/</td>") != 2 or "not verified STEP" not in hub_section or "not controlled 2D drawings" not in hub_section:
+        raise ValueError("Hub-motor reference file boundary not visible")
+    print("PASS Engineering Center: four direct hub reference PDFs and no false CAD release")
+
+    # Six engineering directions link to the real model or custom review paths.
+    guide_path = "selection-guides/"
+    guide_body = page(guide_path).split("<article", 1)[-1]
+    guide_start = guide_body.find('<h2 id="choose-by-engineering-direction">')
+    guide_end = guide_body.find('<h2 id="supplier-qualification">', guide_start)
+    if guide_start < 0 or guide_end <= guide_start:
+        raise ValueError("Six engineering direction selector missing")
+    direction_section = guide_body[guide_start:guide_end]
+    direction_table = re.search(r"<table\b[^>]*>(.*?)</table>", direction_section, re.S | re.I)
+    if not direction_table:
+        raise ValueError("Engineering direction table not rendered")
+    direction_rows = re.findall(r"<tr\b[^>]*>.*?</tr>", direction_table.group(0), re.S | re.I)[1:]
+    directions = (
+        ("Precision Planetary Gearheads", "selection-guides/planetary-gearhead-quick-selector/"),
+        ("Precision Cycloidal Reducers", "custom-engineering/custom-cycloidal-transmission/"),
+        ("Planetary Joint Actuators", "products/robot-joint-actuators/"),
+        ("Cycloidal Joint Actuators", "products/cycloidal-joint-modules/"),
+        ("Geared Hub Motors", "products/hub-gear-motors/"),
+        ("Integrated Drive Systems", "selection-guides/integrated-robot-joint-vs-motor-gearhead/"),
+    )
+    if len(direction_rows) != len(directions):
+        raise ValueError("Expected exactly six engineering directions")
+    for row, (label, target) in zip(direction_rows, directions):
+        if label not in row or "/SigGear-product-docs/" + target not in links(row, guide_path):
+            raise ValueError("Wrong direction or destination: " + label)
+    if "/SigGear-product-docs/applications/" not in links(direction_section, guide_path):
+        raise ValueError("Industry application entry missing from selection hub")
+    if not re.search(r'href="[^"]*selection-guides/#choose-by-engineering-direction"', center_body):
+        raise ValueError("Engineering Center must link six-direction selector")
+    print("PASS six ordered engineering directions and industry entry")
+
     print("PASS Engineering Center: six standard joint models, 18 direct files + SG-6010HB reference PDF")
 
     stylesheet = SITE / "assets/stylesheets/joint-product-quick.css"
