@@ -35,6 +35,8 @@ SigGear (Guangdong SigGear Drive Intelligent Technology Co., Ltd.) develops cust
 
 [Failure & Durability Redesign](gearbox-failure-analysis-durability-redesign.md) · [Manufacturing Capability](custom-transmission-manufacturing.md) · [Prototype to Production](prototype-to-production.md)
 
+[Industries We Serve](../applications/index.md) — twelve industries with company-reported engineering and manufacturing experience; project feasibility remains application-specific.
+
 ## Start With the Motion Problem, Not the Catalog
 
 Share your application, motor, drawing or sketch, load, target speed, envelope, duty cycle and quantities where known. Feasibility and performance are configuration-specific.

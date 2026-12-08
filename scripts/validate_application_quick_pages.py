@@ -13,13 +13,36 @@ def visible_length(source):
     return len(re.sub(r'mailto:luffy@siggear\.com\?subject=[^)\s"]+',
                       'mailto:luffy@siggear.com', source))
 
-assert len(PAGES)==32, f"Expected 32 distinct application pages, found {len(PAGES)}"
+assert len(PAGES)==34, f"Expected 34 distinct application pages, found {len(PAGES)}"
+HUB_APPLICATION_PAGES={"powered-wheelchair-hub-motor-drive.md","robotic-lawn-mower-wheel-drive.md"}
 DETAILED_APPLICATION_PAGES={"robot-gripper-gear-motors.md"}
 
 for page in PAGES:
     s=page.read_text(encoding="utf-8")
     assert s.startswith("---\n") and "\n---\n" in s[4:], page
     assert len(re.findall(r"^# ",s,re.M))==1, page
+
+    if page.name in HUB_APPLICATION_PAGES:
+        assert visible_length(s)<3400, page
+        assert s.index("## Direct Downloads") < s.index("**Application:**"), page
+        assert "Owner-supplied rendering" in s and "not verified STEP" in s, page
+        assert "No original 2D or STEP is approved for public download" in s, page
+        assert "mailto:luffy@siggear.com?subject=" in s, page
+        rendered = ROOT / "site/applications" / page.stem / "index.html"
+        assert rendered.is_file(), page
+        html = rendered.read_text(encoding="utf-8")
+        start = html.index('class="siggear-app-quick"')
+        grid = html[start:html.index("</div>", start)]
+        assert "<table>" in grid and "</table>" in grid, page
+        for model in ("SG-2877", "SG-2878"):
+            for suffix in ("_Public_Reference_Datasheet_Rev0.1.pdf",
+                           "_Source_Dimension_Reference_Rev0.1.pdf"):
+                name = model + suffix
+                assert name in grid, (page, name)
+                assert (ROOT / "site/assets/downloads/hub-gear-motors" / name).stat().st_size > 0
+        assert not re.search(r'href="[^"]+\.(?:step|stp|x_t)"', grid, re.I), page
+        assert grid.count("<td>/</td>")==2, page
+        continue
 
     if page.name in DETAILED_APPLICATION_PAGES:
         # High-value engineering answer pages may be longer than the concise
@@ -186,9 +209,9 @@ round6_joint = {
     "quadruped-robot-joint-gearboxes.md": (2, 2),
     "robotic-arm-joint-actuators.md": (2, 0),
 }
-all_firstscreen = set(firstscreen_file_pages) | set(round5_files) | set(round6_gear) | set(round6_joint) | set(DETAILED_APPLICATION_PAGES)
+all_firstscreen = set(firstscreen_file_pages) | set(round5_files) | set(round6_gear) | set(round6_joint) | set(DETAILED_APPLICATION_PAGES) | HUB_APPLICATION_PAGES
 assert all_firstscreen == {p.name for p in PAGES}, (
-    "Not every one of the 32 application pages is file-first",
+    "Not every one of the 34 application pages is file-first",
     sorted({p.name for p in PAGES} - all_firstscreen),
 )
 for name, count in round6_gear.items():
@@ -242,16 +265,16 @@ for name, (modules, drawings) in round6_joint.items():
     assert html.count("_Full_Assembly.step") >= 3, name
     assert "application-quick-downloads.css?v=20261119-firstscreen" in html, name
 
-# Directory UX: exactly 32 unique application destinations with accessible, visible
+# Directory UX: exactly 34 unique application destinations with accessible, visible
 # navigation cards, plus first-screen engineering PDF/STEP download hubs.
 directory_source=(APP/"index.md").read_text(encoding="utf-8")
 source_slugs=re.findall(r"\]\(([a-z0-9-]+)\.md\)", directory_source)
 expected_slugs={p.stem for p in PAGES}
-assert len(source_slugs)==32 and set(source_slugs)==expected_slugs, (
+assert len(source_slugs)==34 and set(source_slugs)==expected_slugs, (
     "Application directory lost or duplicated a page",len(source_slugs),
     sorted(expected_slugs-set(source_slugs)))
 assert directory_source.index("Planetary Gearbox PDF / 2D / STEP") < directory_source.index(
-    "## Garden tools & powered mechanisms")
+    "## Embodied Robotics")
 assert "Custom OEM Manufacturing" in directory_source
 assert 'class="siggear-app-directory" markdown="1"' in directory_source
 index_html=ROOT/"site/applications/index.html"
@@ -263,12 +286,16 @@ end=html.index("</div>",start)
 directory_html=html[start:end]
 anchors=re.findall(r'href="([^"]+)"',directory_html)
 app_anchors=[x for x in anchors if x.endswith("/") and not x.startswith("http")]
-assert len(app_anchors)==32, ("Rendered directory did not expose 32 app links", len(app_anchors))
+assert len(app_anchors)==34, ("Rendered directory did not expose 34 app links", len(app_anchors))
 assert {a.split("/")[-2] for a in app_anchors}==expected_slugs
-assert directory_html.count("<ul>")==6, "Expected six application categories"
+assert directory_html.count("<ul>")==12, "Expected twelve industry categories"
+expected_industries = ["Embodied Robotics","Powered Exoskeletons","Industrial Automation","Specialized Industries","Medical Devices","Mobility & Transportation","Power Tools","Lawn & Garden Robotics","Low-Altitude Aviation & Aerial Systems","Smart Home","Smart Agriculture","Other Industries"]
+assert re.findall(r"^## (.+)$", directory_source, re.M)==expected_industries, "Industry order or names changed"
+for slug in ["robotics-mobility","dispensing-automation","medical-optical-laboratory","automotive-energy-display","garden-tools-powered-mechanisms","smart-home-appliances"]:
+    assert f'id="{slug}"' in directory_html, "Legacy directory anchor lost: " + slug
 assert "application-directory.css?v=20261119-directory" in html
 assert "engineering-resources/planetary-gearboxes/public-cad-release-v1/" in html
 assert "engineering-resources/motors/" in html
 assert "engineering-resources/robot-joint-actuators/quick-downloads/" in html
 
-print("PASS 31 concise application pages plus 1 detailed dexterous-hand engineering page with real files and selector context")
+print("PASS 32 original engineering application pages and 2 hub-drive application pages with 12 ordered industries")

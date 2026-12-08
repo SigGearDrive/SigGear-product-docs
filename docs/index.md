@@ -65,6 +65,12 @@ SigGear develops custom precision gears, planetary gearheads, cycloidal reducers
 
 [Hub Gear Motors](products/hub-gear-motors/index.md) · [Micro Gear Motors](products/micro-gear-motors/index.md) · [Flat BLDC Motors and Joint Drives](products/flat-bldc-motors/index.md) · [Applications](applications/index.md)
 
+## Industries We Serve
+
+SigGear has engineering and manufacturing experience across [twelve industries](applications/index.md): Embodied Robotics · Powered Exoskeletons · Industrial Automation · Specialized Industries · Medical Devices · Mobility & Transportation · Power Tools · Lawn & Garden Robotics · Low-Altitude Aviation & Aerial Systems · Smart Home · Smart Agriculture · Other Industries.
+
+[**Explore Industry Engineering Resources**](applications/index.md){ .md-button }
+
 ## Start From Your Real Project Situation
 
 | Your starting point | Engineering resource |

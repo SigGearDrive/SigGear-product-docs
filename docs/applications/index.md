@@ -1,28 +1,88 @@
 ---
-title: "SigGear Motor, Planetary Gearbox & Gear Motor Applications | STEP"
-description: "SigGear supplies micro DC/BLDC motors, Ø8–42 mm precision planetary gearboxes and motor + gearbox assemblies for 32 OEM applications, with direct PDF, 2D and STEP files."
+title: "Industries We Serve | Precision Transmission Engineering | SigGear"
+description: "Explore 12 industries served by SigGear through precision transmission engineering, prototype development and OEM manufacturing, with 34 application references and available engineering downloads."
 ---
 
-# SigGear Motors, Planetary Gearboxes & Gear Motor Applications
+# Industries We Serve
 
-**DC/BLDC motors · Ø8–42 mm planetary gearheads · Custom OEM drive assemblies.**
+Since 2008, SigGear has accumulated engineering, design, production and manufacturing experience across these twelve industries. Browse application-specific reference files and custom engineering routes.
 
 [**Planetary Gearbox PDF / 2D / STEP**](../engineering-resources/planetary-gearboxes/public-cad-release-v1.md){ .md-button .md-button--primary }
 [**Motor Datasheets**](../engineering-resources/motors/index.md){ .md-button }
 [**Joint Module Files**](../engineering-resources/robot-joint-actuators/quick-downloads.md){ .md-button }
 [**Custom OEM Manufacturing**](../custom-engineering/custom-transmission-manufacturing.md){ .md-button }
 
-**Choose a mechanism for direct model downloads.**
+**Choose an industry and mechanism for available model downloads.**
 
 <div class="siggear-app-directory" markdown="1">
 
-## Garden tools & powered mechanisms
+<span id="robotics-mobility"></span>
 
-- [Electric pruning shear gearheads](electric-pruning-shears-planetary-gearbox.md)
+## Embodied Robotics
+
+- [Humanoid robot joint modules](humanoid-robot-joint-actuators.md)
+- [Quadruped robot joints](quadruped-robot-joint-gearboxes.md)
+- [Robot gripper & dexterous hand](robot-gripper-gear-motors.md)
+- [Robotic arm joint modules](robotic-arm-joint-actuators.md)
+- [Micro robot gear motors](micro-robotics-gear-motors.md)
+
+## Powered Exoskeletons
+
+- [Exoskeleton joint modules](exoskeleton-joint-actuators.md)
+
+<span id="dispensing-automation"></span>
+
+## Industrial Automation
+
+- [AGV / AMR auxiliary drives](agv-amr-wheel-drive-gearboxes.md)
+- [Automation indexing axes](industrial-automation-servo-planetary-gearboxes.md)
+- [Laboratory sample positioners](laboratory-automation-diagnostic-equipment-gear-motors.md)
+- [PCB inspection & probe positioning](semiconductor-electronics-inspection-equipment-gear-motors.md)
+- [Label feed & mini conveyors](packaging-labeling-conveyor-gear-motors.md)
+- [Printer paper-feed mechanisms](office-automation-business-equipment-gear-motors.md)
+- [Micro pump & rotary valve](pump-valve-fluid-control-gear-motors.md)
+
+## Specialized Industries
+
+Special mechanisms, non-standard interfaces and operating environments require project-specific engineering review.
+
+- [Optical stages & filter wheels](precision-instruments-optical-mechanisms.md)
+
+<span id="medical-optical-laboratory"></span>
+
+## Medical Devices
+
+Medical application references do not establish device approval or clinical suitability.
+
+- [Medical equipment auxiliary drives](medical-device-micro-gear-motors.md)
+
+<span id="automotive-energy-display"></span>
+
+## Mobility & Transportation
+
+- [Powered wheelchair & mobility drive](powered-wheelchair-hub-motor-drive.md)
+- [Automotive vent & camera flap](automotive-vehicle-small-motion-gear-motors.md)
+
+## Power Tools
+
 - [Electric screwdriver gear motors](powered-screwdriver-planetary-gearbox.md)
-- [Seed metering & outdoor equipment](agriculture-outdoor-equipment-gear-motors.md)
 
-## Smart home & appliances
+<span id="garden-tools-powered-mechanisms"></span>
+
+## Lawn & Garden Robotics
+
+- [Robotic lawn mower wheel drive](robotic-lawn-mower-wheel-drive.md)
+- [Electric pruning shear gearheads](electric-pruning-shears-planetary-gearbox.md)
+
+## Low-Altitude Aviation & Aerial Systems
+
+Optical-motion references can support gimbal and aerial-system feasibility review; they are not flight-qualified products.
+
+- [Camera focus & zoom mechanisms](optical-imaging-camera-module-gear-motors.md)
+
+<span id="smart-home-appliances"></span>
+
+## Smart Home
 
 - [Motorized curtains & roller blinds](electric-curtain-blind-window-opener-gear-motors.md)
 - [Smart toilet lid & bidet nozzle](smart-toilet-bidet-planetary-gear-motors.md)
@@ -33,36 +93,14 @@ description: "SigGear supplies micro DC/BLDC motors, Ø8–42 mm precision plane
 - [HVAC damper & smart vents](hvac-smart-vent-damper-gear-motors.md)
 - [Cabinet latches & smart hardware](smart-hardware-gear-motors.md)
 
-## Dispensing & automation
+## Smart Agriculture
+
+- [Seed metering & outdoor equipment](agriculture-outdoor-equipment-gear-motors.md)
+
+## Other Industries
 
 - [Coffee auger & grinder adjustment](food-beverage-coffee-equipment-gear-motors.md)
 - [Vending spiral & kiosk ejector](vending-dispensing-kiosk-gear-motors.md)
-- [Micro pump & rotary valve](pump-valve-fluid-control-gear-motors.md)
-- [Printer paper-feed mechanisms](office-automation-business-equipment-gear-motors.md)
-- [Label feed & mini conveyors](packaging-labeling-conveyor-gear-motors.md)
-- [Automation indexing axes](industrial-automation-servo-planetary-gearboxes.md)
-- [PCB inspection & probe positioning](semiconductor-electronics-inspection-equipment-gear-motors.md)
-
-## Robotics & mobility
-
-- [Robot gripper & dexterous hand](robot-gripper-gear-motors.md)
-- [Micro robot gear motors](micro-robotics-gear-motors.md)
-- [Robotic arm joint modules](robotic-arm-joint-actuators.md)
-- [Humanoid robot joint modules](humanoid-robot-joint-actuators.md)
-- [Quadruped robot joints](quadruped-robot-joint-gearboxes.md)
-- [Exoskeleton joint modules](exoskeleton-joint-actuators.md)
-- [AGV / AMR auxiliary drives](agv-amr-wheel-drive-gearboxes.md)
-
-## Medical, optical & laboratory
-
-- [Medical equipment auxiliary drives](medical-device-micro-gear-motors.md)
-- [Laboratory sample positioners](laboratory-automation-diagnostic-equipment-gear-motors.md)
-- [Camera focus & zoom mechanisms](optical-imaging-camera-module-gear-motors.md)
-- [Optical stages & filter wheels](precision-instruments-optical-mechanisms.md)
-
-## Automotive, energy & display
-
-- [Automotive vent & camera flap](automotive-vehicle-small-motion-gear-motors.md)
 - [Charging port & battery latches](energy-battery-charging-equipment-actuators.md)
 - [Stage lighting & signage](stage-lighting-display-signage-gear-motors.md)
 
@@ -70,4 +108,4 @@ description: "SigGear supplies micro DC/BLDC motors, Ø8–42 mm precision plane
 
 [**Find a Gearhead by ratio & torque**](../selection-guides/planetary-gearhead-quick-selector.md) · [**Compare all 12 models**](../products/planetary-gearboxes/8-42mm-planetary-gear-reducer.md) · [**Request engineering review**](mailto:luffy@siggear.com?subject=SigGear%20Engineering%20Inquiry)
 
-*Engineering reference applications, not verified installations. Suitability and certification require OEM review.*
+*Industry experience is company-reported; the specific engineering reference applications within each industry are not claims of verified installations or customer cases. Suitability and certification require OEM review.*
