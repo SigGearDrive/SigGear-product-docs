@@ -21,6 +21,7 @@ SigGear (Guangdong SigGear Drive Intelligent Technology Co., Ltd.) develops cust
 | Drawing or STEP model | [Build-to-Print Review](custom-gearbox-from-drawing-cad.md) |
 | Existing gearbox to replace or improve | [Sample Replacement & Redesign](replacement-planetary-gearhead.md) |
 | Existing motor to match | [Motor & Gearhead Integration](motor-gearbox-integration.md) |
+| Custom robotic joint, mechanism or actuator system | [Custom Robot Joint Development & OEM](robot-joint-actuator-development.md) |
 | Special ratio, shaft, housing or performance | [Custom Planetary Gearhead Engineering](custom-planetary-gearbox.md) |
 | Pilot or repeatable volume manufacturing | [OEM Volume Manufacturing & Delivery](oem-volume-manufacturing-delivery.md) |
 
