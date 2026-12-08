@@ -45,6 +45,7 @@ Rehabilitation, service robots and inspection platforms can also be evaluated. T
 ## Related AGV and AMR Resources
 
 [AGV and AMR Wheel Drive Selection Guide](../../applications/agv-amr-wheel-drive-gearboxes.md){ .md-button .md-button--primary }
+[Powered Wheelchair & Mobility Drive](../../applications/powered-wheelchair-hub-motor-drive.md) · [Robotic Lawn Mower Wheel Drive](../../applications/robotic-lawn-mower-wheel-drive.md)
 [Request CAD, Sample and Quote](mailto:luffy@siggear.com?subject=SigGear%20Engineering%20Inquiry%20-%20Product%20Inquiry){ .md-button }
 
 ## Selection Support

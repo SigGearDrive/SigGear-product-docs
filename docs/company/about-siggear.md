@@ -45,6 +45,14 @@ SigGear's core work is not limited to selling catalog products. The company supp
 - Motor + gearbox integration
 - Hub gear motors
 
+## Industries We Serve
+
+Since 2008, SigGear has accumulated engineering, design, production and manufacturing experience across these twelve industries:
+
+Embodied Robotics · Powered Exoskeletons · Industrial Automation · Specialized Industries · Medical Devices · Mobility & Transportation · Power Tools · Lawn & Garden Robotics · Low-Altitude Aviation & Aerial Systems · Smart Home · Smart Agriculture · Other Industries.
+
+[Explore industry engineering resources](../applications/index.md). Industry experience does not establish a public customer case, application-specific certification or a validated installation for every mechanism.
+
 ## Manufacturing and Production Capability
 
 **3,400+** custom projects since 2008; **1,418+** prototype sets developed January 1–November 30, 2026; **380** employees, including **20** R&D and engineering personnel. [Company-reported statistics as of November 30, 2026](source-backed-manufacturing-facts.md#company-reported-manufacturing-statistics-november-2026).

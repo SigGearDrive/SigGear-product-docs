@@ -317,13 +317,13 @@ def check_source_hub_links() -> None:
     )
 
 def check_catalog_application_indexing() -> None:
-    """Keep 32 application pages and joint/hub products findable and model-specific."""
+    """Keep 34 application pages and joint/hub products findable and model-specific."""
     application_sources = sorted(
         p for p in (DOCS / "applications").glob("*.md")
         if p.name not in {"index.md", "planetary-gearbox-application-families.md"}
     )
-    require(len(application_sources) == 32,
-            f"Expected 32 application articles, found {len(application_sources)}")
+    require(len(application_sources) == 34,
+            f"Expected 34 application articles, found {len(application_sources)}")
 
     model_sources = [
         "products/robot-joint-actuators/sg6010c.md",
@@ -408,7 +408,7 @@ def main() -> None:
     check_robots()
     check_source_hub_links()
     check_catalog_application_indexing()
-    print("Index readiness passed: 44 planetary canonicals, 32 application articles and 9 joint/hub models.")
+    print("Index readiness passed: 44 planetary canonicals, 34 application articles and 9 joint/hub models.")
 
 if __name__ == "__main__":
     main()

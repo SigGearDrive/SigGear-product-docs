@@ -74,9 +74,20 @@ def main():
 
 
     apps={f.stem for f in (DOCS/"applications").glob("*.md") if f.stem not in {"index","planetary-gearbox-application-families"}}
-    assert len(apps)==32, f"Unexpected application source count {len(apps)}"
-    assert apps==referenced, f"Application coverage differs: missing={sorted(apps-referenced)}, unexpected={sorted(referenced-apps)}"
-    print("PASS 12 gearhead models, 32 applications, real engineering downloads, and one-click model-context email inquiries")
+    hub_only = {"powered-wheelchair-hub-motor-drive", "robotic-lawn-mower-wheel-drive"}
+    assert len(apps)==34, f"Unexpected application source count {len(apps)}"
+    assert apps-hub_only==referenced, f"Planetary application coverage differs: missing={sorted((apps-hub_only)-referenced)}, unexpected={sorted(referenced-(apps-hub_only))}"
+    assert hub_only <= apps, "Missing hub-drive applications"
+    hub_source=(DOCS/"products/hub-gear-motors/index.md").read_text(encoding="utf-8")
+    hub_html=(SITE/"products/hub-gear-motors/index.html").read_text(encoding="utf-8")
+    parser=Links()
+    parser.feed(hub_html)
+    hub_targets={urlsplit(urljoin(SITE_BASE+"products/hub-gear-motors/", href)).path for href in parser.hrefs}
+    for slug in hub_only:
+        assert f"../../applications/{slug}.md" in hub_source, slug
+        assert f"/SigGear-product-docs/applications/{slug}/" in hub_targets, slug
+        assert "../products/hub-gear-motors/index.md" in (DOCS/f"applications/{slug}.md").read_text(encoding="utf-8"), slug
+    print("PASS 12 gearhead models, 32 existing applications and 2 hub-drive application crosslinks")
 
 if __name__=="__main__":
     main()

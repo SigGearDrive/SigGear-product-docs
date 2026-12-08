@@ -200,12 +200,38 @@ nav:
           - Custom Manufacturing & Volume Production: custom-engineering/custom-transmission-manufacturing.md
           - Prototype to Design-In and Production: custom-engineering/prototype-to-production.md
   - Applications:
-      - Applications Overview: applications/index.md
-      - Garden Tools & Powered Mechanisms:
-          - Pruning Shears: applications/electric-pruning-shears-planetary-gearbox.md
+      - Industries We Serve: applications/index.md
+      - "Embodied Robotics":
+          - Humanoid Joints: applications/humanoid-robot-joint-actuators.md
+          - Quadruped Joints: applications/quadruped-robot-joint-gearboxes.md
+          - Robot Grippers & Dexterous Hands: applications/robot-gripper-gear-motors.md
+          - Robotic Arms: applications/robotic-arm-joint-actuators.md
+          - Micro Robotics: applications/micro-robotics-gear-motors.md
+      - "Powered Exoskeletons":
+          - Exoskeleton Joints: applications/exoskeleton-joint-actuators.md
+      - "Industrial Automation":
+          - AGV / AMR Drives: applications/agv-amr-wheel-drive-gearboxes.md
+          - Industrial Automation: applications/industrial-automation-servo-planetary-gearboxes.md
+          - Laboratory Automation: applications/laboratory-automation-diagnostic-equipment-gear-motors.md
+          - Electronics Inspection: applications/semiconductor-electronics-inspection-equipment-gear-motors.md
+          - Labeling & Conveyors: applications/packaging-labeling-conveyor-gear-motors.md
+          - Office Automation: applications/office-automation-business-equipment-gear-motors.md
+          - Pumps & Valves: applications/pump-valve-fluid-control-gear-motors.md
+      - "Specialized Industries":
+          - Precision Instruments: applications/precision-instruments-optical-mechanisms.md
+      - "Medical Devices":
+          - Medical Devices: applications/medical-device-micro-gear-motors.md
+      - "Mobility & Transportation":
+          - Powered Wheelchair Drives: applications/powered-wheelchair-hub-motor-drive.md
+          - Automotive Mechanisms: applications/automotive-vehicle-small-motion-gear-motors.md
+      - "Power Tools":
           - Electric Screwdrivers: applications/powered-screwdriver-planetary-gearbox.md
-          - Agriculture & Outdoor Equipment: applications/agriculture-outdoor-equipment-gear-motors.md
-      - Smart Home & Appliances:
+      - "Lawn & Garden Robotics":
+          - Robotic Lawn Mower Drives: applications/robotic-lawn-mower-wheel-drive.md
+          - Pruning Shears: applications/electric-pruning-shears-planetary-gearbox.md
+      - "Low-Altitude Aviation & Aerial Systems":
+          - Imaging & Camera Modules: applications/optical-imaging-camera-module-gear-motors.md
+      - "Smart Home":
           - Curtains & Blinds: applications/electric-curtain-blind-window-opener-gear-motors.md
           - Smart Toilets & Bidets: applications/smart-toilet-bidet-planetary-gear-motors.md
           - Pet Feeders & Litter Boxes: applications/smart-pet-feeder-litter-box-planetary-gearheads.md
@@ -214,29 +240,11 @@ nav:
           - Furniture & Seating: applications/furniture-seating-adjustable-mechanism-gear-motors.md
           - HVAC Dampers & Vents: applications/hvac-smart-vent-damper-gear-motors.md
           - Smart Hardware: applications/smart-hardware-gear-motors.md
-      - Dispensing & Automation:
+      - "Smart Agriculture":
+          - Agriculture & Outdoor Equipment: applications/agriculture-outdoor-equipment-gear-motors.md
+      - "Other Industries":
           - Coffee & Food Equipment: applications/food-beverage-coffee-equipment-gear-motors.md
           - Vending & Dispensing: applications/vending-dispensing-kiosk-gear-motors.md
-          - Pumps & Valves: applications/pump-valve-fluid-control-gear-motors.md
-          - Office Automation: applications/office-automation-business-equipment-gear-motors.md
-          - Labeling & Conveyors: applications/packaging-labeling-conveyor-gear-motors.md
-          - Industrial Automation: applications/industrial-automation-servo-planetary-gearboxes.md
-          - Electronics Inspection: applications/semiconductor-electronics-inspection-equipment-gear-motors.md
-      - Robotics & Mobility:
-          - Robot Grippers & Dexterous Hands: applications/robot-gripper-gear-motors.md
-          - Micro Robotics: applications/micro-robotics-gear-motors.md
-          - Robotic Arms: applications/robotic-arm-joint-actuators.md
-          - Humanoid Joints: applications/humanoid-robot-joint-actuators.md
-          - Quadruped Joints: applications/quadruped-robot-joint-gearboxes.md
-          - Exoskeleton Joints: applications/exoskeleton-joint-actuators.md
-          - AGV / AMR Drives: applications/agv-amr-wheel-drive-gearboxes.md
-      - Medical, Optical & Laboratory:
-          - Medical Devices: applications/medical-device-micro-gear-motors.md
-          - Laboratory Automation: applications/laboratory-automation-diagnostic-equipment-gear-motors.md
-          - Imaging & Camera Modules: applications/optical-imaging-camera-module-gear-motors.md
-          - Precision Instruments: applications/precision-instruments-optical-mechanisms.md
-      - Automotive, Energy & Display:
-          - Automotive Mechanisms: applications/automotive-vehicle-small-motion-gear-motors.md
           - Charging & Battery Equipment: applications/energy-battery-charging-equipment-actuators.md
           - Lighting & Signage: applications/stage-lighting-display-signage-gear-motors.md
       - Planetary Application Reference: applications/planetary-gearbox-application-families.md
