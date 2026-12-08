@@ -1,9 +1,11 @@
 ---
-title: Robot Joint Actuator Datasheets, 2D Drawings & STEP | 6 Models | SigGear
-description: Select six SigGear planetary and cycloidal robot joint modules by size, speed and torque. Direct PDF datasheet, available 2D drawings and original full assembly STEP downloads.
+title: Robot Joint Actuator Datasheets, 2D Drawings & STEP | 7 Reference Models | SigGear
+description: Compare seven SigGear planetary and cycloidal joint reference models. Download seven PDFs, available 2D drawings and original STEP variants for six models.
 ---
 
 # Robot Joint Actuator Datasheets, 2D Drawings & STEP
+
+**7 reference models · 7 datasheets · 4 released 2D reference PDFs · 8 original full-assembly STEP variants across 6 models.**
 
 <div class="siggear-joint-downloads" markdown="1">
 
@@ -18,24 +20,27 @@ description: Select six SigGear planetary and cycloidal robot joint modules by s
 
 </div>
 
+**[SG-6010HB](../../products/robot-joint-actuators/sg6010hb.md) — separate PDF-only reference:** Ø67 × 25.57 mm (catalogue nominal) · 9.67:1 · 6 / 18 N·m · 310 rpm. [**PDF**](../../assets/downloads/joint-actuators/SG-6010HB_Public_Reference_Datasheet_Rev0.1.pdf) · [Mechanical interface](../sg6010hb/mechanical-interface.md) · 2D: / · STEP: /. No SG-6010HB STEP is approved for public release.
+
 ## Product Images
 
 <div class="siggear-joint-media">
   <figure><a href="/SigGear-product-docs/products/robot-joint-actuators/sg6010c/" aria-label="Open SG-6010C product details"><img src="/SigGear-product-docs/assets/images/products/robot-joint-actuators/sg6010c/sg6010c-robot-joint-actuator-front-angle.svg" alt="SG-6010C: reference illustration" loading="lazy" decoding="async"></a><figcaption><strong>SG-6010C</strong> · Reference illustration</figcaption></figure>
   <figure><a href="/SigGear-product-docs/products/robot-joint-actuators/sg6010d/" aria-label="Open SG-6010D product details"><img src="/SigGear-product-docs/assets/images/products/robot-joint-actuators/sg6010d/sg6010d-output-angle-new.webp" alt="SG-6010D: supplier rendering" loading="lazy" decoding="async"></a><figcaption><strong>SG-6010D</strong> · Supplier rendering</figcaption></figure>
   <figure><a href="/SigGear-product-docs/products/robot-joint-actuators/sg8021/" aria-label="Open SG-8021 product details"><img src="/SigGear-product-docs/assets/images/products/robot-joint-actuators/sg8021/sg8021-robot-joint-actuator-front-render.jpg" alt="SG-8021: manufacturer rendering" loading="lazy" decoding="async"></a><figcaption><strong>SG-8021</strong> · Manufacturer rendering</figcaption></figure>
+  <figure><a href="/SigGear-product-docs/products/robot-joint-actuators/sg6010hb/" aria-label="View SG-6010HB front image"><img src="/SigGear-product-docs/assets/images/products/robot-joint-actuators/sg6010hb/sg6010hb-front-reference.avif" width="500" height="500" alt="SG-6010HB compact planetary joint actuator front rendering" loading="lazy" decoding="async"></a><figcaption>SG-6010HB · Separate reference model · Owner-supplied rendering</figcaption></figure>
   <figure><a href="/SigGear-product-docs/products/cycloidal-joint-modules/cpm78-39/" aria-label="Open CPM-78-39 product details"><img src="/SigGear-product-docs/assets/images/products/cycloidal-joint-modules/cpm78-39/cpm78-39-output-side.webp" alt="CPM-78-39: reference rendering" loading="lazy" decoding="async"></a><figcaption><strong>CPM-78-39</strong> · Reference rendering</figcaption></figure>
   <figure><a href="/SigGear-product-docs/products/cycloidal-joint-modules/cpm80-25/" aria-label="Open CPM-80-25 product details"><img src="/SigGear-product-docs/assets/images/products/cycloidal-joint-modules/cpm80-25/cpm80-25-no-driver-output-angle.webp" alt="CPM-80-25: no-driver reference image" loading="lazy" decoding="async"></a><figcaption><strong>CPM-80-25</strong> · No-driver reference image</figcaption></figure>
   <figure><a href="/SigGear-product-docs/products/cycloidal-joint-modules/cpm100-25/" aria-label="Open CPM-100-25 product details"><img src="/SigGear-product-docs/assets/images/products/cycloidal-joint-modules/cpm100-25/cpm100-25-no-driver-output-angle.webp" alt="CPM-100-25: standard no-driver reference image" loading="lazy" decoding="async"></a><figcaption><strong>CPM-100-25</strong> · Standard no-driver reference image</figcaption></figure>
 </div>
 
-**6 models · 6 datasheets · 4 available 2D reference PDFs · 8 full-assembly STEP variants.**
+**CAD scope:** six models have released original STEP; SG-6010HB is the seventh, PDF-only reference model.
 
 [**How to Evaluate a Robot Joint Actuator Supplier**](../../selection-guides/robot-joint-supplier-evaluation.md){ .md-button .md-button--primary }
 [**Robot Joint Selection Guide**](../../selection-guides/robot-joint-actuator-selection-guide.md){ .md-button }
 [**Planetary vs Cycloidal**](../../selection-guides/planetary-vs-cycloidal-robot-joint.md){ .md-button }
 
-## Need a Joint That Does Not Match These Six Models?
+## Need a Custom Joint? { #need-a-joint-that-does-not-match-these-six-models }
 
 Custom joints can start from your mechanism, envelope or CAD.
 

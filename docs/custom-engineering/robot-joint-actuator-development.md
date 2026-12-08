@@ -41,7 +41,10 @@ Public reference configurations; changes to ratio, motor, envelope, interface, h
 | --- | --- | ---: | ---: | ---: |
 | [SG-6010C](../products/robot-joint-actuators/sg6010c.md) | Planetary | 6 Nm | 18 Nm | 310 rpm |
 | [SG-6010D](../products/robot-joint-actuators/sg6010d.md) | Planetary | 16 Nm | 50 Nm | 100 rpm |
+| [SG-6010HB](../products/robot-joint-actuators/sg6010hb.md) | Planetary | 6 Nm | 18 Nm | 310 rpm |
 | [SG-8021](../products/robot-joint-actuators/sg8021.md) | Planetary | 10 Nm | 30 Nm | 160 rpm |
+
+SG-6010HB is a separate catalogue reference (Ø67 mm nominal); its 2D and STEP are not approved for public release. [All seven reference models and available files](../engineering-resources/robot-joint-actuators/quick-downloads.md).
 
 ## Existing Cycloidal Joint Reference Platforms
 

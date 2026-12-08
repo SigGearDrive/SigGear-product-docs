@@ -81,7 +81,7 @@ For planetary joint evaluation, start with the [planetary actuator product table
 
 For cycloidal joint evaluation, start with the [cycloidal joint-module product table](../products/cycloidal-joint-modules/index.md).
 
-Public PDF datasheets, available 2D references and STEP files for the standard joint-module set are collected here:
+Seven planetary and cycloidal reference models are listed, including [SG-6010HB](../products/robot-joint-actuators/sg6010hb.md) (PDF-only, 2D/STEP not approved for public release). Available 2D references and original STEP files for the released configurations are collected here:
 
 [Robot Joint Datasheets & CAD Downloads](../engineering-resources/robot-joint-actuators/quick-downloads.md){ .md-button .md-button--primary }
 
