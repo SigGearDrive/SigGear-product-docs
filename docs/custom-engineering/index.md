@@ -28,6 +28,8 @@ SigGear (Guangdong SigGear Drive Intelligent Technology Co., Ltd.) develops cust
 
 [Individual precision gears](custom-precision-gear-manufacturing.md) · [Planetary gearheads](custom-planetary-gearbox.md) · [Cycloidal transmissions](custom-cycloidal-transmission.md) · [Motor + gearhead](motor-gearbox-integration.md) · [Robot joints and compact actuators](robot-joint-actuator-development.md).
 
+[Integrated Drive Systems](../selection-guides/integrated-robot-joint-vs-motor-gearhead.md) — match the motor, reducer, feedback, driver and mechanical interfaces; confirm the actual supply scope per project.
+
 [Failure & Durability Redesign](gearbox-failure-analysis-durability-redesign.md) · [Manufacturing Capability](custom-transmission-manufacturing.md) · [Prototype to Production](prototype-to-production.md)
 
 ## Start With the Motion Problem, Not the Catalog
