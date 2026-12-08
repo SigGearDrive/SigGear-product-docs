@@ -30,6 +30,8 @@ SigGear (Guangdong SigGear Drive Intelligent Technology Co., Ltd.) develops cust
 
 [Integrated Drive Systems](../selection-guides/integrated-robot-joint-vs-motor-gearhead.md) — match the motor, reducer, feedback, driver and mechanical interfaces; confirm the actual supply scope per project.
 
+[Geared Hub Motors & Mobile Drive Systems](../products/hub-gear-motors/index.md) — reference files and custom wheel-drive project review.
+
 [Failure & Durability Redesign](gearbox-failure-analysis-durability-redesign.md) · [Manufacturing Capability](custom-transmission-manufacturing.md) · [Prototype to Production](prototype-to-production.md)
 
 ## Start With the Motion Problem, Not the Catalog
