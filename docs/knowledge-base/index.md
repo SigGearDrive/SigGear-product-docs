@@ -16,8 +16,8 @@ Public reference for products, engineering downloads, application selection and 
 | Check what sales may state or must confirm | [Sales usage and review status](sales-usage-and-review-status.md) |
 | Qualify and respond to an inquiry | [Sales and inquiry guides](../sales/index.md) |
 | Compare published products | [Product overview](../products/index.md) |
-| Choose a product for an application | [Application guides](../applications/index.md) |
-| Prepare engineering requirements | [Selection guides](../selection-guides/index.md) |
+| Choose a product for an application | [12 Industries · 34 Application References](../applications/index.md) |
+| Prepare engineering requirements | [Selection guides](../selection-guides/index.md) · [Six Engineering Directions](../selection-guides/index.md#choose-by-engineering-direction) |
 | Understand product terms and units | [Terminology and units](glossary.md) |
 | Answer common technical and sales questions | [Product and engineering FAQ](product-faq.md) |
 | Check whether a statement can be published | [Documentation policy](documentation-policy.md) |
@@ -39,4 +39,4 @@ No customer identities, drawings, private quotations, costs, supplier details, c
 
 ## Current Coverage
 
-Planetary gearheads Ø8–42 mm, planetary/cycloidal joint modules, micro gear motors, flat BLDC/joint drives and hub gear motors. Applications: robotics, medical, laboratory, instruments and automation. Expand only after technical/public-claim review.
+Planetary gearheads Ø8–42 mm, planetary/cycloidal joint modules, micro gear motors, flat BLDC/joint drives and hub gear motors. The [twelve-industry directory](../applications/index.md) organizes 34 engineering application references. Company-reported industry experience is distinct from a verified customer installation or approved application rating. Expand only after technical/public-claim review.

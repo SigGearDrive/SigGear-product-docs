@@ -7,7 +7,11 @@ description: Find SigGear 8P–42P precision planetary gearhead models, plus rob
 
 Choose a model for its canonical specifications and released files; confirm the ordered configuration.
 
+**12 planetary gearhead models · 7 joint reference models · 2 hub motor models.** [Engineering Center](../engineering-center/index.md) · [Six Engineering Directions](../selection-guides/index.md#choose-by-engineering-direction)
+
 ## Robot Joint Actuators
+
+Four planetary references; SG-6010HB has a published reference PDF only, with original 2D/STEP not approved for public download. [All 7 joint reference datasheets & available CAD](../engineering-resources/robot-joint-actuators/quick-downloads.md).
 
 | Model | Public page |
 | --- | --- |
@@ -49,10 +53,16 @@ Choose a model for its canonical specifications and released files; confirm the 
 
 ## Hub Gear Motors
 
+[Two model datasheets and dimension reference PDFs](../products/hub-gear-motors/index.md). Source Parasolid CAD is not verified STEP.
+
 | Model | Public page |
 | --- | --- |
 | SG-2877 | [SG-2877](../products/hub-gear-motors/sg2877.md) |
 | SG-2878 | [SG-2878](../products/hub-gear-motors/sg2878.md) |
+
+## Custom Engineering References
+
+[Custom Cycloidal Reducers](../custom-engineering/custom-cycloidal-transmission.md) · [Integrated Drive Systems](../selection-guides/integrated-robot-joint-vs-motor-gearhead.md) · [37 Motor Datasheets](../engineering-resources/motors/index.md) · [12 Industries](../applications/index.md)
 
 ## Product Families
 

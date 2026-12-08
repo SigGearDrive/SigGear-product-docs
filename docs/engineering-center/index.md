@@ -1,6 +1,6 @@
 ---
 title: SigGear Engineering Center | STEP, Datasheets and Design-In Resources
-description: Download SigGear motor datasheets, 8–42 mm planetary gearbox engineering files and robot joint actuator PDF, 2D and STEP references.
+description: Download SigGear motor datasheets, 8–42 mm planetary gearhead files, robot joint PDF and available 2D/STEP references, and hub motor PDFs. Explore six engineering directions.
 ---
 
 # SigGear Engineering Center
@@ -8,8 +8,11 @@ description: Download SigGear motor datasheets, 8–42 mm planetary gearbox engi
 [**Planetary Gearheads · PDF / 2D / STEP**](../engineering-resources/planetary-gearboxes/public-cad-release-v1.md){ .md-button .md-button--primary }
 [**Motor Datasheets · PDF**](../engineering-resources/motors/index.md){ .md-button }
 [**Robot Joint & Cycloidal Modules · PDF / 2D / STEP**](../engineering-resources/robot-joint-actuators/quick-downloads.md){ .md-button }
+[**Hub Motors · Reference PDFs**](#hub-motor-reference-downloads){ .md-button }
 
 [Custom Engineering & OEM](../custom-engineering/index.md) · [Manufacturing & Quality Evidence](../company/manufacturing-and-quality-evidence.md) · [Testing & Validation Evidence](testing-and-validation-evidence.md)
+
+[Choose by Engineering Direction](../selection-guides/index.md#choose-by-engineering-direction) · [Industries We Serve · 34 Application References](../applications/index.md)
 
 Public engineering files support preliminary evaluation; controlled production files require configuration review.
 
@@ -69,18 +72,29 @@ Public engineering files support preliminary evaluation; controlled production f
 
 [**Match an Existing Motor to a Planetary Gearbox**](mailto:luffy@siggear.com?subject=SigGear%20Engineering%20Inquiry%20-%20Existing%20Motor){ .md-button }
 
+## Hub Motor Reference Downloads
+
+| Model | Datasheet | Dimension reference (not original 2D) | STEP |
+| --- | --- | --- | --- |
+| [SG-2877](../products/hub-gear-motors/sg2877.md) | [**Datasheet PDF**](../assets/downloads/hub-gear-motors/SG-2877_Public_Reference_Datasheet_Rev0.1.pdf) | [**Dimension Reference PDF**](../assets/downloads/hub-gear-motors/SG-2877_Source_Dimension_Reference_Rev0.1.pdf) | / |
+| [SG-2878](../products/hub-gear-motors/sg2878.md) | [**Datasheet PDF**](../assets/downloads/hub-gear-motors/SG-2878_Public_Reference_Datasheet_Rev0.1.pdf) | [**Dimension Reference PDF**](../assets/downloads/hub-gear-motors/SG-2878_Source_Dimension_Reference_Rev0.1.pdf) | / |
+
+The dimension PDFs are source-derived checklists, not controlled 2D drawings. Source Parasolid CAD is not verified STEP; confirm dimensions, controller and application-specific operating conditions.
+
+[Geared Hub Motors & Mobile Drive Systems](../products/hub-gear-motors/index.md)
+
 ## Start by What You Need to Do
 
 | Engineering task | Start here |
 | --- | --- |
 | Need custom engineering, volume manufacturing or production review | [Custom Manufacturing & Volume Production](../custom-engineering/custom-transmission-manufacturing.md) |
 | Need a custom transmission or feasibility review | [Custom Precision Transmission Engineering](../custom-engineering/index.md) |
-| Select an 8–42 mm planetary gearbox by speed, ratio and diameter | [Micro, Miniature & Compact Planetary Gearbox Selector](../selection-guides/miniature-planetary-gearbox-selection-guide.md#preliminary-ratio-stage-finder) |
+| Select an 8–42 mm planetary gearhead by speed, ratio and diameter | [Quick Selector](../selection-guides/planetary-gearhead-quick-selector.md) · [Legacy Ratio & Stage Reference](../selection-guides/miniature-planetary-gearbox-selection-guide.md#preliminary-ratio-stage-finder) |
 | Download model-specific 8–42 mm public STEP reference files | [12-Model Planetary Gearbox STEP Library](../engineering-resources/planetary-gearboxes/public-cad-release-v1.md) |
 | Need a custom planetary gearbox around an existing motor, size or interface | [Custom Planetary Gearbox Engineering](../custom-engineering/custom-planetary-gearbox.md) |
 | Find a product family or model | [Browse Products](../products/index.md) |
 | Find a DC or BLDC motor Datasheet by diameter / winding code | [37 Motor Datasheets · Ø8–32 mm](../engineering-resources/motors/index.md) |
-| Find a solution by application | [Browse Applications](../applications/index.md) |
+| Find a solution by application | [12 Industries · 34 Application References](../applications/index.md) |
 | Estimate robot-joint requirements | [Robot Joint Actuator Selection Guide](../selection-guides/robot-joint-actuator-selection-guide.md) |
 | Develop a custom joint from mechanism, CAD or sample | [Custom Robot Joint Development & OEM](../custom-engineering/robot-joint-actuator-development.md) |
 | Compare integrated drives and separate motor + gearhead systems | [Integrated Drive Systems](../selection-guides/integrated-robot-joint-vs-motor-gearhead.md) |
