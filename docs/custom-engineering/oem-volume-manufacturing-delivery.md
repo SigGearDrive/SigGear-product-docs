@@ -60,6 +60,8 @@ Customer drawings, supplier information and confidential production programs are
 
 Standard products may be used or adapted; custom motor, shaft/flange, housing, ratio and actuator configuration require review.
 
+For robot joint and compact drive programs, agree on the final mechanical/electrical configuration, firmware and calibration requirements where applicable, inspection and functional acceptance criteria before pilot and repeat production. [Custom Robot Joint Actuator Development](robot-joint-actuator-development.md) · [Pilot Preparation Review](../engineering-center/pilot-preparation-review.md) · [Production Release Review](../engineering-center/production-release-review.md).
+
 ## Start a Volume Manufacturing Review
 
 Send application/CAD, sample quantity, annual volume, schedule, destination, design stage, NDA and known technical requirements.

@@ -36,14 +36,14 @@ Check model datasheet, 2D, STEP, rated/peak definitions, electronics, available 
 
 Public planetary and cycloidal joint reference platforms; confirm configuration-specific ratings and electronics.
 
-[**6 Robot Joint Datasheets, 2D & STEP Downloads**](../engineering-resources/robot-joint-actuators/quick-downloads.md){ .md-button .md-button--primary }
+[**7 Robot Joint Reference Datasheets & Available CAD**](../engineering-resources/robot-joint-actuators/quick-downloads.md){ .md-button .md-button--primary }
 
 ### Planetary actuator references
 
 - [SG-6010C](../products/robot-joint-actuators/sg6010c.md)
 - [SG-6010D](../products/robot-joint-actuators/sg6010d.md)
 - [SG-8021](../products/robot-joint-actuators/sg8021.md)
-- [SG-6010HB](../products/robot-joint-actuators/sg6010hb.md) — separate public reference model
+- [SG-6010HB](../products/robot-joint-actuators/sg6010hb.md) — separate public PDF reference; 2D and STEP not approved for public release
 
 ### Cycloidal joint references
 
@@ -73,7 +73,7 @@ Compare complete joint requirements using these engineering references:
 
 ## Start a Supplier / Engineering Review
 
-Send torque, speed, envelope, voltage, loads, feedback/communication and prototype quantity.
+Send torque, speed, envelope, voltage, loads, feedback/communication, prototype quantity and expected production volume. [Custom Joint Development](../custom-engineering/robot-joint-actuator-development.md) · [Manufacturing & Quality Evidence](../company/manufacturing-and-quality-evidence.md) · [OEM Volume Manufacturing & Delivery](../custom-engineering/oem-volume-manufacturing-delivery.md).
 
 **Luffy Wang**  
 International Sales / Sales Engineer, SigGear
