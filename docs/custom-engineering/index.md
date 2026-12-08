@@ -22,6 +22,7 @@ SigGear (Guangdong SigGear Drive Intelligent Technology Co., Ltd.) develops cust
 | Existing gearbox to replace or improve | [Sample Replacement & Redesign](replacement-planetary-gearhead.md) |
 | Existing motor to match | [Motor & Gearhead Integration](motor-gearbox-integration.md) |
 | Special ratio, shaft, housing or performance | [Custom Planetary Gearhead Engineering](custom-planetary-gearbox.md) |
+| Custom joint mechanism, integrated actuator or compact drive | [Custom Robot Joint Actuator Development](robot-joint-actuator-development.md) |
 | Pilot or repeatable volume manufacturing | [OEM Volume Manufacturing & Delivery](oem-volume-manufacturing-delivery.md) |
 
 ## Engineering Scope

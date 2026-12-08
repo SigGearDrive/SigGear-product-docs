@@ -5,6 +5,10 @@ description: SigGear develops custom robot joint actuators for humanoid, quadrup
 
 # Custom Robot Joint Actuator Development
 
+[**7 Joint Reference Datasheets & Available CAD**](../engineering-resources/robot-joint-actuators/quick-downloads.md){ .md-button .md-button--primary }
+[**12 Planetary Gearhead PDF / 2D / STEP**](../engineering-resources/planetary-gearboxes/public-cad-release-v1.md){ .md-button }
+[**Motor Datasheets**](../engineering-resources/motors/index.md){ .md-button }
+
 ## “We Have a Robot Mechanism / STEP Model. Can SigGear Review a Custom Joint?”
 
 Yes. SigGear evaluates the reducer, motor, feedback, driver and interfaces as one actuator system from a mechanism, STEP model, link geometry, torque-speed target, controller or prototype.
@@ -17,11 +21,11 @@ Public joint platforms are starting points; the custom configuration must satisf
 
 ## What Can SigGear Supply?
 
-Reducer-only, motor + gearhead, planetary or cycloidal module, actuator with encoder/driver, or modified interface where feasible.
+Reducer-only, motor + reducer assembly, planetary or cycloidal joint module, or an integrated drive with configuration-specific feedback and control. [Geared hub motors and mobile drive systems](../products/hub-gear-motors/index.md) can also be reviewed for wheel-drive projects. Agree on the mechanical, electrical and software interface responsibilities and the exact supply scope before quotation.
 
 ## Project-Specific and OEM Development
 
-OEM review covers torque-speed cycle, packaging, interfaces, electronics and production plan.
+OEM review covers torque-speed cycle, packaging, interfaces, electronics and production plan. Confirm sample quantity, expected annual volume, target cost, validation criteria, tooling needs and delivery schedule where known; feasibility and pricing remain project-specific.
 
 ## What the Engineering Review Starts With
 
@@ -96,7 +100,7 @@ Send payload, link mass/length, center of gravity, acceleration, external force,
 
 Send motor drawing/shaft, speed/voltage/power, current limit, encoder, communication, space and output torque/speed.
 
-[Motor + Gearbox Integration Engineering](motor-gearbox-integration.md) · [Prototype → Design-In → Production](prototype-to-production.md) · [Open the Engineering Center](../engineering-center/index.md)
+[Motor + Gearbox Integration Engineering](motor-gearbox-integration.md) · [CAN, Encoder & Driver Guide](../selection-guides/robot-joint-can-encoder-driver-selection.md) · [Prototype → Design-In → Production](prototype-to-production.md) · [Open the Engineering Center](../engineering-center/index.md)
 
 ## Robot and AI Hardware Applications
 
@@ -108,13 +112,17 @@ Humanoids, quadrupeds, robot arms, exoskeletons, rehabilitation, service robotic
 
 **Requirement/CAD → Torque and motion → Architecture → Motor/control → Interface → Drawing → Prototype → Representative test → Refinement → Design freeze → Pilot → Production.**
 
+[Sample Validation](../engineering-center/sample-validation-workflow.md) · [Design-In Checklist](../engineering-center/design-in-checklist.md) · [Pilot Preparation](../engineering-center/pilot-preparation-review.md) · [Production Release Review](../engineering-center/production-release-review.md) · [OEM Volume Manufacturing & Delivery](oem-volume-manufacturing-delivery.md)
+
+[Manufacturing & Quality Evidence](../company/manufacturing-and-quality-evidence.md) · [Testing & Validation Evidence](../engineering-center/testing-and-validation-evidence.md). Reference assets and successful sample tests do not automatically establish production approval.
+
 ## What to Send First
 
 Robot type/joint position, load/link geometry, torque/speed, envelope, voltage, motor/controller, encoder/communication, cycle, prototype and production quantity.
 
 ## Confidential Robotics Projects
 
-Customer CAD and proprietary robotics projects remain confidential. Released reference data can support initial evaluation.
+Customer CAD and proprietary robotics projects remain confidential. Released reference data can support initial evaluation. [Arrange confidentiality & NDA](confidential-engineering.md) before sharing protected files.
 
 ## Discuss Your Robot Joint Project
 
