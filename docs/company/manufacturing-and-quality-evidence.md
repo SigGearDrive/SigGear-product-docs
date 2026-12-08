@@ -64,6 +64,10 @@ For source links, date context and interpretation boundaries:
 
 Component manufacturing → gear processing → assembly → inspection → production verification. Capacity, lead time and delivery depend on the actual configuration, materials, tooling and order plan.
 
+For custom reducers, robot joints and mobile drive systems, agree on the applicable process route, controlled drawing, materials and inspection criteria; verify the selected motor/reducer, feedback and driver configuration, representative duty and test acceptance before pilot and repeat production.
+
+[Custom Robot Joint Development](../custom-engineering/robot-joint-actuator-development.md) · [Released Joint & Hub Motor Test Evidence](../engineering-center/testing-and-validation-evidence.md#released-public-test-records) · [OEM Volume Manufacturing & Delivery](../custom-engineering/oem-volume-manufacturing-delivery.md)
+
 [Custom Manufacturing & Volume Production](../custom-engineering/custom-transmission-manufacturing.md){ .md-button .md-button--primary }
 [Prototype → Volume Production](../custom-engineering/prototype-to-production.md){ .md-button }
 

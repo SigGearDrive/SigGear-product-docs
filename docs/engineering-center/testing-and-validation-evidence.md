@@ -1,6 +1,6 @@
 ---
 title: SigGear Testing, Metrology & Validation Evidence | Gearbox Engineering
-description: Real SigGear testing and inspection equipment, released dynamometer and thermal test records, and clear evidence boundaries for gearbox engineering evaluation.
+description: Original SigGear inspection equipment photos and released CPM-80-25, SG-6010HB, SG-2877 and SG-2878 performance evidence, with configuration-specific test and rating boundaries.
 ---
 
 # SigGear Testing, Metrology & Validation Evidence
@@ -12,6 +12,8 @@ This page separates three different things that are often mixed together in gear
 3. **published product specifications**
 
 They are not interchangeable. A photograph of test equipment does not create a product specification, and a measured result from one model must not be transferred to another model.
+
+[**Released model test evidence**](#released-public-test-records){ .md-button .md-button--primary } · [Manufacturing & Quality Evidence](../company/manufacturing-and-quality-evidence.md)
 
 ## Original Testing & Inspection Equipment Photos
 
@@ -68,6 +70,17 @@ The page intentionally leaves undefined source fields uninterpreted instead of c
 
 [View SG-6010HB Thermal Test Record](../engineering-resources/sg6010hb/thermal-test-record.md){ .md-button }
 
+### SG-2877 and SG-2878 — 24 V Hub Motor Test Observations
+
+The two public reference datasheets include four factory-source test points per model (no load, maximum efficiency, maximum output and maximum torque observed in the test). Read the speed, torque, electrical input and efficiency together under the recorded conditions.
+
+| Hub motor | Released test source |
+| --- | --- |
+| [SG-2877](../products/hub-gear-motors/sg2877.md) | [**24 V test observations — Datasheet PDF**](../assets/downloads/hub-gear-motors/SG-2877_Public_Reference_Datasheet_Rev0.1.pdf) |
+| [SG-2878](../products/hub-gear-motors/sg2878.md) | [**24 V test observations — Datasheet PDF**](../assets/downloads/hub-gear-motors/SG-2878_Public_Reference_Datasheet_Rev0.1.pdf) |
+
+The observed test maximum is not an allowable continuous or peak torque rating. These bench records do not establish vehicle-level braking, traction, sealing, environmental durability or lifetime. Confirm the application load cycle, controller and acceptance criteria separately.
+
 ## 8P-42P Planetary Gearbox Evidence Boundary
 
 The 8P-42P planetary gearbox series already has public model pages, Datasheets, Mechanical Interface references, simplified STEP CAD and real product photographs.
@@ -105,6 +118,8 @@ A useful public test record should normally include:
 
 For torque-efficiency testing, input power, output torque, output speed and the efficiency calculation basis should all be traceable to the same test setup.
 
+For joint and hub motor assemblies, also identify the exact driver and firmware, feedback, current limits, thermal sensor location, mounting/cooling, external loads, peak duration and duty cycle. Define the acceptance criteria and test plan before prototype validation.
+
 ## How Test Evidence Is Used
 
 Test evidence supports engineering evaluation, but final Design-In should still match the customer's:
@@ -119,6 +134,8 @@ Test evidence supports engineering evaluation, but final Design-In should still 
 - noise or backlash acceptance criteria
 
 A source-backed test can support a decision. It should not be expanded into a broader claim than the test actually proves.
+
+[Custom Robot Joint Development](../custom-engineering/robot-joint-actuator-development.md) · [Geared Hub Motors & Mobile Drive Systems](../products/hub-gear-motors/index.md) · [Pilot Preparation](pilot-preparation-review.md) · [Production Release](production-release-review.md) · [OEM Volume Manufacturing & Delivery](../custom-engineering/oem-volume-manufacturing-delivery.md).
 
 ## Related Evidence
 
