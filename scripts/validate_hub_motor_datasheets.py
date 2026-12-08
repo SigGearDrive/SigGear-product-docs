@@ -75,6 +75,31 @@ def main():
                 req(marker in modeldoc and marker in text,
                     "SG-2878 drawing versus catalog length issue hidden: "+marker)
         print("PASS",model,"2-page PDF, source test points, first-screen download, CAD hold")
+    # Keep the released test evidence discoverable in the central evidence page.
+    test_source=(DOCS/"engineering-center/testing-and-validation-evidence.md").read_text(encoding="utf-8")
+    test_html=(SITE/"engineering-center/testing-and-validation-evidence/index.html").read_text(encoding="utf-8")
+    article=test_html.split("<article",1)[-1]
+    start=article.find('<h2 id="released-public-test-records">')
+    end=article.find('<h2 id="8p-42p-planetary-gearbox-evidence-boundary">',start)
+    # Preserve the actual published anchor rather than assume a particular slug
+    # normalization for the digit/hyphen combination.
+    if end < 0:
+        match=re.search(r'<h2\b[^>]*>8P-42P Planetary Gearbox Evidence Boundary',article[start:])
+        if match:
+            end=start+match.start()
+    req(start>=0 and end>start,"Released model evidence section missing")
+    evidence=article[start:end]
+    for model in ("SG-2877","SG-2878"):
+        name=model+"_Public_Reference_Datasheet_Rev0.1.pdf"
+        req(re.search(r'href="[^"]*assets/downloads/hub-gear-motors/'+re.escape(name)+r'"',evidence),
+            "Central test evidence missing direct source PDF "+model)
+    for marker in ("performance-test-data/","thermal-test-record/",
+                   "not an allowable continuous or peak torque rating",
+                   "do not establish vehicle-level braking"):
+        req(marker in evidence,"Missing model test source or interpretation boundary: "+marker)
+    req("24 V Hub Motor Test Observations" in test_source,"24 V source conditions missing")
+    print("PASS central evidence: two joint test pages and two source-backed hub motor PDFs")
+
     # SG2557 was removed from the public catalogue by explicit owner correction.
     # Reject reappearance of its old product page, downloads or catalogue records.
     withdrawn_slug = "sg2557-80pg-9-75b"

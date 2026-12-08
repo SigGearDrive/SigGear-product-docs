@@ -49,7 +49,7 @@ Public engineering files support preliminary evaluation; controlled production f
 | **Original vs. simplified STEP scope** | [Public STEP reference overview](../engineering-resources/planetary-gearboxes/public-cad-release-v1.md) |
 | **32P design-in** | [32P Datasheet](../engineering-resources/32p/datasheet.md) · [Mechanical Interface](../engineering-resources/32p/mechanical-interface.md) |
 
-**Measured performance:** [CPM-80-25 test points](../engineering-resources/cpm80-25/performance-test-data.md) are engineering test observations, not universal continuous-duty ratings.
+**Measured performance:** [CPM-80-25 dynamometer points](../engineering-resources/cpm80-25/performance-test-data.md) · [SG-6010HB thermal record](../engineering-resources/sg6010hb/thermal-test-record.md) · [All released joint & hub motor test evidence](testing-and-validation-evidence.md#released-public-test-records). These are model-specific test observations, not universal continuous-duty ratings.
 
 ## Motor Datasheets by Diameter
 

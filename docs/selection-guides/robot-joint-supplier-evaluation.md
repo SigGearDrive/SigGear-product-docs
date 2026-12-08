@@ -36,14 +36,14 @@ Check model datasheet, 2D, STEP, rated/peak definitions, electronics, available 
 
 Public planetary and cycloidal joint reference platforms; confirm configuration-specific ratings and electronics.
 
-[**6 Robot Joint Datasheets, 2D & STEP Downloads**](../engineering-resources/robot-joint-actuators/quick-downloads.md){ .md-button .md-button--primary }
+[**7 Joint Reference Datasheets & Available CAD**](../engineering-resources/robot-joint-actuators/quick-downloads.md){ .md-button .md-button--primary }
 
 ### Planetary actuator references
 
 - [SG-6010C](../products/robot-joint-actuators/sg6010c.md)
 - [SG-6010D](../products/robot-joint-actuators/sg6010d.md)
 - [SG-8021](../products/robot-joint-actuators/sg8021.md)
-- [SG-6010HB](../products/robot-joint-actuators/sg6010hb.md) — separate public reference model
+- [SG-6010HB](../products/robot-joint-actuators/sg6010hb.md) — separate PDF-only reference; no public original 2D/STEP
 
 ### Cycloidal joint references
 
@@ -52,6 +52,12 @@ Public planetary and cycloidal joint reference platforms; confirm configuration-
 - [CPM-100-25](../products/cycloidal-joint-modules/cpm100-25.md)
 
 These are public reference platforms. Their published ratings and electronics must not be transferred to a different custom configuration without confirmation.
+
+## Manufacturing and Test Evidence
+
+Request real production and inspection evidence, applicable quality-system documents, exact sample/configuration test records, acceptance criteria and a production release plan. Equipment photographs and catalogue ratings do not prove application-specific performance or certification.
+
+[Manufacturing & Quality Evidence](../company/manufacturing-and-quality-evidence.md) · [Released Test Records](../engineering-center/testing-and-validation-evidence.md#released-public-test-records) · [Certification & Factory Verification](../company/certifications.md) · [OEM Volume Manufacturing & Delivery](../custom-engineering/oem-volume-manufacturing-delivery.md).
 
 ## Questions for the Supplier Before Ordering a Prototype
 

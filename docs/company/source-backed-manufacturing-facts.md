@@ -18,6 +18,8 @@ SigGear (Guangdong SigGear Drive Intelligent Technology Co., Ltd.) is a custom p
 
 *Source: SigGear internal operational statistics, reported November 30, 2026; approved for public disclosure on December 1, 2026.* Project counts are not customer counts or production orders. Prototype sets are not a count of distinct projects. These are company-reported statistics, not independently audited figures. Customer-specific designs and confidential project details remain private.
 
+SigGear also reports actual engineering, design and manufacturing experience across its [twelve served industries](../applications/index.md). The industry directory and application references are not a list of publicly verified customer installations or industry-specific certifications.
+
 ## Published Manufacturing and Verification Evidence
 
 | Published company evidence | Source and date |
