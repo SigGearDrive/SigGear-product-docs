@@ -5,47 +5,49 @@ description: Original SigGear gear-processing, machining, CMM and environmental-
 
 # SigGear Manufacturing & Quality Evidence
 
-Original equipment photographs supplied on 20 November 2026, preserved without AI redrawing or retouching. Eight separately supplied photos replace the retired unreadable montage; SHA-256 and pixel decoding checks document provenance. Company-level evidence does not establish model-specific processes, tolerances or test results.
+Explore SigGear's machining, gear-processing, measurement and environmental-test resources through original equipment photographs. These resources support project-specific manufacturing and verification plans for precision transmission components and assemblies.
+
+Process selection, dimensional requirements, test methods and acceptance criteria are agreed against the product drawing and operating conditions.
 
 ## Original Manufacturing Equipment Photos
 
 <div class="siggear-company-evidence-grid">
-  <figure class="siggear-company-evidence-card"><a href="/SigGear-product-docs/assets/images/evidence/manufacturing/siggear-cnc-machining-workshop.jpg" title="View original equipment photo"><img src="/SigGear-product-docs/assets/images/evidence/manufacturing/siggear-cnc-machining-workshop.jpg" alt="CNC machines and operator in the actual machining workshop" width="2048" height="1366" loading="lazy" decoding="async"></a><figcaption><strong>CNC machining workshop</strong><span>Source equipment photo · not a model-specific test record</span></figcaption></figure>
-  <figure class="siggear-company-evidence-card"><a href="/SigGear-product-docs/assets/images/evidence/manufacturing/siggear-gear-hobbing-workshop.jpg" title="View original equipment photo"><img src="/SigGear-product-docs/assets/images/evidence/manufacturing/siggear-gear-hobbing-workshop.jpg" alt="Gear-processing machinery in an industrial workshop" width="2048" height="1366" loading="lazy" decoding="async"></a><figcaption><strong>Gear hobbing workshop</strong><span>Source equipment photo · not a model-specific test record</span></figcaption></figure>
-  <figure class="siggear-company-evidence-card"><a href="/SigGear-product-docs/assets/images/evidence/manufacturing/siggear-gear-broaching-machine.jpg" title="View original equipment photo"><img src="/SigGear-product-docs/assets/images/evidence/manufacturing/siggear-gear-broaching-machine.jpg" alt="Gear machining equipment, user-supplied label gear-broaching machine" width="600" height="900" loading="lazy" decoding="async"></a><figcaption><strong>Gear-tooth processing equipment</strong><span>Source equipment photo · not a model-specific test record</span></figcaption></figure>
-  <figure class="siggear-company-evidence-card"><a href="/SigGear-product-docs/assets/images/evidence/manufacturing/siggear-automatic-lathe-workshop.jpg" title="View original equipment photo"><img src="/SigGear-product-docs/assets/images/evidence/manufacturing/siggear-automatic-lathe-workshop.jpg" alt="Rows of automatic lathes in a real machining workshop" width="900" height="600" loading="lazy" decoding="async"></a><figcaption><strong>Automatic lathe machining</strong><span>Source equipment photo · not a model-specific test record</span></figcaption></figure>
+  <figure class="siggear-company-evidence-card"><a href="/SigGear-product-docs/assets/images/evidence/manufacturing/siggear-cnc-machining-workshop.jpg" title="View original equipment photo"><img src="/SigGear-product-docs/assets/images/evidence/manufacturing/siggear-cnc-machining-workshop.jpg" alt="CNC machines and operator in the actual machining workshop" width="2048" height="1366" loading="lazy" decoding="async"></a><figcaption><strong>CNC machining workshop</strong><span>Original equipment photo</span></figcaption></figure>
+  <figure class="siggear-company-evidence-card"><a href="/SigGear-product-docs/assets/images/evidence/manufacturing/siggear-gear-hobbing-workshop.jpg" title="View original equipment photo"><img src="/SigGear-product-docs/assets/images/evidence/manufacturing/siggear-gear-hobbing-workshop.jpg" alt="Gear-processing machinery in an industrial workshop" width="2048" height="1366" loading="lazy" decoding="async"></a><figcaption><strong>Gear hobbing workshop</strong><span>Original equipment photo</span></figcaption></figure>
+  <figure class="siggear-company-evidence-card"><a href="/SigGear-product-docs/assets/images/evidence/manufacturing/siggear-gear-broaching-machine.jpg" title="View original equipment photo"><img src="/SigGear-product-docs/assets/images/evidence/manufacturing/siggear-gear-broaching-machine.jpg" alt="Gear machining equipment, user-supplied label gear-broaching machine" width="600" height="900" loading="lazy" decoding="async"></a><figcaption><strong>Gear-tooth processing equipment</strong><span>Original equipment photo</span></figcaption></figure>
+  <figure class="siggear-company-evidence-card"><a href="/SigGear-product-docs/assets/images/evidence/manufacturing/siggear-automatic-lathe-workshop.jpg" title="View original equipment photo"><img src="/SigGear-product-docs/assets/images/evidence/manufacturing/siggear-automatic-lathe-workshop.jpg" alt="Rows of automatic lathes in a real machining workshop" width="900" height="600" loading="lazy" decoding="async"></a><figcaption><strong>Automatic lathe machining</strong><span>Original equipment photo</span></figcaption></figure>
 </div>
 
 ## Original Metrology & Environmental Test Equipment Photos
 
 <div class="siggear-company-evidence-grid">
-  <figure class="siggear-company-evidence-card"><a href="/SigGear-product-docs/assets/images/evidence/inspection/siggear-cmm-inspection-equipment.jpg" title="View original equipment photo"><img src="/SigGear-product-docs/assets/images/evidence/inspection/siggear-cmm-inspection-equipment.jpg" alt="Real coordinate measuring machine and inspection probe" width="600" height="900" loading="lazy" decoding="async"></a><figcaption><strong>Coordinate measuring machine (CMM)</strong><span>Source equipment photo · not a model-specific test record</span></figcaption></figure>
-  <figure class="siggear-company-evidence-card"><a href="/SigGear-product-docs/assets/images/evidence/inspection/siggear-universal-testing-machine.jpg" title="View original equipment photo"><img src="/SigGear-product-docs/assets/images/evidence/inspection/siggear-universal-testing-machine.jpg" alt="Real mechanical universal testing equipment" width="800" height="1067" loading="lazy" decoding="async"></a><figcaption><strong>Universal testing machine</strong><span>Source equipment photo · not a model-specific test record</span></figcaption></figure>
-  <figure class="siggear-company-evidence-card"><a href="/SigGear-product-docs/assets/images/evidence/inspection/siggear-thermal-shock-chamber.jpg" title="View original equipment photo"><img src="/SigGear-product-docs/assets/images/evidence/inspection/siggear-thermal-shock-chamber.jpg" alt="Real ESPEC environmental thermal shock testing chamber" width="600" height="900" loading="lazy" decoding="async"></a><figcaption><strong>Thermal-shock chamber</strong><span>Source equipment photo · not a model-specific test record</span></figcaption></figure>
-  <figure class="siggear-company-evidence-card"><a href="/SigGear-product-docs/assets/images/evidence/inspection/siggear-salt-spray-test-chamber.jpg" title="View original equipment photo"><img src="/SigGear-product-docs/assets/images/evidence/inspection/siggear-salt-spray-test-chamber.jpg" alt="Real salt spray corrosion testing chamber and controls" width="800" height="1067" loading="lazy" decoding="async"></a><figcaption><strong>Salt-spray test chamber</strong><span>Source equipment photo · not a model-specific test record</span></figcaption></figure>
+  <figure class="siggear-company-evidence-card"><a href="/SigGear-product-docs/assets/images/evidence/inspection/siggear-cmm-inspection-equipment.jpg" title="View original equipment photo"><img src="/SigGear-product-docs/assets/images/evidence/inspection/siggear-cmm-inspection-equipment.jpg" alt="Real coordinate measuring machine and inspection probe" width="600" height="900" loading="lazy" decoding="async"></a><figcaption><strong>Coordinate measuring machine (CMM)</strong><span>Original equipment photo</span></figcaption></figure>
+  <figure class="siggear-company-evidence-card"><a href="/SigGear-product-docs/assets/images/evidence/inspection/siggear-universal-testing-machine.jpg" title="View original equipment photo"><img src="/SigGear-product-docs/assets/images/evidence/inspection/siggear-universal-testing-machine.jpg" alt="Real mechanical universal testing equipment" width="800" height="1067" loading="lazy" decoding="async"></a><figcaption><strong>Universal testing machine</strong><span>Original equipment photo</span></figcaption></figure>
+  <figure class="siggear-company-evidence-card"><a href="/SigGear-product-docs/assets/images/evidence/inspection/siggear-thermal-shock-chamber.jpg" title="View original equipment photo"><img src="/SigGear-product-docs/assets/images/evidence/inspection/siggear-thermal-shock-chamber.jpg" alt="Real ESPEC environmental thermal shock testing chamber" width="600" height="900" loading="lazy" decoding="async"></a><figcaption><strong>Thermal-shock chamber</strong><span>Original equipment photo</span></figcaption></figure>
+  <figure class="siggear-company-evidence-card"><a href="/SigGear-product-docs/assets/images/evidence/inspection/siggear-salt-spray-test-chamber.jpg" title="View original equipment photo"><img src="/SigGear-product-docs/assets/images/evidence/inspection/siggear-salt-spray-test-chamber.jpg" alt="Real salt spray corrosion testing chamber and controls" width="800" height="1067" loading="lazy" decoding="async"></a><figcaption><strong>Salt-spray test chamber</strong><span>Original equipment photo</span></figcaption></figure>
 </div>
 
-These equipment photographs are company-level references only. Test availability, method, sample configuration and acceptance criteria require project-specific review.
+These eight original equipment photographs were supplied on 20 November 2026. Test availability, method, sample configuration and acceptance criteria require project-specific review.
 
 ## Precision Machining
 
-Published machining resources support transmission and mechanical components; machine assignment and process plans depend on configuration.
+Review component geometry, material and drawing requirements to define the machining scope for the agreed configuration.
 
 ## Gear Processing
 
-Company equipment records document gear processing. Confirm gear grade, tolerance, material and heat treatment against the applicable drawing or inspection record.
+Confirm gear geometry, accuracy requirements, material, heat treatment and process route against the applicable drawing or inspection record.
 
 ## Assembly
 
-Assembly is documented in company sources; the eight equipment photos do not show dedicated assembly workstations. Product-specific assembly details may remain controlled.
+Agree on the exact configuration, interfaces and assembly requirements. Assembly is documented in company sources; the photographs above do not show dedicated assembly workstations.
 
 ## Quality Inspection
 
-Company measurement resources support inspection; they do not replace product-specific inspection reports or test results.
+Define critical dimensions, functional checks, test conditions and acceptance criteria. Company measurement resources support this work; product-specific inspection and test records establish the results.
 
 ## Official Company Sources
 
-The manufacturing and inspection descriptions on this page are supported by official company sources. The incomplete legacy photo file is retired, with separately checked source equipment photos shown above.
+The manufacturing and inspection descriptions on this page are supported by official company sources.
 
 Current public sources include:
 
@@ -62,9 +64,9 @@ For source links, date context and interpretation boundaries:
 
 ## How This Manufacturing Evidence Relates to Custom and Volume Programs
 
-Component manufacturing → gear processing → assembly → inspection → production verification. Capacity, lead time and delivery depend on the actual configuration, materials, tooling and order plan.
+Connect manufacturing planning to the project stage: define the prototype configuration, validate representative operating conditions, agree controlled drawings and inspection requirements, then review pilot and repeat production.
 
-For custom reducers, robot joints and mobile drive systems, agree on the applicable process route, controlled drawing, materials and inspection criteria; verify the selected motor/reducer, feedback and driver configuration, representative duty and test acceptance before pilot and repeat production.
+For custom reducers, robot joints and mobile drive systems, verify the selected motor/reducer, feedback and driver configuration before design freeze. Capacity, lead time and delivery depend on the actual configuration, materials, tooling and order plan.
 
 [Custom Robot Joint Development](../custom-engineering/robot-joint-actuator-development.md) · [Released Joint & Hub Motor Test Evidence](../engineering-center/testing-and-validation-evidence.md#released-public-test-records) · [OEM Volume Manufacturing & Delivery](../custom-engineering/oem-volume-manufacturing-delivery.md)
 
