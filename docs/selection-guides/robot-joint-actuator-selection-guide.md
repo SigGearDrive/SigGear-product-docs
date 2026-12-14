@@ -1,6 +1,6 @@
 ---
 title: Robot Joint Actuator and Gearbox Selection Guide | Torque and Sizing
-description: Compare seven SigGear planetary and cycloidal joint reference models, then download real model-specific PDF datasheets, available 2D drawings and exact STEP variants. Review torque, speed, duty and control before design-in.
+description: Compare six SigGear planetary and cycloidal joint modules, then download real model-specific PDF datasheets, available 2D drawings and exact STEP variants. Review torque, speed, duty and control before design-in.
 ---
 
 # Robot Joint Actuator and Gearbox Selection Guide
