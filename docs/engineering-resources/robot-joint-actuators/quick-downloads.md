@@ -22,6 +22,8 @@ description: Compare seven SigGear planetary and cycloidal joint reference model
 
 **[SG-6010HB](../../products/robot-joint-actuators/sg6010hb.md) — separate PDF-only reference:** Ø67 × 25.57 mm (catalogue nominal) · 9.67:1 · 6 / 18 N·m · 310 rpm. [**PDF**](../../assets/downloads/joint-actuators/SG-6010HB_Public_Reference_Datasheet_Rev0.1.pdf) · [Mechanical interface](../sg6010hb/mechanical-interface.md) · 2D: / · STEP: /. No SG-6010HB STEP is approved for public release.
 
+**Beyond model selection:** [Joint R&D](../../custom-engineering/custom-robot-joint-rd-manufacturing.md) · [Prototype validation](../../engineering-center/robot-joint-prototype-validation.md) · [Manufacturing and pilot preparation](../../custom-engineering/robot-joint-dfm-oem-manufacturing.md).
+
 ## Product Images
 
 <div class="siggear-joint-media">

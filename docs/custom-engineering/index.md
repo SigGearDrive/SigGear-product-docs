@@ -14,6 +14,8 @@ Public engineering references: [Planetary Gearhead PDF / 2D / STEP](../engineeri
 
 [Official custom engineering website](https://www.siggear.com/custom-engineering/) · [Company manufacturing evidence](../company/source-backed-manufacturing-facts.md)
 
+[**Robot Joint R&D & OEM**](custom-robot-joint-rd-manufacturing.md){ .md-button } · [Robot Joint Prototype Validation](../engineering-center/robot-joint-prototype-validation.md) · [Joint Design for Manufacturing](robot-joint-dfm-oem-manufacturing.md).
+
 ## Choose Your Starting Point
 
 | Your situation | Engineering resources |

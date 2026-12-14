@@ -27,6 +27,8 @@ Each resource answers a different supplier-evaluation question. Open the linked 
 
 Published methods explain an engineering approach. Measured records document identified tests. Equipment photographs show company resources. A method or checklist is not a completed customer project; a result from one configuration does not establish another configuration's performance.
 
+**Robot joint engineering:** [From concept to prototype](../custom-engineering/custom-robot-joint-rd-manufacturing.md) · [Test validation](../engineering-center/robot-joint-prototype-validation.md) · [DFM and OEM production](../custom-engineering/robot-joint-dfm-oem-manufacturing.md).
+
 ## Agree the Review Outputs for Your Project
 
 The work package should connect engineering questions to reviewable records and a next decision. Examples for defining that scope include:

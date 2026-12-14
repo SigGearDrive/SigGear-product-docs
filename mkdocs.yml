@@ -138,6 +138,7 @@ nav:
   - Home: index.md
   - Custom Engineering & OEM:
       - Overview: custom-engineering/index.md
+      - Custom Robot Joint R&D & OEM: custom-engineering/custom-robot-joint-rd-manufacturing.md
       - Choose Your Project:
           - Concept & Application Review: custom-engineering/start-with-your-problem.md
           - Build-to-Print / Drawing / STEP: custom-engineering/custom-gearbox-from-drawing-cad.md
@@ -145,6 +146,7 @@ nav:
           - Motor & Gearhead Integration: custom-engineering/motor-gearbox-integration.md
           - Custom Ratio, Interface & Performance: custom-engineering/custom-planetary-gearbox.md
           - OEM Volume Manufacturing & Delivery: custom-engineering/oem-volume-manufacturing-delivery.md
+          - Robot Joint DFM & OEM: custom-engineering/robot-joint-dfm-oem-manufacturing.md
       - Confidential Engineering & NDA: custom-engineering/confidential-engineering.md
       - Custom Precision Gear Manufacturing: custom-engineering/custom-precision-gear-manufacturing.md
       - Further Engineering Resources:
@@ -163,6 +165,7 @@ nav:
   - Testing & Design-In Workflow:
       - Overview: engineering-center/index.md
       - Testing, Metrology & Validation Evidence: engineering-center/testing-and-validation-evidence.md
+      - Robot Joint Prototype Validation: engineering-center/robot-joint-prototype-validation.md
       - Sample Validation Workflow: engineering-center/sample-validation-workflow.md
       - Design-In Checklist: engineering-center/design-in-checklist.md
       - Pilot Preparation Review: engineering-center/pilot-preparation-review.md

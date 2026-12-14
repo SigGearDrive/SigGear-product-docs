@@ -16,6 +16,8 @@ description: Download SigGear motor datasheets, 8–42 mm planetary gearhead fil
 
 Public engineering files support preliminary evaluation; controlled production files require configuration review.
 
+**Developing a custom joint:** [Engineering R&D](../custom-engineering/custom-robot-joint-rd-manufacturing.md) · [Prototype validation](robot-joint-prototype-validation.md) · [Manufacturing review](../custom-engineering/robot-joint-dfm-oem-manufacturing.md).
+
 ## Robot Joint Actuator Downloads
 
 **7 reference models · 7 Datasheets · 4 released reference 2D PDFs · 8 original full-assembly STEP variants across 6 models.** Select the exact driver/encoder version before using the STEP model.

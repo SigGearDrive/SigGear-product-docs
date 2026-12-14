@@ -28,6 +28,8 @@ Evaluate the exact configuration, released technical data, interfaces, electroni
 
 A supplier should not be assumed to support a function simply because another model in the same family supports it.
 
+**Evaluating a custom engineering partner?** [Joint R&D pathway](../custom-engineering/custom-robot-joint-rd-manufacturing.md) · [Actual prototype validation approach](../engineering-center/robot-joint-prototype-validation.md) · [Manufacturing readiness](../custom-engineering/robot-joint-dfm-oem-manufacturing.md).
+
 ## Public Engineering Files Matter
 
 Check model datasheet, 2D, STEP, rated/peak definitions, electronics, available test data and engineering contact. Public CAD supports layout, not final production approval.

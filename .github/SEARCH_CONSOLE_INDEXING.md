@@ -49,6 +49,22 @@ Apply the following decision rules rather than requesting every listed URL autom
 
 **Outside this first batch:** About SigGear and Source-Backed Manufacturing Facts receive only small supporting edits. Manufacturing & Quality Evidence was updated in PR #343 and may be considered in a later batch after reviewing its crawl history. Testing & Validation Evidence is not changed in this release. None of these pages needs a priority request solely because the site was deployed.
 
+## Robot joint R&D and prototype-to-manufacturing release — December 14, 2026
+
+**Prepared GSC inspection list; these are not completed URL Inspection actions.** Inspect after successful deployment and check Google's current canonical and last crawl. Request indexing once when needed.
+
+| Priority | URL | Reason |
+| --- | --- | --- |
+| 1 | https://siggeardrive.github.io/SigGear-product-docs/custom-engineering/custom-robot-joint-rd-manufacturing/ | New: custom joint R&D, concept to validated hardware. |
+| 2 | https://siggeardrive.github.io/SigGear-product-docs/engineering-center/robot-joint-prototype-validation/ | New: joint test/validation and measured evidence. |
+| 3 | https://siggeardrive.github.io/SigGear-product-docs/custom-engineering/robot-joint-dfm-oem-manufacturing/ | New: manufacturing, pilot and OEM engineering. |
+| 4 | https://siggeardrive.github.io/SigGear-product-docs/products/robot-joint-actuators/ | Existing family page, material cross-links added. Inspect for recrawl if necessary. |
+| 5 | https://siggeardrive.github.io/SigGear-product-docs/products/cycloidal-joint-modules/ | Existing family page, material cross-links added. Inspect for recrawl if necessary. |
+| 6 | https://siggeardrive.github.io/SigGear-product-docs/custom-engineering/robot-joint-actuator-development/ | Existing and recently revised; check earlier submission/inspection before requesting again. |
+
+The existing joint-file hub https://siggeardrive.github.io/SigGear-product-docs/engineering-resources/robot-joint-actuators/quick-downloads/ was previously submitted for indexing and should be monitored, **not automatically resubmitted**. Supporting navigation/metadata changes do not justify repeated requests for every existing page.
+
+
 ## Historical robot joint and industry reference — 2026-12-14
 
 Continue from the existing seven joint reference models, twelve industry groups and 34 application pages. The twelve industries are groups within the application directory, not twelve additional standalone landing pages.
