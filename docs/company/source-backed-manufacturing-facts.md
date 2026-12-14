@@ -91,7 +91,7 @@ The published equipment list includes gear hobbing, gear shaping, gear grinding,
 
 ## 6. Real Manufacturing Evidence on the Engineering Site
 
-SigGear publishes original photographs of machining, gear processing, assembly and inspection.
+SigGear publishes original photographs of machining, gear processing and inspection. Assembly is documented in company sources; the published equipment gallery does not show dedicated assembly workstations.
 
 [Manufacturing & Quality Evidence](manufacturing-and-quality-evidence.md){ .md-button .md-button--primary }
 
@@ -114,6 +114,8 @@ SigGear publishes standard planetary gearboxes, cycloidal reducers and robot joi
 Confidential projects may involve customer drawings, proprietary mechanisms, unreleased products, project-specific interfaces or supplier relationships. These are not disclosed without authorization.
 
 The public catalog therefore shows **part of SigGear's work**, not the full scope of customer-specific transmission development.
+
+[Engineering Development Capability](engineering-development-capability.md) connects public engineering methods, released measurements, manufacturing resources and project review outputs for supplier evaluation.
 
 ## 9. Start a Project From What You Already Have
 
