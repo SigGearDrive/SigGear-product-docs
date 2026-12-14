@@ -1,132 +1,106 @@
 ---
-title: "Custom Robot Joint Actuator Development | SigGear"
-description: SigGear develops custom robot joint actuators for humanoid, quadruped, robot arm and exoskeleton OEM projects. Start from a robot mechanism or STEP model, torque-speed targets, motor/controller architecture or prototype-to-volume requirements.
+title: "Custom Robot Joint Actuator Engineering & Manufacturing | SigGear"
+description: Develop custom robot joint actuators from a concept, drawing or prototype. Review the transmission, motor, control, interfaces and prototype-to-OEM-production plan with SigGear.
 ---
 
-# Custom Robot Joint Actuator Development
+# Custom Robot Joint Actuator Engineering & Manufacturing { #custom-robot-joint-actuator-development }
 
-## “We Have a Robot Mechanism / STEP Model. Can SigGear Review a Custom Joint?”
-
-Yes. SigGear evaluates the reducer, motor, feedback, driver and interfaces as one actuator system from a mechanism, STEP model, link geometry, torque-speed target, controller or prototype.
-
-## Start From the Joint Requirement, Not From an Existing Actuator Model
-
-Public joint platforms are starting points; the custom configuration must satisfy the actual mechanism and operating conditions.
+SigGear develops custom robot joint actuators around your mechanism, operating cycle and production plan. The engineering review covers the transmission, motor, feedback, driver and mechanical interfaces, followed by agreed prototype, validation and manufacturing stages. A complete specification is not required for the first discussion.
 
 [**7 Joint Reference Datasheets & Available CAD**](../engineering-resources/robot-joint-actuators/quick-downloads.md){ .md-button .md-button--primary }
 [**Motor Datasheets**](../engineering-resources/motors/index.md){ .md-button }
 [**12 Planetary Gearhead PDF / 2D / STEP**](../engineering-resources/planetary-gearboxes/public-cad-release-v1.md){ .md-button }
 
-[Send Your Joint Requirement](mailto:luffy@siggear.com?subject=Robot%20Joint%20and%20Compact%20Actuator%20Engineering%20Review) · [Humanoid and Bipedal Robot Joint Engineering](../applications/humanoid-robot-joint-actuators.md) · [Request Engineering Review](mailto:luffy@siggear.com?subject=SigGear%20Engineering%20Inquiry)
+[**Discuss Your Joint Project**](mailto:luffy@siggear.com?subject=Robot%20Joint%20and%20Compact%20Actuator%20Engineering%20Review){ .md-button }
+
+<span id="we-have-a-robot-mechanism-step-model-can-siggear-review-a-custom-joint"></span>
+<span id="start-from-the-joint-requirement-not-from-an-existing-actuator-model"></span>
+
+## Choose Your Project Stage { #project-specific-and-oem-development }
+
+| Your starting point | What to share first | Review focus |
+| --- | --- | --- |
+| Concept or mechanism sketch | Application, required motion, available space and prototype plan | Requirements, architecture and open technical questions |
+| Drawing, motor or working prototype | STEP/interface drawing, load cycle, controller and current limitations | Integration, manufacturability and representative prototype tests |
+| Pilot or volume production | Approved revision where available, quantities, target dates and inspection needs | Controlled configuration, pilot preparation and repeat manufacturing |
+
+Start from a [concept or motion problem](start-with-your-problem.md), [drawing or STEP](custom-gearbox-from-drawing-cad.md), or [authorized existing sample](replacement-planetary-gearhead.md). Each project proceeds according to its technical readiness and agreed scope.
 
 ## What Can SigGear Supply?
 
-Reducer-only, motor + gearhead, planetary or cycloidal module, actuator with encoder/driver, or modified interface where feasible. For mobile platforms, see [Geared Hub Motors & Mobile Drive Systems](../products/hub-gear-motors/index.md). Agree on customer-supplied components and SigGear supply scope before quotation.
+The scope may include a reducer, motor + gearhead, planetary or cycloidal joint module, or actuator with the agreed encoder and driver configuration. Confirm customer-supplied components, control/communication requirements and mechanical interfaces before quotation. For wheel-drive projects, see [Geared Hub Motors & Mobile Drive Systems](../products/hub-gear-motors/index.md).
 
-## Project-Specific and OEM Development
+<span id="what-can-be-reviewed-in-a-custom-joint-project"></span>
+<span id="planetary-cycloidal-or-another-joint-architecture"></span>
 
-OEM review covers torque-speed cycle, packaging, interfaces, electronics and production plan. Start with a [concept or motion problem](start-with-your-problem.md), [drawing or STEP](custom-gearbox-from-drawing-cad.md), or an [authorized existing sample](replacement-planetary-gearhead.md). Confirm feasibility, prototype quantity, target annual volume and batch requirements.
+Review torque and speed over the complete duty cycle, installation envelope, external loads, thermal behavior, backlash, holding and power-off behavior. Ratio, motor, bearings, housing, cables and electronics are assessed together; an architecture or reference model alone does not establish suitability.
 
-## What the Engineering Review Starts With
+Separate continuous duty from short peaks and specify how often peaks occur. For an existing prototype, describe the current limitation—temperature, size, noise, repeatability or integration—and the conditions under which it appears. This helps define what the next prototype should demonstrate.
 
-Send robot/joint position, payload/link mass, center of gravity, link length, continuous/peak torque and duration, speed/cycle, envelope/weight, radial/axial/overturning loads, voltage/current limits, feedback, control and quantities.
+[Planetary vs Cycloidal](../selection-guides/planetary-vs-cycloidal-robot-joint.md) · [Integrated Joint vs Motor + Gearhead](../selection-guides/integrated-robot-joint-vs-motor-gearhead.md) · [Custom Planetary Engineering](custom-planetary-gearbox.md) · [Custom Cycloidal Engineering](custom-cycloidal-transmission.md)
 
-## Planetary, Cycloidal or Another Joint Architecture?
+## From Engineering Review to Repeat Production { #engineering-development-path }
 
-Compare torque/speed, diameter/thickness, motor/ratio, efficiency, backlash, external loads, thermal behavior, noise, backdrivability/holding, control and production constraints.
-
-[Planetary vs Cycloidal Selection Guide](../selection-guides/planetary-vs-cycloidal-robot-joint.md) · [Integrated Joint vs Motor + Gearhead](../selection-guides/integrated-robot-joint-vs-motor-gearhead.md) · [Custom Planetary Gearhead Engineering](custom-planetary-gearbox.md) · [Custom Cycloidal Transmission Engineering](custom-cycloidal-transmission.md)
-
-## Existing Planetary Joint Reference Platforms
-
-Public reference configurations; changes to ratio, motor, envelope, interface, housing, feedback/driver or cables require system review.
-
-| Reference model | Transmission | Published rated torque | Published peak torque | Published rated output speed |
-| --- | --- | ---: | ---: | ---: |
-| [SG-6010C](../products/robot-joint-actuators/sg6010c.md) | Planetary | 6 Nm | 18 Nm | 310 rpm |
-| [SG-6010D](../products/robot-joint-actuators/sg6010d.md) | Planetary | 16 Nm | 50 Nm | 100 rpm |
-| [SG-6010HB](../products/robot-joint-actuators/sg6010hb.md) | Planetary | 6 Nm | 18 Nm | 310 rpm |
-| [SG-8021](../products/robot-joint-actuators/sg8021.md) | Planetary | 10 Nm | 30 Nm | 160 rpm |
-
-SG-6010HB is a separate catalogue reference (Ø67 mm nominal); its 2D and STEP are not approved for public release. [All seven reference models and available files](../engineering-resources/robot-joint-actuators/quick-downloads.md).
-
-## Existing Cycloidal Joint Reference Platforms
-
-Published values apply only to the listed models; custom variants require engineering confirmation.
-
-| Reference model | Transmission | Published rated torque | Published peak torque | Published rated output speed |
-| --- | --- | ---: | ---: | ---: |
-| [CPM-80-25](../products/cycloidal-joint-modules/cpm80-25.md) | Cycloidal pinwheel | 10 Nm | 50 Nm | 120 rpm |
-| [CPM-100-25](../products/cycloidal-joint-modules/cpm100-25.md) | Cycloidal pinwheel | 25 Nm | 75 Nm | 60 rpm |
-| [CPM-78-39](../products/cycloidal-joint-modules/cpm78-39.md) | Cycloidal pinwheel | 20 Nm | 52 Nm | 48 rpm |
-
-## SG-6010C as a Public Engineering Reference
-
-Public datasheet, interface and simplified STEP. Driver-equipped CAN, USB Type-C, position/velocity/torque control and encoder features require quoted hardware/firmware confirmation.
-
-[View SG-6010C](../products/robot-joint-actuators/sg6010c.md) · [View SG-6010C Datasheet](../engineering-resources/sg6010c/datasheet.md) · [View SG-6010C Mechanical Interface](../engineering-resources/sg6010c/mechanical-interface.md)
-
-## CPM-80-25 as a Public Cycloidal Reference
-
-Public datasheet, interface, STEP and measured performance. Released test observations are not universal continuous ratings.
-
-[View CPM-80-25](../products/cycloidal-joint-modules/cpm80-25.md) · [View CPM-80-25 Measured Performance Data](../engineering-resources/cpm80-25/performance-test-data.md)
-
-## What Can Be Reviewed in a Custom Joint Project
-
-Review the following items as a system; changes affect torque, speed, thermal behavior, mass, efficiency, life, control and cost.
-
-| Engineering area | Examples |
+| Stage | Items to agree |
 | --- | --- |
-| Transmission | planetary or cycloidal structure, ratio and gearbox architecture |
-| Motor | motor type, speed, power, torque constant and mechanical interface where applicable |
-| Packaging | outer diameter, axial thickness, housing and total joint envelope |
-| Output | flange, shaft, locating feature and robot-side mounting interface |
-| Feedback | Hall / encoder arrangement supported by the selected configuration |
-| Driver | integrated or external driver architecture |
-| Control | position, velocity or torque control where supported by the selected driver |
-| Communication | CAN, RS485 or other supported project-specific interface |
-| Safety | brake, power-off behavior and mechanical stops where required |
-| Mechanical load | radial, axial and overturning load review |
-| Integration | cables, connectors, housing and assembly arrangement |
+| Requirements & architecture | Application requirements, preliminary configuration, supply scope and technical risks |
+| Prototype & validation | Sample configuration, representative operating conditions and acceptance criteria |
+| Design freeze & pilot | Approved drawings, interfaces, applicable BOM, inspection requirements and revision control |
+| Repeat manufacturing & delivery | Batch quantities, approved changes, packaging, production schedule and delivery plan |
 
-## If You Do Not Know the Required Joint Torque
-
-Send payload, link mass/length, center of gravity, acceleration, external force, joint angle, cycle and gravity orientation. Estimate gravity, acceleration and external-force torque before selection.
-
-[Open the Robot Joint Actuator Selection Guide](../selection-guides/robot-joint-actuator-selection-guide.md)
-
-## If You Have a Motor or Controller Already
-
-Send motor drawing/shaft, speed/voltage/power, current limit, encoder, communication, space and output torque/speed.
-
-[Motor + Gearbox Integration Engineering](motor-gearbox-integration.md) · [Prototype → Design-In → Production](prototype-to-production.md) · [Open the Engineering Center](../engineering-center/index.md)
-
-## Robot and AI Hardware Applications
-
-Humanoids, quadrupeds, robot arms, exoskeletons, rehabilitation, service robotics, grippers and compact automation; potential applications, not customer cases.
-
-[Browse Micro Gear Motors](../products/micro-gear-motors/index.md) · [Robot Gripper and Dexterous-Hand Applications](../applications/robot-gripper-gear-motors.md)
-
-## Engineering Development Path
-
-**Requirement/CAD → Torque and motion → Architecture → Motor/control → Interface → Drawing → Prototype → Representative test → Refinement → Design freeze → Pilot → Production.**
+The applicable scope, documentation and milestones are agreed for each project. Prototype results inform refinement and design freeze; production commitments require configuration-specific manufacturing, inspection, cost, capacity and delivery review.
 
 [Sample Validation](../engineering-center/sample-validation-workflow.md) · [Design-In Checklist](../engineering-center/design-in-checklist.md) · [Pilot Preparation](../engineering-center/pilot-preparation-review.md) · [Production Release](../engineering-center/production-release-review.md)
 
 [**OEM Volume Manufacturing & Delivery**](oem-volume-manufacturing-delivery.md){ .md-button .md-button--primary }
-[Manufacturing & Quality Evidence](../company/manufacturing-and-quality-evidence.md) · [Testing & Validation Evidence](../engineering-center/testing-and-validation-evidence.md). Confirm configuration-specific acceptance criteria, inspection, cost, capacity and delivery before production commitment.
+[Prototype → Design-In → Production](prototype-to-production.md) · [Engineering Center](../engineering-center/index.md)
 
-## What to Send First
+## Released Reference Models { #existing-planetary-joint-reference-platforms }
 
-Robot type/joint position, load/link geometry, torque/speed, envelope, voltage, motor/controller, encoder/communication, cycle, prototype and production quantity.
+Published models provide starting points and configuration-specific engineering files. Use the linked product data for ratings and dimensions.
+
+**Planetary:** [SG-6010C](../products/robot-joint-actuators/sg6010c.md) · [SG-6010D](../products/robot-joint-actuators/sg6010d.md) · [SG-6010HB](../products/robot-joint-actuators/sg6010hb.md) · [SG-8021](../products/robot-joint-actuators/sg8021.md).
+
+<span id="existing-cycloidal-joint-reference-platforms"></span>
+
+**Cycloidal:** [CPM-80-25](../products/cycloidal-joint-modules/cpm80-25.md) · [CPM-100-25](../products/cycloidal-joint-modules/cpm100-25.md) · [CPM-78-39](../products/cycloidal-joint-modules/cpm78-39.md).
+
+SG-6010HB remains a separate, PDF-only public reference; its 2D and STEP are not approved for public release. [Compare all seven references and available files](../engineering-resources/robot-joint-actuators/quick-downloads.md).
+
+<span id="sg-6010c-as-a-public-engineering-reference"></span>
+<span id="cpm-80-25-as-a-public-cycloidal-reference"></span>
+
+**Engineering evidence:** [SG-6010C datasheet](../engineering-resources/sg6010c/datasheet.md) · [SG-6010C mechanical interface](../engineering-resources/sg6010c/mechanical-interface.md) · [CPM-80-25 measured performance](../engineering-resources/cpm80-25/performance-test-data.md). Confirm the quoted hardware/firmware; released measurements apply to documented conditions.
+
+**Manufacturing evidence:** [Original workshop and inspection photographs](../company/manufacturing-and-quality-evidence.md) · [Testing & Validation Evidence](../engineering-center/testing-and-validation-evidence.md).
+
+## A Short First Email { #what-to-send-first }
+
+<span id="what-the-engineering-review-starts-with"></span>
+<span id="if-you-do-not-know-the-required-joint-torque"></span>
+<span id="if-you-have-a-motor-or-controller-already"></span>
+
+Use this optional outline; unknown items can remain “to be defined.”
+
+- **Application and stage:** robot/joint position; concept, drawing, prototype or production.
+- **Motion and load:** torque/speed if known, or payload and link geometry; operating cycle.
+- **Integration:** space/weight limits, voltage, existing motor/controller and feedback needs.
+- **Production plan:** prototype quantity, expected annual volume and target dates.
+- **Available information:** non-confidential sketch, drawing or test observations; NDA requirement.
+
+[Joint Sizing & Selection Guide](../selection-guides/robot-joint-actuator-selection-guide.md) · [Existing-Motor Integration](motor-gearbox-integration.md).
 
 ## Confidential Robotics Projects
 
-Customer CAD and proprietary robotics projects remain confidential. Released reference data can support initial evaluation. [Agree on confidentiality before sharing protected files](confidential-engineering.md).
+Share a non-confidential summary first. [Agree on NDA arrangements](confidential-engineering.md) before exchanging protected drawings or STEP files. Customer designs and proprietary projects remain confidential.
+
+<span id="robot-and-ai-hardware-applications"></span>
+
+Explore [humanoid joints](../applications/humanoid-robot-joint-actuators.md), [grippers and dexterous hands](../applications/robot-gripper-gear-motors.md), or [micro gear motors](../products/micro-gear-motors/index.md) for related engineering questions. Application guides do not represent customer case studies.
 
 ## Discuss Your Robot Joint Project
 
-Email your joint requirement or CAD.
+**Luffy Wang · International Sales / Sales Engineer** — [luffy@siggear.com](mailto:luffy@siggear.com)
 
-[luffy@siggear.com](mailto:luffy@siggear.com) · [Request Engineering Review](mailto:luffy@siggear.com?subject=SigGear%20Engineering%20Inquiry) · [Send Your Joint Requirement](mailto:luffy@siggear.com?subject=Robot%20Joint%20and%20Compact%20Actuator%20Engineering%20Review)
+[**Send Your Joint Requirement**](mailto:luffy@siggear.com?subject=Robot%20Joint%20and%20Compact%20Actuator%20Engineering%20Review){ .md-button .md-button--primary }
+[General Engineering Inquiry](mailto:luffy@siggear.com?subject=SigGear%20Engineering%20Inquiry)

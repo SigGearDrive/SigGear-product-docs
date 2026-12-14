@@ -55,6 +55,8 @@ SigGear develops custom precision gears, planetary gearheads, cycloidal reducers
 
 ## Robot Joint Actuators
 
+Start a custom joint from your mechanism, existing motor or production target, using the published modules as engineering references. [Custom joint development](custom-engineering/robot-joint-actuator-development.md) connects system review and prototype validation with [manufacturing evidence](company/manufacturing-and-quality-evidence.md) and [OEM production planning](custom-engineering/oem-volume-manufacturing-delivery.md).
+
 [SG-6010C](products/robot-joint-actuators/sg6010c.md) · [SG-6010D](products/robot-joint-actuators/sg6010d.md) · [SG-6010HB](products/robot-joint-actuators/sg6010hb.md) · [SG-8021](products/robot-joint-actuators/sg8021.md)
 
 ## Cycloidal Joint Modules
