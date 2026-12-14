@@ -1,17 +1,19 @@
 ---
-title: "Gearbox Prototype to Production | SigGear"
-description: Follow the custom gearbox development workflow from feasibility and prototype validation to design freeze, pilot preparation and production release.
+title: "Custom Transmission Development From Concept to Production | SigGear"
+description: Start with an idea or prototype, agree testable targets, compare measurements, iterate and review design freeze, pilot preparation and production release.
 ---
 
-# Custom Gearbox & Transmission: Prototype to Volume Production
+# Custom Transmission Development: From Concept to Production {#custom-gearbox-transmission-prototype-to-volume-production}
+
+Develop an idea into a testable mechanism, examine the results and agree whether to advance. The work and stage outputs depend on the project's starting point.
 
 ## “We Need 20 Prototypes and Later Thousands in Production. Can SigGear Review This?”
 
-**Yes.** SigGear reviews prototype quantity, expected annual volume, motor/mechanism, output targets, envelope and schedule for applicable custom gearbox and precision transmission programs. Prototype validation, design freeze, inspection definition and pilot preparation precede repeat production.
+**Yes.** SigGear reviews custom precision transmission projects from an idea or theoretical concept, an early mechanism or a working prototype. Its engineering and manufacturing review connects requirements, prototype quantity and expected annual volume to validation, design freeze, pilot preparation and repeat production. A complete drawing is not required for the first discussion.
+
+Agree what the next stage should establish: a feasible architecture, a testable configuration or evidence against defined targets. Review outputs support a decision to proceed, revise or pause; an initial concept does not establish that its intended performance is achievable.
 
 **Public production evidence:** The official 2025 catalog describes sample development, small-batch verification, mass production and delivery. [Review source-backed manufacturing facts](../company/source-backed-manufacturing-facts.md).
-
-For production planning, share your prototype and pilot quantities, expected batch size, target launch date and any packaging or inspection requirements. SigGear reviews the controlled configuration, drawing revision, material and assembly requirements with the customer before a pilot or repeat manufacturing decision. A successful first sample alone is not production approval.
 
 [Discuss Prototype → Volume Project](mailto:luffy@siggear.com?subject=SigGear%20Engineering%20Inquiry%20-%20Prototype%20to%20Production){ .md-button .md-button--primary }
 
@@ -21,62 +23,58 @@ For production planning, share your prototype and pilot quantities, expected bat
 
 ## Typical Development Path
 
-Requirement → Feasibility → Configuration → Prototype → Test → Iterate → Design Freeze → Pilot → Production Release.
-
-The path depends on project maturity. 
+Concept → Requirements → Configuration → Prototype → Test → Iterate → Design Freeze → Pilot → Production Release. Agree deliverables, responsibilities and acceptance criteria before each work package.
 
 ## Stage 1 — Idea, Drawing or Existing Mechanism
 
-Provide application, motor/mechanism, drawings or sample, torque/load, speed, envelope, voltage, controller, shaft/mounting constraints, quantity and expected volume where known.
+Describe the intended motion, application, known constraints and main uncertainty. A sketch or theory can start the discussion. Record target load, speed, envelope, duty cycle, interfaces and quantities where known; identify assumptions still needing evidence.
 
 ## Stage 2 — Feasibility Review
 
-Review transmission architecture, existing versus custom platform, motor, preliminary ratio, packaging, interfaces, bearing/external loads and driver/encoder. Identify calculation and test needs; feasibility is not a final design guarantee.
+Review architecture, motor, transmission, packaging and external loads. Agree calculations, risks and the questions a prototype must resolve. The review may recommend further information, revised targets, a different approach or stopping development.
 
 ## Stage 3 — Preliminary Configuration
 
-Define frame, stages/ratio, motor, input/output interfaces, mounting, housing, feedback, driver, cables/connectors and communication as applicable. Details may remain provisional.
+Define the proposed configuration and interfaces. Agree validation conditions, measurement methods and acceptance criteria before testing, including representative loads, operating cycle and environment. Set the scope of drawings, hardware and test records for this stage.
 
 ## Stage 4 — Prototype or Sample
 
-Verify fit, speed, representative load, motion, shaft/flange interface and controller integration. A working sample is not a frozen production design.
+Identify the sample, drawing revision, motor, transmission, feedback/control settings and assembly configuration as applicable. Check fit, motion and integration before representative testing; retain this configuration record with the results.
 
-[Open the Sample Validation Workflow](../engineering-center/sample-validation-workflow.md){ .md-button .md-button--primary }
+[Sample Validation Workflow](../engineering-center/sample-validation-workflow.md)
 
 ## Stage 5 — Application Test
 
-Record continuous/peak load and duration, speed, acceleration, duty cycle, reversals, radial/axial loads, temperature, current, noise/vibration, backlash, positioning, communication and power-off behavior where relevant.
+Compare agreed targets with measured results under recorded conditions. Document relevant load/duration, speed, temperature, current, backlash, noise or positioning observations and unresolved deviations. Short-duration measurements are not continuous ratings.
 
 ## Stage 6 — Design Iteration
 
-Control revisions to ratio, motor, shaft, mounting, housing, length, bearings, connector, driver/encoder, current, control, thermal and assembly parameters; changes may affect performance and cost.
+Identify the cause or remaining uncertainty, agree changes and control revisions. Repeat affected tests with the revised configuration; assess consequences for interfaces, performance, cost and manufacturability before advancing.
 
 ## Stage 7 — Design Freeze and Design-In
 
-**Design-In Review Ready is not Design Frozen.** Responsible teams must confirm exact configuration, ratio, motor, interfaces, envelope, mounting, feedback/control, cables, protocol/firmware, operating conditions and controlled drawing revision.
+**Design-In Review Ready is not Design Frozen.** Responsible teams confirm the tested configuration, controlled drawings, operating conditions and acceptance of remaining deviations before agreeing design freeze.
 
-[Open the Design-In Checklist](../engineering-center/design-in-checklist.md){ .md-button .md-button--primary }
+[Design-In Checklist](../engineering-center/design-in-checklist.md)
 
 ## Stage 8 — Pilot Preparation
 
-**Pilot Preparation Ready is a manually confirmed project milestone.** Following Design Freeze, agree on controlled drawing/BOM, critical dimensions, inspection/test, assembly, cables, labels/packaging, pilot quantity, schedule and change control.
+**Pilot Preparation Ready is a manually confirmed project milestone.** After design freeze, agree controlled drawings/BOM, critical dimensions, assembly and inspection methods, pilot quantity, packaging, schedule and change control.
 
-[Open Pilot Preparation Review](../engineering-center/pilot-preparation-review.md){ .md-button .md-button--primary }
+[Pilot Preparation Review](../engineering-center/pilot-preparation-review.md)
 
 ## Stage 9 — Production Release
 
-Confirm final configuration, controlled drawing or technical agreement, quantity/forecast, manufacturing, inspection, packaging and approved changes. **Production Released remains a human-confirmed project / manufacturing milestone.** A website checklist only supports submission for review.
+Review pilot results and resolve deviations against the agreed manufacturing and inspection plan. **Production Released remains a human-confirmed project / manufacturing milestone.** A website checklist supports review; it does not authorize production.
 
-[Open Production Release Review](../engineering-center/production-release-review.md){ .md-button .md-button--primary }
+[Production Release Review](../engineering-center/production-release-review.md)
 
-## The Goal Is Repeatable Production, Not Only a Working Sample
-
-Confirm repeatable manufacturing, assembly, inspection, scheduling and delivery. Capacity, lead time and performance remain project-specific; short-duration measurements are not continuous ratings.
+## Evidence for Repeatable Production {#the-goal-is-repeatable-production-not-only-a-working-sample}
 
 [Manufacturing & Quality Evidence](../company/manufacturing-and-quality-evidence.md) · [Source-Backed Manufacturing Facts](../company/source-backed-manufacturing-facts.md) · [OEM Volume Manufacturing & Delivery](oem-volume-manufacturing-delivery.md)
 
 ## Start From Where Your Project Is Today
 
-Share your current design or sample, application, motor, target performance, prototype and pilot quantities, production forecast and schedule. [Choose Your Project](index.md) · [Confidential Engineering & NDA](confidential-engineering.md).
+[Choose Your Project](index.md) · [Confidential Engineering & NDA](confidential-engineering.md).
 
 [**Email luffy@siggear.com**](mailto:luffy@siggear.com?subject=Prototype%20to%20Production%20Transmission%20Project){ .md-button .md-button--primary }

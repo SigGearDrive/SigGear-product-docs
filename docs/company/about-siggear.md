@@ -5,11 +5,13 @@ description: SigGear is a custom gearbox and precision transmission manufacturer
 
 # About SigGear
 
-Guangdong SigGear Drive Intelligent Technology Co., Ltd. (**brand: SigGear**) is a **custom gearbox and precision transmission manufacturer** focused on custom engineering, prototype-to-production development, repeatable volume manufacturing and production delivery.
+Guangdong SigGear Drive Intelligent Technology Co., Ltd. (**brand: SigGear**) integrates **precision transmission R&D, engineering design and manufacturing**, helping develop customer requirements and early concepts into prototypes, validated configurations and repeatable OEM production.
 
 The standard planetary gearboxes, cycloidal reducers and robot joint actuators published on this site are public reference products. They are important evidence of SigGear's engineering and manufacturing capability, but they represent only the part of the company's work that can be shown publicly.
 
 Many customer-specific transmission products, mechanisms and production programs cannot be disclosed because they are protected by confidentiality agreements. SigGear therefore uses reviewed standard products, public engineering documents, real manufacturing evidence and released test records to show capabilities without exposing confidential customer designs.
+
+[Review Engineering Development Capability](engineering-development-capability.md) — public methods, measured reference data, manufacturing resources and project review outputs.
 
 ## Company Identity
 
@@ -63,7 +65,7 @@ The manufacturing capability includes precision machining, gear processing, asse
 
 Actual production lead time is project-specific and depends on customization scope, quantity, materials, tooling, inspection requirements and schedule.
 
-A separate evidence page publishes reviewed real photographs from SigGear's machining, gear-processing, assembly and quality-inspection environment. These images are used as manufacturing evidence without turning them into unsupported product-performance claims.
+A separate evidence page publishes reviewed real photographs from SigGear's machining, gear-processing and quality-inspection environment. Assembly is documented in company sources; the gallery does not show dedicated assembly workstations. These images support manufacturing evaluation without establishing product-specific performance.
 
 [View Manufacturing & Quality Evidence](manufacturing-and-quality-evidence.md){ .md-button .md-button--primary }
 [Certifications & Factory Verification](certifications.md){ .md-button }

@@ -92,6 +92,8 @@ Use this optional outline; unknown items can remain “to be defined.”
 
 ## Confidential Robotics Projects
 
+Review [SigGear’s development capability and public evidence](../company/engineering-development-capability.md) to assess engineering methods, released measurements and manufacturing resources before sharing protected designs.
+
 Share a non-confidential summary first. [Agree on NDA arrangements](confidential-engineering.md) before exchanging protected drawings or STEP files. Customer designs and proprietary projects remain confidential.
 
 <span id="robot-and-ai-hardware-applications"></span>

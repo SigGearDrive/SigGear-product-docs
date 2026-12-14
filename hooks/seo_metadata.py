@@ -101,6 +101,7 @@ def _planetary_model_source_metadata(page) -> dict:
     product = _product_by_src.get(src)
     priority_hubs = {
         "index.md",
+        "company/engineering-development-capability.md",
         "custom-engineering/custom-precision-gear-manufacturing.md",
         "custom-engineering/confidential-engineering.md",
         "products/planetary-gearboxes/index.md",
