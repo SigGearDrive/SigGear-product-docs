@@ -5,6 +5,8 @@ description: Compare CPM-78-39, CPM-80-25 and CPM-100-25 by size, ratio, rated t
 
 # Cycloidal Robot Joint Modules
 
+**Need a custom cycloidal solution?** [Joint engineering from concept](../../custom-engineering/custom-robot-joint-rd-manufacturing.md) · [Prototype testing](../../engineering-center/robot-joint-prototype-validation.md) · [OEM manufacturing review](../../custom-engineering/robot-joint-dfm-oem-manufacturing.md).
+
 <div class="siggear-joint-downloads" markdown="1">
 
 | Model · size · ratio · rated / peak torque · rpm | Datasheet | 2D Reference | Original Full STEP |

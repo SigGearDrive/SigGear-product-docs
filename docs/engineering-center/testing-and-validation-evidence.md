@@ -15,6 +15,8 @@ They are not interchangeable. A photograph of test equipment does not create a p
 
 [**Released model test evidence**](#released-public-test-records){ .md-button .md-button--primary } · [Manufacturing & Quality Evidence](../company/manufacturing-and-quality-evidence.md)
 
+[**Robot Joint Prototype Validation Plan**](robot-joint-prototype-validation.md){ .md-button } — torque, thermal duty, controls and evidence before OEM manufacturing.
+
 ## Original Testing & Inspection Equipment Photos
 
 The four images below are **individual, unaltered, owner-supplied equipment photographs** (20 November 2026). Each photograph is displayed at its natural proportions rather than as a low-resolution composite. Equipment availability, test procedures, sample configuration and acceptance criteria remain project-specific.

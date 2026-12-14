@@ -102,6 +102,7 @@ def _planetary_model_source_metadata(page) -> dict:
     priority_hubs = {
         "index.md",
         "company/engineering-development-capability.md",
+        "engineering-center/robot-joint-prototype-validation.md",
         "custom-engineering/custom-precision-gear-manufacturing.md",
         "custom-engineering/confidential-engineering.md",
         "products/planetary-gearboxes/index.md",

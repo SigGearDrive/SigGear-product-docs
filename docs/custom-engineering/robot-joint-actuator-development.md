@@ -16,6 +16,8 @@ SigGear develops custom robot joint actuators around your mechanism, operating c
 <span id="we-have-a-robot-mechanism-step-model-can-siggear-review-a-custom-joint"></span>
 <span id="start-from-the-joint-requirement-not-from-an-existing-actuator-model"></span>
 
+[**Custom Joint R&D: From Concept to Validated Hardware**](custom-robot-joint-rd-manufacturing.md){ .md-button } · [Prototype Testing](../engineering-center/robot-joint-prototype-validation.md) · [Joint DFM & OEM](robot-joint-dfm-oem-manufacturing.md).
+
 ## Choose Your Project Stage { #project-specific-and-oem-development }
 
 | Your starting point | What to share first | Review focus |

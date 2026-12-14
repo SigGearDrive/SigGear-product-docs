@@ -28,6 +28,8 @@ A complete specification is not required for the first discussion. Start with th
 | Drawing, existing motor, sample or prototype | [Drawing / STEP](custom-engineering/custom-gearbox-from-drawing-cad.md), [motor integration](custom-engineering/motor-gearbox-integration.md), [replacement / redesign](custom-engineering/replacement-planetary-gearhead.md), interfaces and validation scope |
 | Validated prototype, pilot or volume requirement | [OEM manufacturing](custom-engineering/oem-volume-manufacturing-delivery.md), controlled revisions, inspection requirements and production planning |
 
+[Custom robot joint R&D from concept](custom-engineering/custom-robot-joint-rd-manufacturing.md) · [Joint prototype validation](engineering-center/robot-joint-prototype-validation.md) · [Joint manufacturing & OEM](custom-engineering/robot-joint-dfm-oem-manufacturing.md)
+
 [Custom engineering overview](custom-engineering/index.md) · [Precision gears](custom-engineering/custom-precision-gear-manufacturing.md) · [Planetary transmissions](custom-engineering/custom-planetary-gearbox.md) · [Cycloidal transmissions](custom-engineering/custom-cycloidal-transmission.md) · [Custom robot joints](custom-engineering/robot-joint-actuator-development.md) · [Custom manufacturing](custom-engineering/custom-transmission-manufacturing.md)
 
 ## From Engineering to a Validated Production Configuration
