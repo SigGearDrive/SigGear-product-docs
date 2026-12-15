@@ -1330,10 +1330,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#released-measured-evidence" class="md-nav__link">
+  <a href="#what-the-measured-evidence-can-help-you-decide" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Released Measured Evidence
+        What the Measured Evidence Can Help You Decide
       
     </span>
   </a>
@@ -8776,10 +8776,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#released-measured-evidence" class="md-nav__link">
+  <a href="#what-the-measured-evidence-can-help-you-decide" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Released Measured Evidence
+        What the Measured Evidence Can Help You Decide
       
     </span>
   </a>
@@ -8877,12 +8877,29 @@
 </div>
 
 <p><a href="../../company/manufacturing-and-quality-evidence/">Original inspection photo gallery</a></p>
-<h2 id="released-measured-evidence">Released Measured Evidence<a class="headerlink" href="#released-measured-evidence" title="Permanent link">&para;</a></h2>
-<ul>
-<li><strong><a href="../../engineering-resources/cpm80-25/performance-test-data/">CPM-80-25 dynamometer test points</a></strong> — published observations at 24 V, 36 V and 48 V. Stall points are not continuous ratings.</li>
-<li><strong><a href="../../engineering-resources/sg6010hb/thermal-test-record/">SG-6010HB temperature-rise record</a></strong> — records time from 30°C to 100°C under defined torque conditions. The source does not fully identify the sensor channel; no winding temperature limit or continuous torque is implied.</li>
-<li><strong><a href="../../company/manufacturing-and-quality-evidence/">Real inspection and measurement resources</a></strong> — equipment evidence, not test approval for an untested custom joint.</li>
-</ul>
+<h2 id="what-the-measured-evidence-can-help-you-decide">What the Measured Evidence Can Help You Decide<a class="headerlink" href="#what-the-measured-evidence-can-help-you-decide" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>Public reference</th>
+<th>Observed result</th>
+<th>What to verify on your prototype</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="../../engineering-resources/cpm80-25/performance-test-data/">CPM-80-25 dynamometer data</a></td>
+<td>At approximately 24 V and 28.4°C ambient, one recorded point was <strong>29.385 N·m at 58.241 rpm</strong>. This is a measured point, not a continuous-duty rating.</td>
+<td>Check the actual load and speed together throughout the motion cycle. Verify electrical limits on the intended controller before treating a bench point as achievable in the assembly.</td>
+</tr>
+<tr>
+<td><a href="../../engineering-resources/sg6010hb/thermal-test-record/">SG-6010HB temperature-rise record</a></td>
+<td>At <strong>110 rpm</strong>, the recorded channel went from 30°C to 100°C in <strong>42 s at 10 N·m</strong>. The source does not identify where temperature was measured.</td>
+<td>Specify the sensor position, mounting and cooling; repeat the intended load and rest cycle. The recorded time is not an allowable run time or a winding-temperature limit.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Example review decision, not a customer case:</strong> If a prototype reaches the required torque and speed but exceeds its agreed temperature limit during repeated cycles, keep the sample revision and load profile fixed, change one agreed factor such as the mounting heat path, and repeat the same test. Compare the two records before deciding whether to proceed to pilot. A catalogue peak rating or a single short test is not a substitute for that decision.</p>
 <h2 id="from-test-result-to-a-production-decision">From Test Result to a Production Decision<a class="headerlink" href="#from-test-result-to-a-production-decision" title="Permanent link">&para;</a></h2>
 <p><strong>Define → Prototype → Measure → Compare → Improve → Retest → Pilot review.</strong></p>
 <p>Identify the sample and drawing revision, test configuration and conditions. Record deviations and necessary redesign or repeat tests before deciding whether to advance. Production also requires an agreed controlled configuration, inspection and manufacturing plan.</p>
