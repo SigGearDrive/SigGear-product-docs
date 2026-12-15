@@ -34,11 +34,14 @@ These real equipment photographs support discussion of test plans and fixtures. 
 
 [Original inspection photo gallery](../company/manufacturing-and-quality-evidence.md)
 
-## Released Measured Evidence
+## What the Measured Evidence Can Help You Decide
 
-- **[CPM-80-25 dynamometer test points](../engineering-resources/cpm80-25/performance-test-data.md)** — published observations at 24 V, 36 V and 48 V. Stall points are not continuous ratings.
-- **[SG-6010HB temperature-rise record](../engineering-resources/sg6010hb/thermal-test-record.md)** — records time from 30°C to 100°C under defined torque conditions. The source does not fully identify the sensor channel; no winding temperature limit or continuous torque is implied.
-- **[Real inspection and measurement resources](../company/manufacturing-and-quality-evidence.md)** — equipment evidence, not test approval for an untested custom joint.
+| Public reference | Observed result | What to verify on your prototype |
+| --- | --- | --- |
+| [CPM-80-25 dynamometer data](../engineering-resources/cpm80-25/performance-test-data.md) | At approximately 24 V and 28.4°C ambient, one recorded point was **29.385 N·m at 58.241 rpm**. This is a measured point, not a continuous-duty rating. | Check the actual load and speed together throughout the motion cycle. Verify electrical limits on the intended controller before treating a bench point as achievable in the assembly. |
+| [SG-6010HB temperature-rise record](../engineering-resources/sg6010hb/thermal-test-record.md) | At **110 rpm**, the recorded channel went from 30°C to 100°C in **42 s at 10 N·m**. The source does not identify where temperature was measured. | Specify the sensor position, mounting and cooling; repeat the intended load and rest cycle. The recorded time is not an allowable run time or a winding-temperature limit. |
+
+**Example review decision, not a customer case:** If a prototype reaches the required torque and speed but exceeds its agreed temperature limit during repeated cycles, keep the sample revision and load profile fixed, change one agreed factor such as the mounting heat path, and repeat the same test. Compare the two records before deciding whether to proceed to pilot. A catalogue peak rating or a single short test is not a substitute for that decision.
 
 ## From Test Result to a Production Decision
 
