@@ -23,15 +23,15 @@ description: "Turn a custom robot joint prototype into a manufacturing-ready con
 **Photographic evidence:** [View SigGear's original machining, gear-processing, metrology and environmental test photos](../company/manufacturing-and-quality-evidence.md). The photos verify workshop resources but do not represent joint-specific production runs.
 
 ## Inspect Actual Manufacturing Resources
-
-The photographs below show **SigGear's existing equipment**. They are not customer product cases or photographs of a particular robot joint production line.
+These photographs illustrate SigGear's production, assembly and metrology resources. The pictured small transmission assembly is not identified as a robot joint. Photos are not evidence of a custom joint's production qualification.
 
 <div class="siggear-company-evidence-grid">
-<figure><a href="/SigGear-product-docs/assets/images/evidence/manufacturing/siggear-cnc-machining-workshop.jpg" title="Original CNC workshop photograph"><img src="/SigGear-product-docs/assets/images/evidence/manufacturing/siggear-cnc-machining-workshop.jpg" alt="Real SigGear CNC machining workshop" loading="lazy"></a><figcaption><strong>Precision CNC machining</strong> · Actual workshop photograph</figcaption></figure>
-<figure><a href="/SigGear-product-docs/assets/images/evidence/inspection/siggear-cmm-inspection-equipment.jpg" title="Original inspection equipment photograph"><img src="/SigGear-product-docs/assets/images/evidence/inspection/siggear-cmm-inspection-equipment.jpg" alt="Real SigGear coordinate measuring machine" loading="lazy"></a><figcaption><strong>Measurement and inspection</strong> · Actual equipment photograph</figcaption></figure>
+<figure class="siggear-company-evidence-card"><a href="/SigGear-product-docs/assets/images/evidence/siggear-2026-photo-library/siggear-precision-machining-operation.webp" title="View original component machining photo"><img src="/SigGear-product-docs/assets/images/evidence/siggear-2026-photo-library/siggear-precision-machining-operation.webp" alt="Metal workpiece being machined with coolant and workholding" width="1600" height="900" loading="lazy" decoding="async"></a><figcaption><strong>Component machining</strong><span>Actual machining process</span></figcaption></figure>
+<figure class="siggear-company-evidence-card"><a href="/SigGear-product-docs/assets/images/evidence/siggear-2026-photo-library/siggear-precision-transmission-assembly-detail.webp" title="View original transmission assembly photo"><img src="/SigGear-product-docs/assets/images/evidence/siggear-2026-photo-library/siggear-precision-transmission-assembly-detail.webp" alt="Technician fastening a small multi-gear transmission" width="1600" height="900" loading="lazy" decoding="async"></a><figcaption><strong>Transmission assembly</strong><span>Assembly operation · not a named robot joint</span></figcaption></figure>
+<figure class="siggear-company-evidence-card"><a href="/SigGear-product-docs/assets/images/evidence/siggear-2026-photo-library/siggear-zeiss-optical-coordinate-inspection.webp" title="View original precision measurement photo"><img src="/SigGear-product-docs/assets/images/evidence/siggear-2026-photo-library/siggear-zeiss-optical-coordinate-inspection.webp" alt="ZEISS O-INSPECT optical coordinate measuring equipment" width="1200" height="1600" loading="lazy" decoding="async"></a><figcaption><strong>Precision measurement</strong><span>Inspection resource, not a model result</span></figcaption></figure>
 </div>
 
-[Gear processing and equipment](../company/manufacturing-equipment-inspection-capability.md) · [Source-backed company facts](../company/source-backed-manufacturing-facts.md) · [Testing evidence](../engineering-center/testing-and-validation-evidence.md). Assembly capability is described in company sources; these photographs do not show an assembly station.
+[Original factory gallery](../company/manufacturing-and-quality-evidence.md) · [Gear processing](../company/manufacturing-equipment-inspection-capability.md) · [Measured test evidence](../engineering-center/testing-and-validation-evidence.md)
 
 ## Engineering Handoff Toward Production
 
