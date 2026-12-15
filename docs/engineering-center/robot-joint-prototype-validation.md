@@ -23,6 +23,17 @@ description: "Define custom robot joint prototype tests for torque, speed, therm
 
 These are possible **test-plan topics**, not claims that every test has already been completed for every SigGear model. An undefined sensor or short stall point cannot establish continuous thermal limits or life.
 
+## Physical Inspection and Test Resources
+
+Original equipment photos below show two SigGear resources. **An equipment photograph is not a passed test report for a robot joint**; only configuration-specific measured data can support that conclusion.
+
+<div class="siggear-company-evidence-grid">
+  <figure class="siggear-company-evidence-card"><a href="/SigGear-product-docs/assets/images/evidence/inspection/siggear-cmm-inspection-equipment.jpg" title="View original CMM equipment photo"><img src="/SigGear-product-docs/assets/images/evidence/inspection/siggear-cmm-inspection-equipment.jpg" alt="SigGear coordinate measuring machine for dimensional inspection, shown as equipment evidence" width="600" height="900" loading="lazy" decoding="async"></a><figcaption><strong>Precision dimensional inspection</strong><span>Inspect the controlled sample drawing and measurements</span></figcaption></figure>
+  <figure class="siggear-company-evidence-card"><a href="/SigGear-product-docs/assets/images/evidence/inspection/siggear-universal-testing-machine.jpg" title="View original universal testing equipment photo"><img src="/SigGear-product-docs/assets/images/evidence/inspection/siggear-universal-testing-machine.jpg" alt="Original SigGear universal mechanical testing machine photographed in the testing facility" width="800" height="1067" loading="lazy" decoding="async"></a><figcaption><strong>Mechanical testing resources</strong><span>Set loads, fixtures and acceptance criteria per project</span></figcaption></figure>
+</div>
+
+[**Original factory and inspection photo evidence**](../company/manufacturing-and-quality-evidence.md)
+
 ## Released Measured Evidence
 
 - **[CPM-80-25 dynamometer test points](../engineering-resources/cpm80-25/performance-test-data.md)** — published observations at 24 V, 36 V and 48 V. Stall points are not continuous ratings.

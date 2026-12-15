@@ -43,6 +43,8 @@ A robot joint is a **complete operating system**, not just a reducer. The review
 
 Deliverables, responsibilities and acceptance criteria depend on the project agreement. A rotating sample or a short peak-torque measurement does not establish continuous-duty performance or readiness for volume production.
 
+**Original facility and test resources:** [See actual machining, gear-processing, CMM and environmental test photographs](../company/manufacturing-and-quality-evidence.md). These are real company-level evidence, not examples of a confidential customer joint.
+
 ## Evidence Without Revealing Confidential Customer Projects
 
 | Published evidence | What a customer can inspect |

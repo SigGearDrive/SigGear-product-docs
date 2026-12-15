@@ -65,6 +65,17 @@ Apply the following decision rules rather than requesting every listed URL autom
 The existing joint-file hub https://siggeardrive.github.io/SigGear-product-docs/engineering-resources/robot-joint-actuators/quick-downloads/ was previously submitted for indexing and should be monitored, **not automatically resubmitted**. Supporting navigation/metadata changes do not justify repeated requests for every existing page.
 
 
+## Visual engineering evidence refresh — 2026-12-15
+
+This documentation update places existing, previously published owner-supplied workshop and inspection photos directly into the company engineering capability and robot-joint prototype validation pages. It does **not** publish newly submitted equipment photographs, change the approved public robot joint model/CAD inventory, or create new public landing pages.
+
+| Inspection order | URL | Action |
+| --- | --- | --- |
+| Follow up | https://siggeardrive.github.io/SigGear-product-docs/company/engineering-development-capability/ | Existing core capability page: check current Google canonical, index state and latest crawl. Request recrawl **only if** the photo-led update is not yet reflected and there is no earlier request pending. |
+| Follow up | https://siggeardrive.github.io/SigGear-product-docs/engineering-center/robot-joint-prototype-validation/ | Existing robot joint validation page with new verified equipment photos. Inspect before recrawl. |
+
+Do not submit image URLs as separate priority indexing requests, assume an image has been indexed, resubmit the sitemap merely because HTML gained photographs, or imply tests have passed based on equipment photos. A separate curated 2026-12-15 photo batch is staged locally for release checks; no unuploaded image URL may be used in public page markup.
+
 ## Historical robot joint and industry reference — 2026-12-14
 
 Continue from the existing seven joint reference models, twelve industry groups and 34 application pages. The twelve industries are groups within the application directory, not twelve additional standalone landing pages.
