@@ -59,7 +59,15 @@ Public reference products show **part of SigGear's engineering capability**, not
 
 ## Start With a Non-Confidential Summary
 
-Email the intended motion, project stage and main technical problem. Share available geometry, motor, working cycle and production intention where known. [Arrange confidentiality](confidential-engineering.md) before exchanging protected customer files.
+A rough sketch or a few sentences is enough to start. In your first email, tell us:
+
+- **What needs to move:** the motion, the load, and how often the joint runs. Estimates are fine.
+- **What must fit:** available space and any motor, mounting interface or supply voltage you need to keep.
+- **What you need next:** a feasibility check, a testable prototype or a path to pilot production.
+
+**What the first review can clarify:** a candidate joint layout, the missing information that could change it, and what the first prototype should prove. For example, if you have a motor and a sketch but no load data, the review can identify which load and duty-cycle estimates are needed before choosing a Gearhead and sizing the joint.
+
+[Arrange confidentiality](confidential-engineering.md) before sending protected drawings or CAD files.
 
 **Luffy Wang · International Sales / Sales Engineer** — [luffy@siggear.com](mailto:luffy@siggear.com)
 
