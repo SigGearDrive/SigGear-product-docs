@@ -20,6 +20,8 @@ description: "Turn a custom robot joint prototype into a manufacturing-ready con
 | What measurements are needed? | Critical dimensions, applicable inspection methods, functional tests and acceptance criteria |
 | Can the design move into repeat batches? | Sample results, pilot quantity, process planning, change control, packaging and delivery |
 
+**Photographic evidence:** [View SigGear's original machining, gear-processing, metrology and environmental test photos](../company/manufacturing-and-quality-evidence.md). The photos verify workshop resources but do not represent joint-specific production runs.
+
 ## Inspect Actual Manufacturing Resources
 
 The photographs below show **SigGear's existing equipment**. They are not customer product cases or photographs of a particular robot joint production line.

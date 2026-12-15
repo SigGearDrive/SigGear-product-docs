@@ -12,6 +12,19 @@ Customer designs are often confidential. Public reference products represent par
 [**Discuss a Development Project**](mailto:luffy@siggear.com?subject=SigGear%20Custom%20Development%20Review){ .md-button .md-button--primary }
 [Confidential Engineering & NDA](../custom-engineering/confidential-engineering.md){ .md-button }
 
+## See the Real Manufacturing and Inspection Resources
+
+These photographs show **SigGear's actual machining and inspection resources**, not confidential customer projects or proof of a specific joint's performance.
+
+<div class="siggear-company-evidence-grid">
+  <figure class="siggear-company-evidence-card"><a href="/SigGear-product-docs/assets/images/evidence/manufacturing/siggear-cnc-machining-workshop.jpg" title="Open original CNC machining photograph"><img src="/SigGear-product-docs/assets/images/evidence/manufacturing/siggear-cnc-machining-workshop.jpg" alt="Original SigGear CNC machining workshop with machines and operator" width="2048" height="1366" loading="lazy" decoding="async"></a><figcaption><strong>Precision CNC machining</strong><span>Production resources for machined transmission components</span></figcaption></figure>
+  <figure class="siggear-company-evidence-card"><a href="/SigGear-product-docs/assets/images/evidence/manufacturing/siggear-gear-hobbing-workshop.jpg" title="Open original gear processing photograph"><img src="/SigGear-product-docs/assets/images/evidence/manufacturing/siggear-gear-hobbing-workshop.jpg" alt="Original SigGear gear-processing machinery photographed inside the production workshop" width="2048" height="1366" loading="lazy" decoding="async"></a><figcaption><strong>Gear-processing equipment</strong><span>Original workshop evidence</span></figcaption></figure>
+  <figure class="siggear-company-evidence-card"><a href="/SigGear-product-docs/assets/images/evidence/inspection/siggear-cmm-inspection-equipment.jpg" title="Open original CMM photograph"><img src="/SigGear-product-docs/assets/images/evidence/inspection/siggear-cmm-inspection-equipment.jpg" alt="Original SigGear coordinate measuring machine and inspection probe" width="600" height="900" loading="lazy" decoding="async"></a><figcaption><strong>Dimensional inspection</strong><span>Company metrology resource</span></figcaption></figure>
+  <figure class="siggear-company-evidence-card"><a href="/SigGear-product-docs/assets/images/evidence/inspection/siggear-thermal-shock-chamber.jpg" title="Open original thermal shock chamber photograph"><img src="/SigGear-product-docs/assets/images/evidence/inspection/siggear-thermal-shock-chamber.jpg" alt="Original ESPEC thermal shock chamber photographed at SigGear" width="600" height="900" loading="lazy" decoding="async"></a><figcaption><strong>Environmental test equipment</strong><span>Available test scope is agreed per project</span></figcaption></figure>
+</div>
+
+[**More original equipment and inspection photographs**](manufacturing-and-quality-evidence.md){ .md-button }
+
 ## Evidence You Can Review
 
 Each resource answers a different supplier-evaluation question. Open the linked material to examine its method, configuration, source and applicable conditions.
