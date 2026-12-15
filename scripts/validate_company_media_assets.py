@@ -8,6 +8,7 @@ from __future__ import annotations
 
 import hashlib
 import json
+import re
 from pathlib import Path
 
 from PIL import Image, ImageChops, UnidentifiedImageError
@@ -15,7 +16,6 @@ from PIL import Image, ImageChops, UnidentifiedImageError
 ROOT = Path(__file__).resolve().parents[1]
 DOCS = ROOT / "docs"
 MANIFEST = ROOT / "data/qa/owner-supplied-company-media-2026-11-20.json"
-MANUFACTURING = DOCS / "company/manufacturing-and-quality-evidence.md"
 
 
 def fail(message: str) -> None:
@@ -61,34 +61,92 @@ def main() -> None:
         if ImageChops.difference(expected.convert("RGB"), output.convert("RGB")).getbbox():
             fail("White logo is not the faithful alpha-composite of the owner's original")
 
-    html = MANUFACTURING.read_text(encoding="utf-8")
-    if html.count('class="siggear-company-evidence-card"') != 8:
-        fail("Evidence page must contain eight original equipment photo cards")
-    for row in photos:
-        if row["path"].removeprefix("docs/") not in html:
-            fail(f"Manufacturing evidence page does not use approved source: {row['path']}")
+    # The original November source archive remains protected above. This release
+    # has its own exact inventory and gallery expectations; test both sets.
+    released_root = DOCS / "assets/images/evidence/siggear-2026-photo-library"
+    release_files = {
+        "siggear-assembly-workstation-wide.webp": "bfe9fee011343f42a47b1f6700ab335e5fa0ad1d",
+        "siggear-brushless-motor-test-equipment.webp": "13892dca192e02d94156efbe0b31a0f05e553da1",
+        "siggear-dimensional-inspection-laboratory.webp": "1066a487b65aac18449219830dccb7c0d0873e28",
+        "siggear-eddy-current-dynamometer-fixture.webp": "3ba2b67bded9715d9bac8b4a904d2eb73cdc0f19",
+        "siggear-high-low-temperature-test-chamber.webp": "7becb0e9eb4340cc906c8854a859b4a44a7e0d12",
+        "siggear-manufacturing-facility-exterior.webp": "55ff08f461d8bc7747834beaed205bb6dd4492d3",
+        "siggear-precision-cnc-machining-workshop.webp": "2df5d58f3becd3ebe2d7cad5d442518c946be216",
+        "siggear-precision-machining-operation.webp": "9cf2fdf0dec415235c88b0894d2ec037e64811f7",
+        "siggear-precision-transmission-assembly-detail.webp": "9dd8a13f78a949a9db24c222c6817e26fb88131d",
+        "siggear-transmission-backlash-test-fixture.webp": "f6de56914e897cd9db0f1b2e33eb1bef1246f8b6",
+        "siggear-zeiss-optical-coordinate-inspection.webp": "643c158b1e9b818856d9e00ab5b88263a9c1821d",
+    }
+    if {path.name for path in released_root.glob("*.webp")} != set(release_files):
+        fail("December release must have exactly the eleven approved WebPs")
+    for name, blob_sha in release_files.items():
+        path = released_root / name
+        raw = path.read_bytes()
+        header = f"blob {len(raw)}".encode("ascii") + bytes(1)
+        if hashlib.sha1(header + raw).hexdigest() != blob_sha:
+            fail(f"December release photo differs from its approved source: {name}")
+        try:
+            with Image.open(path) as im:
+                if im.format != "WEBP":
+                    fail(f"December release photo is not WebP: {name}")
+                im.load()
+        except (OSError, ValueError, UnidentifiedImageError) as exc:
+            fail(f"December release photo could not be decoded: {name}: {exc}")
 
-    # Verify the Testing & Validation page uses four labelled, original images.
-    # The former 600 x 360 WebP montage was visually corrupt despite decoding.
-    obsolete = DOCS / "assets/images/evidence/testing/siggear-testing-inspection-equipment-real.webp"
-    if obsolete.exists():
+    galleries = {
+        "company/manufacturing-and-quality-evidence.md": (
+            "assets/images/evidence/siggear-2026-photo-library/siggear-manufacturing-facility-exterior.webp",
+            "assets/images/evidence/siggear-2026-photo-library/siggear-precision-cnc-machining-workshop.webp",
+            "assets/images/evidence/manufacturing/siggear-gear-hobbing-workshop.jpg",
+            "assets/images/evidence/siggear-2026-photo-library/siggear-precision-machining-operation.webp",
+            "assets/images/evidence/siggear-2026-photo-library/siggear-assembly-workstation-wide.webp",
+            "assets/images/evidence/siggear-2026-photo-library/siggear-dimensional-inspection-laboratory.webp",
+            "assets/images/evidence/siggear-2026-photo-library/siggear-zeiss-optical-coordinate-inspection.webp",
+            "assets/images/evidence/inspection/siggear-universal-testing-machine.jpg",
+            "assets/images/evidence/inspection/siggear-thermal-shock-chamber.jpg",
+            "assets/images/evidence/inspection/siggear-salt-spray-test-chamber.jpg",
+        ),
+        "engineering-center/testing-and-validation-evidence.md": (
+            "assets/images/evidence/inspection/siggear-cmm-inspection-equipment.jpg",
+            "assets/images/evidence/inspection/siggear-universal-testing-machine.jpg",
+            "assets/images/evidence/inspection/siggear-thermal-shock-chamber.jpg",
+            "assets/images/evidence/inspection/siggear-salt-spray-test-chamber.jpg",
+            "assets/images/evidence/siggear-2026-photo-library/siggear-high-low-temperature-test-chamber.webp",
+        ),
+        "company/engineering-development-capability.md": (
+            "assets/images/evidence/siggear-2026-photo-library/siggear-precision-machining-operation.webp",
+            "assets/images/evidence/manufacturing/siggear-gear-hobbing-workshop.jpg",
+            "assets/images/evidence/siggear-2026-photo-library/siggear-dimensional-inspection-laboratory.webp",
+            "assets/images/evidence/inspection/siggear-thermal-shock-chamber.jpg",
+        ),
+        "custom-engineering/robot-joint-dfm-oem-manufacturing.md": (
+            "assets/images/evidence/siggear-2026-photo-library/siggear-precision-machining-operation.webp",
+            "assets/images/evidence/siggear-2026-photo-library/siggear-precision-transmission-assembly-detail.webp",
+            "assets/images/evidence/siggear-2026-photo-library/siggear-zeiss-optical-coordinate-inspection.webp",
+        ),
+        "engineering-center/robot-joint-prototype-validation.md": (
+            "assets/images/evidence/siggear-2026-photo-library/siggear-transmission-backlash-test-fixture.webp",
+            "assets/images/evidence/siggear-2026-photo-library/siggear-eddy-current-dynamometer-fixture.webp",
+            "assets/images/evidence/siggear-2026-photo-library/siggear-brushless-motor-test-equipment.webp",
+        ),
+    }
+    retired = "assets/images/evidence/testing/siggear-testing-inspection-equipment-real.webp"
+    if (DOCS / retired).exists():
         fail("Visually corrupt testing/inspection montage was restored")
-    testing_page = (DOCS / "engineering-center/testing-and-validation-evidence.md").read_text(encoding="utf-8")
-    if "siggear-testing-inspection-equipment-real.webp" in testing_page:
-        fail("Testing & Validation page still cites the visually corrupt montage")
-    if testing_page.count('class="siggear-company-evidence-card"') != 4:
-        fail("Testing & Validation page must show four separately captioned real equipment photos")
-    testing_equipment = (
-        "siggear-cmm-inspection-equipment.jpg",
-        "siggear-universal-testing-machine.jpg",
-        "siggear-thermal-shock-chamber.jpg",
-        "siggear-salt-spray-test-chamber.jpg",
-    )
-    for filename in testing_equipment:
-        expected_url = "/SigGear-product-docs/assets/images/evidence/inspection/" + filename
-        if testing_page.count('src="' + expected_url + '"') != 1:
-            fail("Testing evidence must reference the verified source exactly once: " + filename)
-    print("PASS: Testing & Validation four authentic equipment images; distorted montage retired")
+    for page, sources in galleries.items():
+        html = (DOCS / page).read_text(encoding="utf-8")
+        if retired in html:
+            fail(f"Evidence page still cites the visually corrupt montage: {page}")
+        cards = re.findall(r'<figure class="siggear-company-evidence-card">(.*?)</figure>', html, re.S)
+        if html.count('class="siggear-company-evidence-card"') != len(sources) or len(cards) != len(sources):
+            fail(f"Unexpected number of separately captioned evidence cards: {page}")
+        for card, expected_source in zip(cards, sources):
+            url = "/SigGear-product-docs/" + expected_source
+            if (card.count(f'<img src="{url}"') != 1 or
+                    card.count(f'<a href="{url}"') != 1 or
+                    "<figcaption>" not in card or not (DOCS / expected_source).is_file()):
+                fail(f"Missing or mismatched evidence source or caption: {page}: {expected_source}")
+    print("PASS: December release: 11 exact, decodable WebPs across five captioned galleries")
 
     product = (DOCS / "products/robot-joint-actuators/sg8021.md").read_text(encoding="utf-8")
     if "product renderings" not in product or "not physical product photographs" not in product:
@@ -114,7 +172,6 @@ def main() -> None:
             fail(f"External catalog logo metadata still refers to a missing source: {filename}")
 
     print("PASS: 13/13 media sources decoded and matched original SHA-256")
-    print("PASS: 8 authentic workshop/inspection images placed on the evidence page")
     print("PASS: official white-background SigGear logo faithfully matches transparency source")
     print("PASS: 3 owner-confirmed SG-8021 product renders, correctly labelled not photographs")
 

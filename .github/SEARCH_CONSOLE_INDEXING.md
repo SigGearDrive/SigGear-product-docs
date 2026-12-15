@@ -76,6 +76,20 @@ This documentation update places existing, previously published owner-supplied w
 
 Do not submit image URLs as separate priority indexing requests, assume an image has been indexed, resubmit the sitemap merely because HTML gained photographs, or imply tests have passed based on equipment photos. A separate curated 2026-12-15 photo batch is staged locally for release checks; no unuploaded image URL may be used in public page markup.
 
+## Planned real-photo evidence publishing — 2026-12-15
+
+**DRAFT: asset files missing until explicitly uploaded. Do not merge or claim live indexed images until all 11 WebP assets are present.**
+
+The changes refresh existing canonical URLs, not new landing pages. When released, check the existing Search Console inspection and recrawl requests for:
+
+- https://siggeardrive.github.io/SigGear-product-docs/company/manufacturing-and-quality-evidence/
+- https://siggeardrive.github.io/SigGear-product-docs/company/engineering-development-capability/
+- https://siggeardrive.github.io/SigGear-product-docs/custom-engineering/robot-joint-dfm-oem-manufacturing/
+- https://siggeardrive.github.io/SigGear-product-docs/engineering-center/robot-joint-prototype-validation/
+- https://siggeardrive.github.io/SigGear-product-docs/engineering-center/testing-and-validation-evidence/
+
+Do not resubmit the existing sitemap for photos, claim images indexed, or make repeat requests on already-pending URLs.
+
 ## Historical robot joint and industry reference — 2026-12-14
 
 Continue from the existing seven joint reference models, twelve industry groups and 34 application pages. The twelve industries are groups within the application directory, not twelve additional standalone landing pages.

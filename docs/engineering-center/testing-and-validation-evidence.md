@@ -32,6 +32,12 @@ The four images below are **individual, unaltered, owner-supplied equipment phot
 
 These four photos do not establish that any particular gearbox passed a durability, temperature, corrosion or dimensional test. For measured product results, use the released test records below.
 
+**Additional environmental equipment:** SigGear's high-low temperature chamber is pictured below. This shows available equipment only, not a certification, test report or passed product qualification.
+
+<div class="siggear-company-evidence-grid">
+<figure class="siggear-company-evidence-card"><a href="/SigGear-product-docs/assets/images/evidence/siggear-2026-photo-library/siggear-high-low-temperature-test-chamber.webp" title="View original high–low temperature chamber photo"><img src="/SigGear-product-docs/assets/images/evidence/siggear-2026-photo-library/siggear-high-low-temperature-test-chamber.webp" alt="High-low temperature test chamber in the SigGear facility" width="1200" height="1600" loading="lazy" decoding="async"></a><figcaption><strong>High–low temperature chamber</strong><span>Project-specific test method and acceptance criteria</span></figcaption></figure>
+</div>
+
 ## Documented Testing and Inspection Scope
 
 SigGear company equipment material documents testing and inspection resources including:
