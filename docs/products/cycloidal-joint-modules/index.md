@@ -5,7 +5,7 @@ description: Compare CPM-78-39, CPM-80-25 and CPM-100-25 by size, ratio, rated t
 
 # Cycloidal Robot Joint Modules
 
-**Need a custom cycloidal solution?** [Joint engineering from concept](../../custom-engineering/custom-robot-joint-rd-manufacturing.md) · [Prototype testing](../../engineering-center/robot-joint-prototype-validation.md) · [OEM manufacturing review](../../custom-engineering/robot-joint-dfm-oem-manufacturing.md).
+**These three published modules are reference platforms, not the limit of SigGear's custom design or manufacturing scope.** [Custom joint R&D](../../custom-engineering/custom-robot-joint-rd-manufacturing.md) · [Real factory and inspection evidence](../../company/manufacturing-and-quality-evidence.md) · [Prototype testing](../../engineering-center/robot-joint-prototype-validation.md) · [OEM manufacturing](../../custom-engineering/robot-joint-dfm-oem-manufacturing.md).
 
 <div class="siggear-joint-downloads" markdown="1">
 

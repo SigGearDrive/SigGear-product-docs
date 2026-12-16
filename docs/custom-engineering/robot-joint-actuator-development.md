@@ -7,11 +7,10 @@ description: Develop custom robot joint actuators from a concept, drawing or pro
 
 SigGear develops custom robot joint actuators around your mechanism, operating cycle and production plan. The engineering review covers the transmission, motor, feedback, driver and mechanical interfaces, followed by agreed prototype, validation and manufacturing stages. A complete specification is not required for the first discussion.
 
-[**7 Joint Reference Datasheets & Available CAD**](../engineering-resources/robot-joint-actuators/quick-downloads.md){ .md-button .md-button--primary }
-[**Motor Datasheets**](../engineering-resources/motors/index.md){ .md-button }
-[**12 Planetary Gearhead PDF / 2D / STEP**](../engineering-resources/planetary-gearboxes/public-cad-release-v1.md){ .md-button }
+[**Discuss Your Custom Joint Project**](mailto:luffy@siggear.com?subject=Custom%20Robot%20Joint%20Engineering%20Review){ .md-button .md-button--primary }
+[**Review Real Engineering & Factory Evidence**](../company/engineering-development-capability.md){ .md-button }
 
-[**Discuss Your Joint Project**](mailto:luffy@siggear.com?subject=Robot%20Joint%20and%20Compact%20Actuator%20Engineering%20Review){ .md-button }
+**Public technical reference files:** [7 joint datasheets & available CAD](../engineering-resources/robot-joint-actuators/quick-downloads.md) · [Motor datasheets](../engineering-resources/motors/index.md) · [12 planetary Gearhead PDF / 2D / STEP](../engineering-resources/planetary-gearboxes/public-cad-release-v1.md). These are reference configurations; confidential custom work is not shown.
 
 <span id="we-have-a-robot-mechanism-step-model-can-siggear-review-a-custom-joint"></span>
 <span id="start-from-the-joint-requirement-not-from-an-existing-actuator-model"></span>

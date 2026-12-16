@@ -1,6 +1,6 @@
 ---
 title: Robot Joint Actuator and Gearbox Selection Guide | Torque and Sizing
-description: Compare six SigGear planetary and cycloidal joint modules, then download real model-specific PDF datasheets, available 2D drawings and exact STEP variants. Review torque, speed, duty and control before design-in.
+description: Compare SigGear planetary and cycloidal robot joint reference configurations, access approved PDF datasheets and available 2D/STEP files, and review torque, duty, mechanical interfaces and controls before design-in.
 ---
 
 # Robot Joint Actuator and Gearbox Selection Guide
@@ -25,6 +25,8 @@ description: Compare six SigGear planetary and cycloidal joint modules, then dow
 | [**CPM-100-25**](../products/cycloidal-joint-modules/cpm100-25.md) · Cycloidal<br>Ø100 · 25:1<br>25 / 75 N·m · 60 rpm | [**PDF**](../assets/downloads/joint-actuators/CPM-100-25_Public_Reference_Datasheet_Rev0.1.pdf) | [**SG2556D · 48 mm only**](../assets/downloads/joint-actuators/CPM-100-25D_2D_Dual_Encoder_Driver_48mm.pdf) | [**Standard · 29.5 mm**](../assets/downloads/joint-actuators/CPM-100-25_Original_Full_Assembly_No_Driver_20261118.step) · [**Dual encoder + driver · 48 mm**](../assets/downloads/joint-actuators/CPM-100-25D_Dual_Encoder_Driver_Original_Full_Assembly_20261118.step) |
 
 </div>
+
+**Additional reference:** [SG-6010HB](../products/robot-joint-actuators/sg6010hb.md) has a public reference PDF only; no 2D or STEP is approved for public release. This makes seven published joint references across the selection and download resources.
 
 **Document boundary:** Joint Datasheets are **Public Reference Rev0.1**; released 2D files are engineering references, not controlled production drawings. **SG-8021 STEP is driver-equipped**, CPM-80-25 driver/no-driver models have different thicknesses, and the 48 mm CPM-100-25D drawing must **not** be assigned to the standard 29.5 mm CPM-100-25. CPM-78-39 2D model correspondence is pending. For production, confirm exact configuration, encoder, control, load and drawing revision.
 
