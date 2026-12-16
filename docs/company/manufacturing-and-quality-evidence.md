@@ -42,18 +42,12 @@ Confirm gear geometry, accuracy requirements, material, heat treatment and proce
 
 ## Standard Product Assembly and Production Stills
 
-[**All 12 original standard-product assembly video stills**](standard-product-assembly-video-stills.md){ .md-button .md-button--primary }
+Original SigGear standard-product videos show production handling, assembly workstations, precision parts and in-process batches. For a concise, model-labelled gallery with source context, see:
 
-These stills are extracted from original SigGear standard-product videos. They document physical assembly operations, in-process parts and batches at the production workstations—not a named confidential OEM project or a quantified output commitment.
+[**View all 12 original assembly video stills**](standard-product-assembly-video-stills.md){ .md-button .md-button--primary }
 
-<div class="siggear-company-evidence-grid">
-  <figure class="siggear-company-evidence-card"><a href="/SigGear-product-docs/assets/images/evidence/assembly-video-stills-2026-12-16/siggear-standard-motor-assembly-workstation.webp" title="View original assembly workstation video still"><img src="/SigGear-product-docs/assets/images/evidence/assembly-video-stills-2026-12-16/siggear-standard-motor-assembly-workstation.webp" alt="Hands carrying out an assembly operation on a black cylindrical standard-product component at a factory workstation" width="956" height="1700" loading="lazy" decoding="async"></a><figcaption><strong>Assembly workstation</strong><span>Source video 8.1 · 3.00 s</span></figcaption></figure>
-  <figure class="siggear-company-evidence-card"><a href="/SigGear-product-docs/assets/images/evidence/assembly-video-stills-2026-12-16/siggear-electronic-subassemblies-in-production-tray.webp" title="View original electronic subassemblies video still"><img src="/SigGear-product-docs/assets/images/evidence/assembly-video-stills-2026-12-16/siggear-electronic-subassemblies-in-production-tray.webp" alt="Circular electromechanical modules with visible circuit boards arranged in a blue production tray" width="956" height="1700" loading="lazy" decoding="async"></a><figcaption><strong>Electronic subassemblies</strong><span>Source video 8.4 · 1.51 s</span></figcaption></figure>
-  <figure class="siggear-company-evidence-card"><a href="/SigGear-product-docs/assets/images/evidence/assembly-video-stills-2026-12-16/siggear-circular-precision-components-batch.webp" title="View original in-process components video still"><img src="/SigGear-product-docs/assets/images/evidence/assembly-video-stills-2026-12-16/siggear-circular-precision-components-batch.webp" alt="Circular precision mechanical components laid out in a group near a blue parts tray" width="956" height="1700" loading="lazy" decoding="async"></a><figcaption><strong>In-process components</strong><span>Source video 8.5 · 3.36 s</span></figcaption></figure>
-  <figure class="siggear-company-evidence-card"><a href="/SigGear-product-docs/assets/images/evidence/assembly-video-stills-2026-12-16/siggear-standard-actuator-assemblies-production-batch.webp" title="View original standard-product batches video still"><img src="/SigGear-product-docs/assets/images/evidence/assembly-video-stills-2026-12-16/siggear-standard-actuator-assemblies-production-batch.webp" alt="Multiple trays of black metal actuator or motor-related subassemblies in a production area" width="956" height="1700" loading="lazy" decoding="async"></a><figcaption><strong>Standard-product batches</strong><span>Source video 8.6 · 16.91 s</span></figcaption></figure>
-</div>
+The visuals demonstrate observable processes, not customer-specific designs, inspected production yield or guaranteed annual capacity.
 
-Assembly configuration, station instructions, inspection records and shipment quantities remain product- or project-specific. Visible batch staging does not establish annual capacity or production yield.
 ## Quality Inspection
 
 Define critical dimensions, functional checks, test conditions and acceptance criteria. Company measurement resources support this work; product-specific inspection and test records establish the results.

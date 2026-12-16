@@ -35,16 +35,9 @@ These photographs illustrate SigGear's production, assembly and metrology resour
 
 ## Public Robot Joint Assembly Video Stills
 
-[Browse the 12 original robot-joint and production assembly video stills](../company/standard-product-assembly-video-stills.md).
+See the [12 original assembly video stills](../company/standard-product-assembly-video-stills.md) showing SG-8021 gear assembly, CPM-100-25 module components, SG-6010HB motor-side components and general standard-product production. They are evidence of observed assembly operations, not qualification or performance data for a custom OEM design.
 
-Original standard-product footage provides a direct view of joint-related subassemblies and production handling. The frames do not show confidential custom engineering designs or establish performance, production yield, or model qualification.
-
-<div class="siggear-company-evidence-grid">
-  <figure class="siggear-company-evidence-card"><a href="/SigGear-product-docs/assets/images/evidence/assembly-video-stills-2026-12-16/siggear-sg8021-planetary-joint-gear-assembly-process.webp" title="View original sg-8021 gear assembly video still"><img src="/SigGear-product-docs/assets/images/evidence/assembly-video-stills-2026-12-16/siggear-sg8021-planetary-joint-gear-assembly-process.webp" alt="Gloved operator assembling three visible gears inside a circular wound stator in SG-8021 video footage" width="956" height="1700" loading="lazy" decoding="async"></a><figcaption><strong>SG-8021 gear assembly</strong><span>Original video frame · SG-8021 assembly</span></figcaption></figure>
-  <figure class="siggear-company-evidence-card"><a href="/SigGear-product-docs/assets/images/evidence/assembly-video-stills-2026-12-16/siggear-cpm10025-cycloidal-joint-modules-batch.webp" title="View original cpm-100-25 assembly staging video still"><img src="/SigGear-product-docs/assets/images/evidence/assembly-video-stills-2026-12-16/siggear-cpm10025-cycloidal-joint-modules-batch.webp" alt="Metal circular CPM-100-25 module parts in protective foam trays" width="956" height="1700" loading="lazy" decoding="async"></a><figcaption><strong>CPM-100-25 assembly staging</strong><span>Original video frame · CPM-100-25 parts</span></figcaption></figure>
-</div>
-
-[SG-8021 physical assembly reference](../products/robot-joint-actuators/sg8021.md) · [CPM-100-25 physical assembly reference](../products/cycloidal-joint-modules/cpm100-25.md) · [More standard-product production stills](../company/manufacturing-and-quality-evidence.md#standard-product-assembly-and-production-stills)
+[SG-8021 product reference](../products/robot-joint-actuators/sg8021.md) · [CPM-100-25 product reference](../products/cycloidal-joint-modules/cpm100-25.md)
 
 ## Engineering Handoff Toward Production
 
