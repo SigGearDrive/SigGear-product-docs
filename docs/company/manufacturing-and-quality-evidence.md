@@ -42,6 +42,8 @@ Confirm gear geometry, accuracy requirements, material, heat treatment and proce
 
 ## Standard Product Assembly and Production Stills
 
+[**All 12 original standard-product assembly video stills**](standard-product-assembly-video-stills.md){ .md-button .md-button--primary }
+
 These stills are extracted from original SigGear standard-product videos. They document physical assembly operations, in-process parts and batches at the production workstations—not a named confidential OEM project or a quantified output commitment.
 
 <div class="siggear-company-evidence-grid">

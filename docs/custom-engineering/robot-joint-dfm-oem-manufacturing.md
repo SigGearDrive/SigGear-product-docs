@@ -35,6 +35,8 @@ These photographs illustrate SigGear's production, assembly and metrology resour
 
 ## Public Robot Joint Assembly Video Stills
 
+[Browse the 12 original robot-joint and production assembly video stills](../company/standard-product-assembly-video-stills.md).
+
 Original standard-product footage provides a direct view of joint-related subassemblies and production handling. The frames do not show confidential custom engineering designs or establish performance, production yield, or model qualification.
 
 <div class="siggear-company-evidence-grid">

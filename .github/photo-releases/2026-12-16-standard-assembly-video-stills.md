@@ -1,6 +1,6 @@
 # SigGear standard-product assembly video still release — December 16, 2026
 
-**STATUS: DRAFT — DO NOT MERGE** until all 12 original WebP assets are uploaded into this branch, and deployment / image reference checks pass.
+**STATUS: ALL 12 ASSETS UPLOADED — IN FINAL QA.** The original WebP files are present in the feature branch. Merge only after document validation and image audit both pass for the latest commit.
 
 The 10 source videos were declared approved for public release by their owner. The selected frame archive and a timestamp-by-timestamp manifest were generated and visually inspected on December 16, 2026.
 
