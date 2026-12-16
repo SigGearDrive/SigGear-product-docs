@@ -40,9 +40,13 @@ Review component geometry, material and drawing requirements to define the machi
 
 Confirm gear geometry, accuracy requirements, material, heat treatment and process route against the applicable drawing or inspection record.
 
-## Assembly
+## Standard Product Assembly and Production Stills
 
-Agree on the exact configuration, interfaces and assembly requirements. Assembly is documented in company sources; the photographs above do not show dedicated assembly workstations.
+Original SigGear standard-product videos show production handling, assembly workstations, precision parts and in-process batches. For a concise, model-labelled gallery with source context, see:
+
+[**View all 12 original assembly video stills**](standard-product-assembly-video-stills.md){ .md-button .md-button--primary }
+
+The visuals demonstrate observable processes, not customer-specific designs, inspected production yield or guaranteed annual capacity.
 
 ## Quality Inspection
 

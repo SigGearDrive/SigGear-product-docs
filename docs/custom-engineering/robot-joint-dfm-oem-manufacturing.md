@@ -33,6 +33,12 @@ These photographs illustrate SigGear's production, assembly and metrology resour
 
 [Original factory gallery](../company/manufacturing-and-quality-evidence.md) · [Gear processing](../company/manufacturing-equipment-inspection-capability.md) · [Measured test evidence](../engineering-center/testing-and-validation-evidence.md)
 
+## Public Robot Joint Assembly Video Stills
+
+See the [12 original assembly video stills](../company/standard-product-assembly-video-stills.md) showing SG-8021 gear assembly, CPM-100-25 module components, SG-6010HB motor-side components and general standard-product production. They are evidence of observed assembly operations, not qualification or performance data for a custom OEM design.
+
+[SG-8021 product reference](../products/robot-joint-actuators/sg8021.md) · [CPM-100-25 product reference](../products/cycloidal-joint-modules/cpm100-25.md)
+
 ## Engineering Handoff Toward Production
 
 1. **Requirements and design review:** Identify interfaces, operational targets, process feasibility and technical risks.
