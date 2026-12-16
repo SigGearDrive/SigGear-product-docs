@@ -7,7 +7,7 @@ description: Compare SG-6010C, SG-6010D, SG-6010HB and SG-8021. Four reference d
 
 **4 reference models · 4 datasheets · 3 models with released original STEP.**
 
-**Need a custom joint rather than a catalog match?** [Joint R&D from idea to prototype](../../custom-engineering/custom-robot-joint-rd-manufacturing.md) · [Test validation](../../engineering-center/robot-joint-prototype-validation.md) · [Design for manufacturing](../../custom-engineering/robot-joint-dfm-oem-manufacturing.md).
+**These four published models are reference platforms, not the limit of SigGear's custom engineering.** [Joint R&D from an idea](../../custom-engineering/custom-robot-joint-rd-manufacturing.md) · [Real factory and inspection evidence](../../company/manufacturing-and-quality-evidence.md) · [Prototype testing](../../engineering-center/robot-joint-prototype-validation.md) · [OEM manufacturing](../../custom-engineering/robot-joint-dfm-oem-manufacturing.md).
 
 <div class="siggear-joint-downloads" markdown="1">
 
