@@ -28,6 +28,6 @@ description: "Find candidate SigGear 10P–20P miniature gearheads for automatic
 
 [Motor PDFs](../engineering-resources/motors/index.md) · [Gearhead CAD](../engineering-resources/planetary-gearboxes/public-cad-release-v1.md) · [Motor + Gearhead](../custom-engineering/motor-gearbox-integration.md) · [Selector](../selection-guides/planetary-gearhead-quick-selector.md?app=smart_toilet_bidet#preliminary-ratio-stage-finder) · [Contact](mailto:luffy@siggear.com?subject=SigGear%20Engineering%20Inquiry)
 
-**Related:** [Small appliance lid/valve drives](consumer-appliance-home-device-gear-motors.md)
+**Related:** [Small appliance lid/valve drives](index.md#smart-home)
 
 [Detailed application-aware selector](../selection-guides/miniature-planetary-gearbox-selection-guide.md?app=smart_toilet_bidet#preliminary-ratio-stage-finder)

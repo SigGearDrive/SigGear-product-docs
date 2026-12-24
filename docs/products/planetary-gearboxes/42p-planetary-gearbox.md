@@ -85,6 +85,6 @@ Check application load direction, duty, motor operating point and selected stage
 
 [Back to the 8–42 mm product catalogue](8-42mm-planetary-gear-reducer.md)
 
-**Potential OEM applications** *(suitability requires engineering review)*: [Packaging and conveyor mechanisms](../../applications/packaging-labeling-conveyor-gear-motors.md) · [Wearable exoskeleton joint components](../../applications/exoskeleton-joint-actuators.md) · [Furniture adjustment drives](../../applications/furniture-seating-adjustable-mechanism-gear-motors.md) · [Humanoid robot joint mechanisms](../../applications/humanoid-robot-joint-actuators.md) · [All applications](../../applications/index.md).
+**Potential OEM applications** *(suitability requires engineering review)*: [Packaging and conveyor mechanisms](../../applications/packaging-labeling-conveyor-gear-motors.md) · [Wearable exoskeleton joint components](../../applications/exoskeleton-joint-actuators.md) · [Furniture adjustment drives](../../applications/index.md#smart-home) · [Humanoid robot joint mechanisms](../../applications/humanoid-robot-joint-actuators.md) · [All applications](../../applications/index.md).
 
 **Motor + Gearhead Assembly:** [Motor matching and custom integration](../../custom-engineering/motor-gearbox-integration.md).

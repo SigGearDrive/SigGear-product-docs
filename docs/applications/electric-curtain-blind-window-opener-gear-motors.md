@@ -27,6 +27,6 @@ description: "Compare SigGear 16P, 20P and 22P planetary gearheads for motorized
 
 [Motor PDFs](../engineering-resources/motors/index.md) · [Gearhead CAD](../engineering-resources/planetary-gearboxes/public-cad-release-v1.md) · [Motor + Gearhead](../custom-engineering/motor-gearbox-integration.md) · [Selector](../selection-guides/planetary-gearhead-quick-selector.md?app=electric_curtain_blind#preliminary-ratio-stage-finder) · [Contact](mailto:luffy@siggear.com?subject=SigGear%20Engineering%20Inquiry)
 
-**Related:** [Small appliance lids](consumer-appliance-home-device-gear-motors.md)
+**Related:** [Small appliance lids](index.md#smart-home)
 
 [Detailed application-aware selector](../selection-guides/miniature-planetary-gearbox-selection-guide.md?app=electric_curtain_blind#preliminary-ratio-stage-finder)

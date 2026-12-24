@@ -86,6 +86,6 @@ The published drawing shows a 16 mm body, an 11.6 mm output-shaft extension and 
 
 [Back to the 8–42 mm product catalogue](8-42mm-planetary-gear-reducer.md)
 
-**Potential OEM applications** *(suitability requires engineering review)*: [Motorized curtains](../../applications/electric-curtain-blind-window-opener-gear-motors.md) · [HVAC vent dampers](../../applications/hvac-smart-vent-damper-gear-motors.md) · [Smart appliance lid motions](../../applications/consumer-appliance-home-device-gear-motors.md) · [Smart hardware](../../applications/smart-hardware-gear-motors.md) · [All applications](../../applications/index.md).
+**Potential OEM applications** *(suitability requires engineering review)*: [Motorized curtains](../../applications/electric-curtain-blind-window-opener-gear-motors.md) · [HVAC vent dampers](../../applications/index.md#smart-home) · [Smart appliance lid motions](../../applications/index.md#smart-home) · [Smart hardware](../../applications/index.md#smart-home) · [All applications](../../applications/index.md).
 
 **Motor + Gearhead Assembly:** [Motor matching and custom integration](../../custom-engineering/motor-gearbox-integration.md).

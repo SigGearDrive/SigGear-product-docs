@@ -86,6 +86,6 @@ The published drawing shows a 20 mm body, a 12 mm output-shaft extension and sta
 
 [Back to the 8–42 mm product catalogue](8-42mm-planetary-gear-reducer.md)
 
-**Potential OEM applications** *(suitability requires engineering review)*: [Coffee dosing](../../applications/food-beverage-coffee-equipment-gear-motors.md) · [Compact automation axes](../../applications/industrial-automation-servo-planetary-gearboxes.md) · [Electric screwdriver drives](../../applications/powered-screwdriver-planetary-gearbox.md) · [Adjustable furniture mechanisms](../../applications/furniture-seating-adjustable-mechanism-gear-motors.md) · [All applications](../../applications/index.md).
+**Potential OEM applications** *(suitability requires engineering review)*: [Coffee dosing](../../applications/index.md#other-industries) · [Compact automation axes](../../applications/industrial-automation-servo-planetary-gearboxes.md) · [Electric screwdriver drives](../../applications/powered-screwdriver-planetary-gearbox.md) · [Adjustable furniture mechanisms](../../applications/index.md#smart-home) · [All applications](../../applications/index.md).
 
 **Motor + Gearhead Assembly:** [Motor matching and custom integration](../../custom-engineering/motor-gearbox-integration.md).
