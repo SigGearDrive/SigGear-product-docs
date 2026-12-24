@@ -13,7 +13,7 @@ def visible_length(source):
     return len(re.sub(r'mailto:luffy@siggear\.com\?subject=[^)\s"]+',
                       'mailto:luffy@siggear.com', source))
 
-assert len(PAGES)==34, f"Expected 34 distinct application pages, found {len(PAGES)}"
+assert len(PAGES)==26, f"Expected 26 consolidated application pages, found {len(PAGES)}"
 HUB_APPLICATION_PAGES={"powered-wheelchair-hub-motor-drive.md","robotic-lawn-mower-wheel-drive.md"}
 DETAILED_APPLICATION_PAGES={"robot-gripper-gear-motors.md"}
 
@@ -111,8 +111,6 @@ focused_intent = {
     "smart-toilet-bidet-planetary-gear-motors.md": ("toilet lid", "bidet nozzle", "moisture barrier"),
     "smart-pet-feeder-litter-box-planetary-gearheads.md": ("feeder auger", "litter-box drum", "pellets bridge"),
     "access-control-smart-lock-security-gear-motors.md": ("door lock", "bolt or cam", "emergency-egress"),
-    "consumer-appliance-home-device-gear-motors.md": ("appliance lids", "rotary valves", "cleaning"),
-    "smart-hardware-gear-motors.md": ("cabinet latch", "IoT rotary", "standby current"),
 }
 for name, terms in focused_intent.items():
     body = (APP / name).read_text(encoding="utf-8").lower()
@@ -123,7 +121,6 @@ for name, terms in focused_intent.items():
 # Check that engineering search intent stays specific rather than generic.
 round3_intent = {
     "powered-screwdriver-planetary-gearbox.md": ("screw run-down", "momentary rating", "bit-holder"),
-    "hvac-smart-vent-damper-gear-motors.md": ("seal contact", "breakaway torque", "fire/smoke"),
     "industrial-automation-servo-planetary-gearboxes.md": ("indexing fixture", "reversal backlash", "control loop"),
     "packaging-labeling-conveyor-gear-motors.md": ("label-feeder roller", "line pull", "bearing support"),
     "precision-instruments-optical-mechanisms.md": ("filter wheel", "optical stage", "lost motion"),
@@ -138,7 +135,7 @@ for name, terms in round3_intent.items():
 
 # A visitor should see the exact model PDF/2D/STEP grid BEFORE prose and
 # before any generic resource hubs.  On mobile the links become three-button cards.
-firstscreen_file_pages = ["semiconductor-electronics-inspection-equipment-gear-motors.md","office-automation-business-equipment-gear-motors.md","pump-valve-fluid-control-gear-motors.md","agriculture-outdoor-equipment-gear-motors.md","automotive-vehicle-small-motion-gear-motors.md","energy-battery-charging-equipment-actuators.md","food-beverage-coffee-equipment-gear-motors.md","vending-dispensing-kiosk-gear-motors.md"]
+firstscreen_file_pages = ["semiconductor-electronics-inspection-equipment-gear-motors.md","office-automation-business-equipment-gear-motors.md","pump-valve-fluid-control-gear-motors.md","agriculture-outdoor-equipment-gear-motors.md","automotive-vehicle-small-motion-gear-motors.md",]
 for name in firstscreen_file_pages:
     source = (APP / name).read_text(encoding="utf-8")
     before_files = source.split("## Direct Downloads", 1)[0]
@@ -165,7 +162,7 @@ for name in firstscreen_file_pages:
 
 # Additional high-value micro gearhead application pages use the proven file-first
 # layout, while retaining every original model/PDF/2D/STEP URL.
-round5_files = {"electric-curtain-blind-window-opener-gear-motors.md":3,"smart-toilet-bidet-planetary-gear-motors.md":4,"smart-pet-feeder-litter-box-planetary-gearheads.md":4,"access-control-smart-lock-security-gear-motors.md":3,"consumer-appliance-home-device-gear-motors.md":3,"smart-hardware-gear-motors.md":3,"powered-screwdriver-planetary-gearbox.md":3,"micro-robotics-gear-motors.md":3,"furniture-seating-adjustable-mechanism-gear-motors.md":3}
+round5_files = {"electric-curtain-blind-window-opener-gear-motors.md":3,"smart-toilet-bidet-planetary-gear-motors.md":4,"smart-pet-feeder-litter-box-planetary-gearheads.md":4,"access-control-smart-lock-security-gear-motors.md":3,"powered-screwdriver-planetary-gearbox.md":3,"micro-robotics-gear-motors.md":3,}
 for name, count in round5_files.items():
     src = (APP / name).read_text(encoding="utf-8")
     assert src.count("## Direct Downloads") == 1, name
@@ -194,14 +191,12 @@ for name, count in round5_files.items():
 round6_gear = {
     "agv-amr-wheel-drive-gearboxes.md": 3,
     "electric-pruning-shears-planetary-gearbox.md": 4,
-    "hvac-smart-vent-damper-gear-motors.md": 3,
     "industrial-automation-servo-planetary-gearboxes.md": 3,
     "laboratory-automation-diagnostic-equipment-gear-motors.md": 3,
     "medical-device-micro-gear-motors.md": 3,
     "optical-imaging-camera-module-gear-motors.md": 3,
     "packaging-labeling-conveyor-gear-motors.md": 3,
     "precision-instruments-optical-mechanisms.md": 3,
-    "stage-lighting-display-signage-gear-motors.md": 3,
 }
 round6_joint = {
     "exoskeleton-joint-actuators.md": (2, 1),
@@ -211,7 +206,7 @@ round6_joint = {
 }
 all_firstscreen = set(firstscreen_file_pages) | set(round5_files) | set(round6_gear) | set(round6_joint) | set(DETAILED_APPLICATION_PAGES) | HUB_APPLICATION_PAGES
 assert all_firstscreen == {p.name for p in PAGES}, (
-    "Not every one of the 34 application pages is file-first",
+    "Not every one of the 26 application pages is file-first",
     sorted({p.name for p in PAGES} - all_firstscreen),
 )
 for name, count in round6_gear.items():
@@ -265,12 +260,12 @@ for name, (modules, drawings) in round6_joint.items():
     assert html.count("_Full_Assembly.step") >= 3, name
     assert "application-quick-downloads.css?v=20261119-firstscreen" in html, name
 
-# Directory UX: exactly 34 unique application destinations with accessible, visible
+# Directory UX: exactly 26 unique application destinations with accessible, visible
 # navigation cards, plus first-screen engineering PDF/STEP download hubs.
 directory_source=(APP/"index.md").read_text(encoding="utf-8")
 source_slugs=re.findall(r"\]\(([a-z0-9-]+)\.md\)", directory_source)
 expected_slugs={p.stem for p in PAGES}
-assert len(source_slugs)==34 and set(source_slugs)==expected_slugs, (
+assert len(source_slugs)==26 and set(source_slugs)==expected_slugs, (
     "Application directory lost or duplicated a page",len(source_slugs),
     sorted(expected_slugs-set(source_slugs)))
 assert directory_source.index("Planetary Gearbox PDF / 2D / STEP") < directory_source.index(
@@ -285,8 +280,8 @@ start=html.index('class="siggear-app-directory"')
 end=html.index("</div>",start)
 directory_html=html[start:end]
 anchors=re.findall(r'href="([^"]+)"',directory_html)
-app_anchors=[x for x in anchors if x.endswith("/") and not x.startswith("http")]
-assert len(app_anchors)==34, ("Rendered directory did not expose 34 app links", len(app_anchors))
+app_anchors=[x for x in anchors if x.endswith("/") and not x.startswith("http") and x.rstrip("/").split("/")[-1] in expected_slugs]
+assert len(app_anchors)==26, ("Rendered directory did not expose 26 app links", len(app_anchors))
 assert {a.split("/")[-2] for a in app_anchors}==expected_slugs
 assert directory_html.count("<ul>")==12, "Expected twelve industry categories"
 expected_industries = ["Embodied Robotics","Powered Exoskeletons","Industrial Automation","Specialized Industries","Medical Devices","Mobility & Transportation","Power Tools","Lawn & Garden Robotics","Low-Altitude Aviation & Aerial Systems","Smart Home","Smart Agriculture","Other Industries"]
@@ -298,4 +293,4 @@ assert "engineering-resources/planetary-gearboxes/public-cad-release-v1/" in htm
 assert "engineering-resources/motors/" in html
 assert "engineering-resources/robot-joint-actuators/quick-downloads/" in html
 
-print("PASS 32 original engineering application pages and 2 hub-drive application pages with 12 ordered industries")
+print("PASS 24 engineering application pages and 2 hub-drive application pages with 12 ordered industries")
