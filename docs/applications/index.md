@@ -84,6 +84,8 @@ Optical-motion references can support gimbal and aerial-system feasibility revie
 
 ## Smart Home
 
+**Engineering scope:** Appliance lids and rotary valves require hinge or breakaway torque and current-limited end stops; adjustable furniture requires screw lead, stroke, power-off holding and obstacle protection; HVAC dampers require seal breakaway, fail-state and separate fire/smoke compliance checks; cabinet and connected-device latches require low-battery release, peak current and noise review. These are mechanism-level engineering inputs, not end-product qualifications.
+
 - [Motorized curtains & roller blinds](electric-curtain-blind-window-opener-gear-motors.md)
 - [Smart toilet lid & bidet nozzle](smart-toilet-bidet-planetary-gear-motors.md)
 - [Pet feeder & litter-box drives](smart-pet-feeder-litter-box-planetary-gearheads.md)
@@ -98,6 +100,8 @@ Optical-motion references can support gimbal and aerial-system feasibility revie
 - [Seed metering & outdoor equipment](agriculture-outdoor-equipment-gear-motors.md)
 
 ## Other Industries
+
+**Engineering scope:** Coffee dosing and grinder adjusters need jam-torque and incremental-travel checks; vending spirals and kiosk ejectors need blocked-product recovery and cycle-life testing; charging flaps and battery latches require load-safe and emergency release; stage lighting and signage require inertia, heat, cable-routing and overhead-load safety review. Each application needs its own OEM-level validation.
 
 - [Coffee auger & grinder adjustment](food-beverage-coffee-equipment-gear-motors.md)
 - [Vending spiral & kiosk ejector](vending-dispensing-kiosk-gear-motors.md)

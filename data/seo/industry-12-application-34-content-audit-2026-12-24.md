@@ -69,3 +69,21 @@ Scope: GitHub engineering documentation under `docs/applications/`. Preserve the
 3. Check bookmarks/inbound links and all repository references, including `mkdocs.yml`, application directory, approved datasheets and scripts.
 4. For each approved deletion, move its unique mechanism note and file references into a suitable retained page, update internal links, introduce a tested redirect, and then delete its original Markdown source from the same PR.
 5. Run repository validation and public deploy checks. Do not delete 12 sector headings or alter the historical company-experience positioning.
+
+
+## Round 2 — eight Smart Home / Other Industries mechanism notes migrated to sector overview
+
+The 2026-12-24 directory refresh added concise engineering scope notes under **Smart Home** and **Other Industries**, preserving distinct application requirements without generating more thin SEO landing pages. Original 8 reference URLs and approved model PDF/2D/STEP links remain published pending confirmed URL Inspection and approved redirect planning.
+
+| Existing reference page | Sector destination carrying the unique mechanism requirement | Source-specific checks preserved in the sector overview | Additional internal backlink review before eventual retirement |
+| --- | --- | --- | --- |
+| `applications/consumer-appliance-home-device-gear-motors/` | `applications/#smart-home` (section) | Lid hinge or rotary-valve breakaway torque, current-limited end stops | Smart toilet, smart pet, curtain and 16P reference pages |
+| `applications/furniture-seating-adjustable-mechanism-gear-motors/` | `applications/#smart-home` | Screw lead, stroke, holding and obstacle protection | 20P and 42P product references |
+| `applications/hvac-smart-vent-damper-gear-motors/` | `applications/#smart-home` | Seal torque, fail-state, separate fire/smoke compliance | 16P and 22P references, SEO architecture maps |
+| `applications/smart-hardware-gear-motors/` | `applications/#smart-home` | Battery release, peak current and sound limits | Smart lock and 16P references |
+| `applications/food-beverage-coffee-equipment-gear-motors/` | `applications/#other-industries` | Jam torque and incremental adjustment | 20P and 22P references |
+| `applications/vending-dispensing-kiosk-gear-motors/` | `applications/#other-industries` | Blocked-product recovery and cycle life | 32P reference |
+| `applications/energy-battery-charging-equipment-actuators/` | `applications/#other-industries` | Safe load release and emergency release | 24P reference |
+| `applications/stage-lighting-display-signage-gear-motors/` | `applications/#other-industries` | Inertia, thermal/cable loads and overhead-load safety | 24P reference |
+
+**Not yet a deletion release.** Before retiring any of the eight old URLs, confirm its Google indexed status and request history, validate its non-Google referral/lead value, update all backlinks and MkDocs navigation, and introduce a tested redirect to a relevant retained URL. Keep the twelve industry headings, safeguard the engineering downloads, and update the repository's current 34-application validator in the same reviewed deletion PR. Do not remove an entire sector without providing an equivalent substantive landing context.
