@@ -14,6 +14,21 @@ def visible_length(source):
                       'mailto:luffy@siggear.com', source))
 
 assert len(PAGES)==34, f"Expected 34 distinct application pages, found {len(PAGES)}"
+# Retain 34 publicly reachable URLs; feature 26 distinct applications
+# in the twelve-sector directory. The unfeatured eight remain available
+# from existing model/internal links while GSC index status is reviewed.
+DEEMPHASIZED_SLUGS = {
+    "consumer-appliance-home-device-gear-motors",
+    "furniture-seating-adjustable-mechanism-gear-motors",
+    "hvac-smart-vent-damper-gear-motors",
+    "smart-hardware-gear-motors",
+    "food-beverage-coffee-equipment-gear-motors",
+    "vending-dispensing-kiosk-gear-motors",
+    "energy-battery-charging-equipment-actuators",
+    "stage-lighting-display-signage-gear-motors",
+}
+assert len(DEEMPHASIZED_SLUGS)==8
+
 HUB_APPLICATION_PAGES={"powered-wheelchair-hub-motor-drive.md","robotic-lawn-mower-wheel-drive.md"}
 DETAILED_APPLICATION_PAGES={"robot-gripper-gear-motors.md"}
 
@@ -89,7 +104,8 @@ for page in PAGES:
 index=(APP/"index.md").read_text(encoding="utf-8")
 assert visible_length(index)<6500, "Application index too long"
 for page in PAGES:
-    assert page.name in index, f"Application index does not link {page.name}"
+    if page.stem not in DEEMPHASIZED_SLUGS:
+        assert page.name in index, f"Featured application index does not link {page.name}"
 for name, token in (
  ("electric-pruning-shears-planetary-gearbox.md","electric_pruning_shears"),
  ("electric-curtain-blind-window-opener-gear-motors.md","electric_curtain_blind"),
@@ -265,12 +281,12 @@ for name, (modules, drawings) in round6_joint.items():
     assert html.count("_Full_Assembly.step") >= 3, name
     assert "application-quick-downloads.css?v=20261119-firstscreen" in html, name
 
-# Directory UX: exactly 34 unique application destinations with accessible, visible
+# Directory UX: exactly 26 featured application destinations with accessible, visible
 # navigation cards, plus first-screen engineering PDF/STEP download hubs.
 directory_source=(APP/"index.md").read_text(encoding="utf-8")
 source_slugs=re.findall(r"\]\(([a-z0-9-]+)\.md\)", directory_source)
-expected_slugs={p.stem for p in PAGES}
-assert len(source_slugs)==34 and set(source_slugs)==expected_slugs, (
+expected_slugs={p.stem for p in PAGES} - DEEMPHASIZED_SLUGS
+assert len(source_slugs)==26 and set(source_slugs)==expected_slugs, (
     "Application directory lost or duplicated a page",len(source_slugs),
     sorted(expected_slugs-set(source_slugs)))
 assert directory_source.index("Planetary Gearbox PDF / 2D / STEP") < directory_source.index(
@@ -285,8 +301,8 @@ start=html.index('class="siggear-app-directory"')
 end=html.index("</div>",start)
 directory_html=html[start:end]
 anchors=re.findall(r'href="([^"]+)"',directory_html)
-app_anchors=[x for x in anchors if x.endswith("/") and not x.startswith("http")]
-assert len(app_anchors)==34, ("Rendered directory did not expose 34 app links", len(app_anchors))
+app_anchors=[x for x in anchors if x.endswith("/") and not x.startswith("http") and x.rstrip("/").split("/")[-1] in expected_slugs]
+assert len(app_anchors)==26, ("Rendered directory did not expose 26 featured app links", len(app_anchors))
 assert {a.split("/")[-2] for a in app_anchors}==expected_slugs
 assert directory_html.count("<ul>")==12, "Expected twelve industry categories"
 expected_industries = ["Embodied Robotics","Powered Exoskeletons","Industrial Automation","Specialized Industries","Medical Devices","Mobility & Transportation","Power Tools","Lawn & Garden Robotics","Low-Altitude Aviation & Aerial Systems","Smart Home","Smart Agriculture","Other Industries"]
@@ -298,4 +314,4 @@ assert "engineering-resources/planetary-gearboxes/public-cad-release-v1/" in htm
 assert "engineering-resources/motors/" in html
 assert "engineering-resources/robot-joint-actuators/quick-downloads/" in html
 
-print("PASS 32 original engineering application pages and 2 hub-drive application pages with 12 ordered industries")
+print("PASS 34 published application pages; 26 featured directory links across 12 ordered sectors")

@@ -7,6 +7,18 @@ use_directory_urls: true
 
 docs_dir: docs
 
+# Retain these eight searchable URLs while excluding their overlap from
+# primary nav. Every source file remains published and self-canonical.
+not_in_nav: |
+  /applications/consumer-appliance-home-device-gear-motors.md
+  /applications/furniture-seating-adjustable-mechanism-gear-motors.md
+  /applications/hvac-smart-vent-damper-gear-motors.md
+  /applications/smart-hardware-gear-motors.md
+  /applications/food-beverage-coffee-equipment-gear-motors.md
+  /applications/vending-dispensing-kiosk-gear-motors.md
+  /applications/energy-battery-charging-equipment-actuators.md
+  /applications/stage-lighting-display-signage-gear-motors.md
+
 copyright: >
   Copyright &copy; Guangdong SigGear Drive Intelligent Technology Co., Ltd. -
   <a href="#__consent">Change cookie settings</a>
@@ -208,18 +220,10 @@ nav:
           - Smart Toilets & Bidets: applications/smart-toilet-bidet-planetary-gear-motors.md
           - Pet Feeders & Litter Boxes: applications/smart-pet-feeder-litter-box-planetary-gearheads.md
           - Smart Locks & Latches: applications/access-control-smart-lock-security-gear-motors.md
-          - Home Appliances: applications/consumer-appliance-home-device-gear-motors.md
-          - Furniture & Seating: applications/furniture-seating-adjustable-mechanism-gear-motors.md
-          - HVAC Dampers & Vents: applications/hvac-smart-vent-damper-gear-motors.md
-          - Smart Hardware: applications/smart-hardware-gear-motors.md
       - "Smart Agriculture":
           - Agriculture & Outdoor Equipment: applications/agriculture-outdoor-equipment-gear-motors.md
       - "Other Industries":
-          - Coffee & Food Equipment: applications/food-beverage-coffee-equipment-gear-motors.md
-          - Vending & Dispensing: applications/vending-dispensing-kiosk-gear-motors.md
-          - Charging & Battery Equipment: applications/energy-battery-charging-equipment-actuators.md
-          - Lighting & Signage: applications/stage-lighting-display-signage-gear-motors.md
-      - Planetary Application Reference: applications/planetary-gearbox-application-families.md
+          - Gearhead Application Families: applications/planetary-gearbox-application-families.md
   - Datasheets & CAD Downloads:
       - Planetary Gearheads · PDF / 2D / STEP: engineering-resources/planetary-gearboxes/public-cad-release-v1.md
       - DC / BLDC Motor Datasheets: engineering-resources/motors/index.md

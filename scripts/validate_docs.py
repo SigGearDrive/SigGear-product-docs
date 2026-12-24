@@ -77,7 +77,28 @@ def validate_navigation(files: list[Path]) -> list[str]:
         if not (DOCS / nav_path).exists():
             errors.append(f"mkdocs.yml: navigation target does not exist: {nav_path}")
 
-    missing_from_nav = sorted(doc_paths - nav_paths)
+    not_in_nav = {item for item in re.findall(
+        r"(?m)^  /([a-z0-9_./-]+\.md)$", text
+    )}
+    expected_unfeatured = {
+        "applications/consumer-appliance-home-device-gear-motors.md",
+        "applications/furniture-seating-adjustable-mechanism-gear-motors.md",
+        "applications/hvac-smart-vent-damper-gear-motors.md",
+        "applications/smart-hardware-gear-motors.md",
+        "applications/food-beverage-coffee-equipment-gear-motors.md",
+        "applications/vending-dispensing-kiosk-gear-motors.md",
+        "applications/energy-battery-charging-equipment-actuators.md",
+        "applications/stage-lighting-display-signage-gear-motors.md",
+    }
+    if not_in_nav != expected_unfeatured:
+        errors.append("mkdocs.yml: unexpected not_in_nav entries or missing approved legacy application pages")
+    for source in sorted(not_in_nav):
+        if source not in doc_paths:
+            errors.append(f"mkdocs.yml: not_in_nav source is missing: {source}")
+        if source in nav_paths:
+            errors.append(f"mkdocs.yml: not_in_nav page remains visible in nav: {source}")
+
+    missing_from_nav = sorted(doc_paths - nav_paths - not_in_nav)
     for doc_path in missing_from_nav:
         errors.append(f"mkdocs.yml: documentation page is missing from navigation: {doc_path}")
     return errors

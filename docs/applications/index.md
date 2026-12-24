@@ -1,11 +1,11 @@
 ---
 title: "Industries We Serve | Precision Transmission Engineering | SigGear"
-description: "Explore 12 industries served by SigGear through precision transmission engineering, prototype development and OEM manufacturing, with 34 application references and available engineering downloads."
+description: "Explore 12 industries served by SigGear through precision transmission engineering, prototype development and OEM manufacturing, with 26 featured application references and available engineering downloads."
 ---
 
 # Industries We Serve
 
-Since 2008, SigGear has accumulated engineering, design and manufacturing experience across **12 industries**. The 34 linked application pages are engineering reference scenarios, not a claim that every mechanism shown is a verified customer installation or qualified production product.
+Since 2008, SigGear has accumulated engineering, design and manufacturing experience across **12 industries**. The 26 featured application pages are engineering reference scenarios, not a claim that every mechanism shown is a verified customer installation or qualified production product.
 
 [**Discuss a Custom OEM Project**](mailto:luffy@siggear.com?subject=SigGear%20Custom%20Industry%20Project){ .md-button .md-button--primary }
 [**Planetary Gearbox PDF / 2D / STEP**](../engineering-resources/planetary-gearboxes/public-cad-release-v1.md){ .md-button }
@@ -90,10 +90,6 @@ Optical-motion references can support gimbal and aerial-system feasibility revie
 - [Smart toilet lid & bidet nozzle](smart-toilet-bidet-planetary-gear-motors.md)
 - [Pet feeder & litter-box drives](smart-pet-feeder-litter-box-planetary-gearheads.md)
 - [Smart door lock & latch](access-control-smart-lock-security-gear-motors.md)
-- [Appliance lid & rotary valves](consumer-appliance-home-device-gear-motors.md)
-- [Adjustable furniture & seating](furniture-seating-adjustable-mechanism-gear-motors.md)
-- [HVAC damper & smart vents](hvac-smart-vent-damper-gear-motors.md)
-- [Cabinet latches & smart hardware](smart-hardware-gear-motors.md)
 
 ## Smart Agriculture
 
@@ -103,10 +99,7 @@ Optical-motion references can support gimbal and aerial-system feasibility revie
 
 **Engineering scope:** Coffee dosing and grinder adjusters need jam-torque and incremental-travel checks; vending spirals and kiosk ejectors need blocked-product recovery and cycle-life testing; charging flaps and battery latches require load-safe and emergency release; stage lighting and signage require inertia, heat, cable-routing and overhead-load safety review. Each application needs its own OEM-level validation.
 
-- [Coffee auger & grinder adjustment](food-beverage-coffee-equipment-gear-motors.md)
-- [Vending spiral & kiosk ejector](vending-dispensing-kiosk-gear-motors.md)
-- [Charging port & battery latches](energy-battery-charging-equipment-actuators.md)
-- [Stage lighting & signage](stage-lighting-display-signage-gear-motors.md)
+- [Explore other custom transmission applications](../custom-engineering/custom-transmission-manufacturing.md)
 
 </div>
 
