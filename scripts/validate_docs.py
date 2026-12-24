@@ -78,7 +78,7 @@ def validate_navigation(files: list[Path]) -> list[str]:
             errors.append(f"mkdocs.yml: navigation target does not exist: {nav_path}")
 
     not_in_nav = {item for item in re.findall(
-        r"(?m)^  /([a-z0-9_./-]+\.md)\\s*$", text
+        r"(?m)^  /([a-z0-9_./-]+\.md)$", text
     )}
     expected_unfeatured = {
         "applications/consumer-appliance-home-device-gear-motors.md",
