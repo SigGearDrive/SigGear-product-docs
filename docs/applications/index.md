@@ -5,14 +5,14 @@ description: "Explore 12 industries served by SigGear through precision transmis
 
 # Industries We Serve
 
-Since 2008, SigGear has accumulated engineering, design, production and manufacturing experience across these twelve industries. Browse application-specific reference files and custom engineering routes.
+Since 2008, SigGear has accumulated engineering, design and manufacturing experience across **12 industries**. The 34 linked application pages are engineering reference scenarios, not a claim that every mechanism shown is a verified customer installation or qualified production product.
 
-[**Planetary Gearbox PDF / 2D / STEP**](../engineering-resources/planetary-gearboxes/public-cad-release-v1.md){ .md-button .md-button--primary }
-[**Motor Datasheets**](../engineering-resources/motors/index.md){ .md-button }
-[**Joint Module Files**](../engineering-resources/robot-joint-actuators/quick-downloads.md){ .md-button }
-[**Custom OEM Manufacturing**](../custom-engineering/custom-transmission-manufacturing.md){ .md-button }
+[**Discuss a Custom OEM Project**](mailto:luffy@siggear.com?subject=SigGear%20Custom%20Industry%20Project){ .md-button .md-button--primary }
+[**Gearhead PDF / 2D / STEP**](../engineering-resources/planetary-gearboxes/public-cad-release-v1.md){ .md-button }
 
-**Choose an industry and mechanism for available model downloads.**
+**Engineering references:** [Robot joint datasheets & available CAD](../engineering-resources/robot-joint-actuators/quick-downloads.md) · [Motor datasheets](../engineering-resources/motors/index.md) · [Real manufacturing & inspection photos](../company/manufacturing-and-quality-evidence.md).
+
+**Choose one of the 12 industries below, then review applicable mechanisms and files.**
 
 <div class="siggear-app-directory" markdown="1">
 
