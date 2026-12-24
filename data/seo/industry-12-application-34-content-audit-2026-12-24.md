@@ -87,3 +87,16 @@ The 2026-12-24 directory refresh added concise engineering scope notes under **S
 | `applications/stage-lighting-display-signage-gear-motors/` | `applications/#other-industries` | Inertia, thermal/cable loads and overhead-load safety | 24P reference |
 
 **Not yet a deletion release.** Before retiring any of the eight old URLs, confirm its Google indexed status and request history, validate its non-Google referral/lead value, update all backlinks and MkDocs navigation, and introduce a tested redirect to a relevant retained URL. Keep the twelve industry headings, safeguard the engineering downloads, and update the repository's current 34-application validator in the same reviewed deletion PR. Do not remove an entire sector without providing an equivalent substantive landing context.
+
+
+## Draft retirement proposal — eight application references (NOT DEPLOYED)
+
+As of 2026-12-24, 8 proposed legacy article URLs are staged for retirement in a separate, **unmerged draft PR**, reducing 34 to 26 active reference articles but preserving all 12 original sector groups and approved CAD/download files. Application-specific mechanism requirements have already been carried into the Smart Home and Other Industries text in the sector hub.
+
+Proposed old canonical URL paths: `/applications/consumer-appliance-home-device-gear-motors/`, `/applications/furniture-seating-adjustable-mechanism-gear-motors/`, `/applications/hvac-smart-vent-damper-gear-motors/`, `/applications/smart-hardware-gear-motors/`, `/applications/food-beverage-coffee-equipment-gear-motors/`, `/applications/vending-dispensing-kiosk-gear-motors/`, `/applications/energy-battery-charging-equipment-actuators/`, `/applications/stage-lighting-display-signage-gear-motors/`.
+
+All 8 have zero observed Google Search Console click/impression rows in the checked window, but **this does not prove they are unindexed**, and non-Google referral/lead traffic is not available from the currently connected tools. Google URL Inspection is blocked by current account permissions. **Do not merge without index inspection and lead/backlink review.**
+
+This branch removes the old Markdown source, adds MkDocs static HTML redirect stubs toward `/applications/`, preserves necessary previous `/Applications/...` aliases, updates 15 model/application contextual hyperlinks, and updates application-count tests. GitHub Pages **does not issue true server-side HTTP 301 responses** for these generated static redirects. For any SEO-significant indexed URL, use a hosting solution that supports real 301 if required rather than assuming MkDocs client-side redirect is equivalent.
+
+Keep the 12 industry headings and ensure all existing PDF, 2D and STEP files, model data, internal links, 26 surviving page URLs and generated redirect paths pass automated checks before release.

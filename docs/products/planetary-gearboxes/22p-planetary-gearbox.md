@@ -86,6 +86,6 @@ Published dimensional references identify a 22 mm body, a 20 mm output-shaft ext
 
 [Back to the 8–42 mm product catalogue](8-42mm-planetary-gear-reducer.md)
 
-**Potential OEM applications** *(suitability requires engineering review)*: [Beverage dispensing](../../applications/food-beverage-coffee-equipment-gear-motors.md) · [Curtains and roller blinds](../../applications/electric-curtain-blind-window-opener-gear-motors.md) · [Pet feeder and litter-box mechanisms](../../applications/smart-pet-feeder-litter-box-planetary-gearheads.md) · [Smart vent drives](../../applications/hvac-smart-vent-damper-gear-motors.md) · [All applications](../../applications/index.md).
+**Potential OEM applications** *(suitability requires engineering review)*: [Beverage dispensing](../../applications/index.md#other-industries) · [Curtains and roller blinds](../../applications/electric-curtain-blind-window-opener-gear-motors.md) · [Pet feeder and litter-box mechanisms](../../applications/smart-pet-feeder-litter-box-planetary-gearheads.md) · [Smart vent drives](../../applications/index.md#smart-home) · [All applications](../../applications/index.md).
 
 **Motor + Gearhead Assembly:** [Motor matching and custom integration](../../custom-engineering/motor-gearbox-integration.md).

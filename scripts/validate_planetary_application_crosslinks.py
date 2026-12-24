@@ -39,7 +39,9 @@ def main():
             assert file in text, (n,file)
         slugs=re.findall(r"\]\(\.\./\.\./applications/([a-z0-9-]+)\.md\)",text)
         slugs=[slug for slug in slugs if slug!="index"]
-        assert 1<=len(slugs)<=4 and len(slugs)==len(set(slugs)),(n,slugs)
+        sector_links=re.findall(r"\]\(\.\./\.\./applications/index\.md#(smart-home|other-industries)\)",text)
+        assert 1 <= len(slugs)+len(sector_links) <= 7, (n,slugs,sector_links)
+        assert len(slugs)==len(set(slugs)),(n,slugs)
         for slug in slugs:
             assert (DOCS/"applications"/f"{slug}.md").is_file(),(n,slug)
             referenced.add(slug)
@@ -52,6 +54,8 @@ def main():
         for slug in slugs:
             target=f"/SigGear-product-docs/applications/{slug}/"
             assert target in targets, (n,target)
+        if sector_links:
+            assert "/SigGear-product-docs/applications/" in targets, (n,"sector directory link missing")
         assert "/SigGear-product-docs/custom-engineering/motor-gearbox-integration/" in targets,n
 
         # Customers should be able to email SigGear from the model page
@@ -75,7 +79,7 @@ def main():
 
     apps={f.stem for f in (DOCS/"applications").glob("*.md") if f.stem not in {"index","planetary-gearbox-application-families"}}
     hub_only = {"powered-wheelchair-hub-motor-drive", "robotic-lawn-mower-wheel-drive"}
-    assert len(apps)==34, f"Unexpected application source count {len(apps)}"
+    assert len(apps)==26, f"Unexpected application source count {len(apps)}"
     assert apps-hub_only==referenced, f"Planetary application coverage differs: missing={sorted((apps-hub_only)-referenced)}, unexpected={sorted(referenced-(apps-hub_only))}"
     assert hub_only <= apps, "Missing hub-drive applications"
     hub_source=(DOCS/"products/hub-gear-motors/index.md").read_text(encoding="utf-8")
@@ -87,7 +91,7 @@ def main():
         assert f"../../applications/{slug}.md" in hub_source, slug
         assert f"/SigGear-product-docs/applications/{slug}/" in hub_targets, slug
         assert "../products/hub-gear-motors/index.md" in (DOCS/f"applications/{slug}.md").read_text(encoding="utf-8"), slug
-    print("PASS 12 gearhead models, 32 existing applications and 2 hub-drive application crosslinks")
+    print("PASS 12 gearhead models, 24 engineering applications and 2 hub-drive application crosslinks")
 
 if __name__=="__main__":
     main()

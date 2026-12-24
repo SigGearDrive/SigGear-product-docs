@@ -25,6 +25,14 @@ plugins:
   - search
   - redirects:
       redirect_maps:
+        'applications/consumer-appliance-home-device-gear-motors.md': 'applications/index.md'
+        'applications/furniture-seating-adjustable-mechanism-gear-motors.md': 'applications/index.md'
+        'applications/hvac-smart-vent-damper-gear-motors.md': 'applications/index.md'
+        'applications/smart-hardware-gear-motors.md': 'applications/index.md'
+        'applications/food-beverage-coffee-equipment-gear-motors.md': 'applications/index.md'
+        'applications/vending-dispensing-kiosk-gear-motors.md': 'applications/index.md'
+        'applications/energy-battery-charging-equipment-actuators.md': 'applications/index.md'
+        'applications/stage-lighting-display-signage-gear-motors.md': 'applications/index.md'
         'CPM100-25.md': 'products/cycloidal-joint-modules/cpm100-25.md'
         'CPM80-25.md': 'products/cycloidal-joint-modules/cpm80-25.md'
         'SG6010C.md': 'products/robot-joint-actuators/sg6010c.md'
@@ -32,11 +40,11 @@ plugins:
         'Applications/6-42mm-planetary-gear-reducer.md': 'products/planetary-gearboxes/8-42mm-planetary-gear-reducer.md'
         'Applications/access-control-smart-lock-security-gear-motor.md': 'applications/access-control-smart-lock-security-gear-motors.md'
         'Applications/agriculture-outdoor-equipment-gear-motor.md': 'applications/agriculture-outdoor-equipment-gear-motors.md'
-        'Applications/consumer-appliance-home-device-gear-motor.md': 'applications/consumer-appliance-home-device-gear-motors.md'
+        'Applications/consumer-appliance-home-device-gear-motor.md': 'applications/index.md'
         'Applications/electric-curtain-blind-window-opener-gear-motor.md': 'applications/electric-curtain-blind-window-opener-gear-motors.md'
-        'Applications/food-beverage-coffee-equipment-gear-motor.md': 'applications/food-beverage-coffee-equipment-gear-motors.md'
-        'Applications/furniture-seating-adjustable-mechanism-gear-motor.md': 'applications/furniture-seating-adjustable-mechanism-gear-motors.md'
-        'Applications/hvac-smart-vent-damper-gear-motor.md': 'applications/hvac-smart-vent-damper-gear-motors.md'
+        'Applications/food-beverage-coffee-equipment-gear-motor.md': 'applications/index.md'
+        'Applications/furniture-seating-adjustable-mechanism-gear-motor.md': 'applications/index.md'
+        'Applications/hvac-smart-vent-damper-gear-motor.md': 'applications/index.md'
         'Applications/laboratory-automation-diagnostic-equipment-gear-motor.md': 'applications/laboratory-automation-diagnostic-equipment-gear-motors.md'
         'Applications/office-automation-business-equipment-gear-motor.md': 'applications/office-automation-business-equipment-gear-motors.md'
         'Applications/optical-imaging-camera-module-gear-motor.md': 'applications/optical-imaging-camera-module-gear-motors.md'
@@ -45,7 +53,7 @@ plugins:
         'Applications/robot-arm-joint-gearbox.md': 'applications/robotic-arm-joint-actuators.md'
         'Applications/agv-amr-wheel-drive-gearbox.md': 'applications/agv-amr-wheel-drive-gearboxes.md'
         'Applications/automotive-vehicle-small-motion-gear-motor.md': 'applications/automotive-vehicle-small-motion-gear-motors.md'
-        'Applications/energy-battery-charging-equipment-actuator.md': 'applications/energy-battery-charging-equipment-actuators.md'
+        'Applications/energy-battery-charging-equipment-actuator.md': 'applications/index.md'
         'Applications/micro-robotics-gear-motor.md': 'applications/micro-robotics-gear-motors.md'
         'Applications/medical-device-micro-gear-motor.md': 'applications/medical-device-micro-gear-motors.md'
         'Applications/packaging-labeling-conveyor-gear-motor.md': 'applications/packaging-labeling-conveyor-gear-motors.md'
@@ -53,9 +61,9 @@ plugins:
         'Applications/robot-gripper-gear-motor.md': 'applications/robot-gripper-gear-motors.md'
         'Applications/semiconductor-electronics-inspection-equipment-gear-motor.md': 'applications/semiconductor-electronics-inspection-equipment-gear-motors.md'
         'Applications/servo-motor-planetary-gearbox.md': 'applications/industrial-automation-servo-planetary-gearboxes.md'
-        'Applications/smart-hardware-gear-motor.md': 'applications/smart-hardware-gear-motors.md'
-        'Applications/stage-lighting-display-signage-gear-motor.md': 'applications/stage-lighting-display-signage-gear-motors.md'
-        'Applications/vending-dispensing-kiosk-gear-motor.md': 'applications/vending-dispensing-kiosk-gear-motors.md'
+        'Applications/smart-hardware-gear-motor.md': 'applications/index.md'
+        'Applications/stage-lighting-display-signage-gear-motor.md': 'applications/index.md'
+        'Applications/vending-dispensing-kiosk-gear-motor.md': 'applications/index.md'
         'Selection-Guides/humanoid-robot-joint-gearbox-selection-guide.md': 'selection-guides/robot-joint-actuator-selection-guide.md'
         'Selection-Guides/robot-joint-torque-calculation-gearbox-selection.md': 'selection-guides/robot-joint-actuator-selection-guide.md'
         'Selection-Guides/robot-joint-gearbox-selection-guide.md': 'selection-guides/robot-joint-actuator-selection-guide.md'
@@ -208,18 +216,10 @@ nav:
           - Smart Toilets & Bidets: applications/smart-toilet-bidet-planetary-gear-motors.md
           - Pet Feeders & Litter Boxes: applications/smart-pet-feeder-litter-box-planetary-gearheads.md
           - Smart Locks & Latches: applications/access-control-smart-lock-security-gear-motors.md
-          - Home Appliances: applications/consumer-appliance-home-device-gear-motors.md
-          - Furniture & Seating: applications/furniture-seating-adjustable-mechanism-gear-motors.md
-          - HVAC Dampers & Vents: applications/hvac-smart-vent-damper-gear-motors.md
-          - Smart Hardware: applications/smart-hardware-gear-motors.md
       - "Smart Agriculture":
           - Agriculture & Outdoor Equipment: applications/agriculture-outdoor-equipment-gear-motors.md
       - "Other Industries":
-          - Coffee & Food Equipment: applications/food-beverage-coffee-equipment-gear-motors.md
-          - Vending & Dispensing: applications/vending-dispensing-kiosk-gear-motors.md
-          - Charging & Battery Equipment: applications/energy-battery-charging-equipment-actuators.md
-          - Lighting & Signage: applications/stage-lighting-display-signage-gear-motors.md
-      - Planetary Application Reference: applications/planetary-gearbox-application-families.md
+          - Planetary Application Reference: applications/planetary-gearbox-application-families.md
   - Datasheets & CAD Downloads:
       - Planetary Gearheads · PDF / 2D / STEP: engineering-resources/planetary-gearboxes/public-cad-release-v1.md
       - DC / BLDC Motor Datasheets: engineering-resources/motors/index.md

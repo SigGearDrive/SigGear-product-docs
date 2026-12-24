@@ -90,6 +90,6 @@ The published drawing shows a 24 mm body and stage-dependent gearhead lengths of
 
 [Back to the 8–42 mm product catalogue](8-42mm-planetary-gear-reducer.md)
 
-**Potential OEM applications** *(suitability requires engineering review)*: [Automotive interior flaps](../../applications/automotive-vehicle-small-motion-gear-motors.md) · [Battery and charging-port covers](../../applications/energy-battery-charging-equipment-actuators.md) · [Stage lighting adjustment](../../applications/stage-lighting-display-signage-gear-motors.md) · [All applications](../../applications/index.md).
+**Potential OEM applications** *(suitability requires engineering review)*: [Automotive interior flaps](../../applications/automotive-vehicle-small-motion-gear-motors.md) · [Battery and charging-port covers](../../applications/index.md#other-industries) · [Stage lighting adjustment](../../applications/index.md#other-industries) · [All applications](../../applications/index.md).
 
 **Motor + Gearhead Assembly:** [Motor matching and custom integration](../../custom-engineering/motor-gearbox-integration.md).

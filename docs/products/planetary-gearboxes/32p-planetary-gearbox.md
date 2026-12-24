@@ -101,6 +101,6 @@ Use the controlled drawing for final tolerances, keyseat definition and producti
 
 [Back to the 8–42 mm product catalogue](8-42mm-planetary-gear-reducer.md)
 
-**Potential OEM applications** *(suitability requires engineering review)*: [Robotic arm wrist mechanisms](../../applications/robotic-arm-joint-actuators.md) · [Humanoid robot auxiliary axes](../../applications/humanoid-robot-joint-actuators.md) · [Quadruped robot joints](../../applications/quadruped-robot-joint-gearboxes.md) · [Vending and kiosk mechanisms](../../applications/vending-dispensing-kiosk-gear-motors.md) · [All applications](../../applications/index.md).
+**Potential OEM applications** *(suitability requires engineering review)*: [Robotic arm wrist mechanisms](../../applications/robotic-arm-joint-actuators.md) · [Humanoid robot auxiliary axes](../../applications/humanoid-robot-joint-actuators.md) · [Quadruped robot joints](../../applications/quadruped-robot-joint-gearboxes.md) · [Vending and kiosk mechanisms](../../applications/index.md#other-industries) · [All applications](../../applications/index.md).
 
 **Motor + Gearhead Assembly:** [Motor matching and custom integration](../../custom-engineering/motor-gearbox-integration.md).
