@@ -255,6 +255,9 @@ jobs:
       - name: Test six joint datasheet and STEP click analytics
         run: node scripts/test_joint_download_clicks.js
 
+      - name: Verify OEM direct-email inquiry intent attribution and privacy
+        run: node scripts/test_oem_inquiry_clicks.js
+
       - name: Validate candidate Design-In Pack JavaScript syntax
         run: node --check docs/assets/javascripts/candidate-design-in-pack.js
 
