@@ -1,6 +1,6 @@
 ---
-title: "Humanoid Robot Joint Actuators: Modules vs Gearheads | SigGear"
-description: "Compare SigGear integrated robot joint actuator modules and Ø20/32/42 mm planetary gearheads for humanoid auxiliary axes. Direct engineering datasheets, CAD and STEP downloads."
+title: "Humanoid Robot Joint Actuators & Gearheads | OEM | SigGear"
+description: "Compare planetary joint modules and auxiliary Gearheads for humanoid robots. Download released PDF, 2D and STEP references; discuss custom OEM integration."
 ---
 
 # Humanoid Robot Joint Actuators & Gearheads
@@ -20,7 +20,7 @@ description: "Compare SigGear integrated robot joint actuator modules and Ø20/3
 
 **Application:** An integrated joint module differs from a standalone Gearhead for auxiliary axes.
 
-**Check:** duty torque, shaft loading, feedback, brake and control.
+**Check:** continuous and peak torque, external loads, duty-cycle temperature, output support, feedback, brake and control.
 
 *Joint Datasheets: Public Reference Rev0.1. 2D files are engineering references, not controlled manufacturing drawings. Confirm suitability and safety.*
 
@@ -37,4 +37,4 @@ description: "Compare SigGear integrated robot joint actuator modules and Ø20/3
 
 </details>
 
-[Joint Datasheets & Available CAD](../engineering-resources/robot-joint-actuators/quick-downloads.md) · [Motor PDFs](../engineering-resources/motors/index.md) · [Gearhead CAD](../engineering-resources/planetary-gearboxes/public-cad-release-v1.md) · [Motor + Gearhead](../custom-engineering/motor-gearbox-integration.md) · [Selector](../selection-guides/planetary-gearhead-quick-selector.md) · [Contact](mailto:luffy@siggear.com?subject=SigGear%20Engineering%20Inquiry)
+[Custom Robot Joint R&D](../custom-engineering/custom-robot-joint-rd-manufacturing.md) · [Joint DFM / OEM Manufacturing](../custom-engineering/robot-joint-dfm-oem-manufacturing.md) · [Joint Datasheets & Available CAD](../engineering-resources/robot-joint-actuators/quick-downloads.md) · [Motor PDFs](../engineering-resources/motors/index.md) · [Gearhead CAD](../engineering-resources/planetary-gearboxes/public-cad-release-v1.md) · [Motor + Gearhead](../custom-engineering/motor-gearbox-integration.md) · [Selector](../selection-guides/planetary-gearhead-quick-selector.md) · [Contact](mailto:luffy@siggear.com?subject=SigGear%20Engineering%20Inquiry)
