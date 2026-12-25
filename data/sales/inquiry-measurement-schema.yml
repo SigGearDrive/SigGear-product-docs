@@ -7,7 +7,7 @@ measurement_principle:
   current_public_contact: direct_email_only_since_2026_11_23
   email_click_measures: mailto_link_click_not_email_delivery
   legacy_form_events: historical_only_for_retired_public_inquiry_form
-  overlapping_events: email_click_and_planetary_inquiry_click_can_describe_same_action_do_not_add
+  overlapping_events: email_click_and_specialized_planetary_or_oem_inquiry_click_describe_same_action_do_not_add
   website_events_do_not_prove: email_sent_or_inquiry_received
   online_form_submit_attempt_measures: intent_to_send_not_provider_or_mailbox_delivery
   provider_redirect_measures: browser_return_not_confirmed_receipt
@@ -47,6 +47,7 @@ website_funnel:
     - pilot_preparation_prepare_email
     - production_release_prepare_email
     - planetary_inquiry_click
+    - oem_engineering_inquiry_click
 
 qualified_inquiry_definition:
   required:
@@ -90,6 +91,11 @@ normalized_website_dimensions:
       - not_sure
       - planetary_general
       - application_review
+      - joint_rd
+      - joint_dfm_oem
+      - custom_planetary_oem
+      - precision_gear_oem
+      - industry_oem
       - general_email
   inquiry_application:
     allowed:

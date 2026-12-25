@@ -68,7 +68,19 @@
         intent.inquiry_model = modelMatch[1].toUpperCase();
       }
 
-      if (/\bgear(?:box|head)[ -]only\b/i.test(lower)) {
+      // Named OEM engineering subjects are fixed public categories, not
+      // raw customer-entered text. They should not inflate planetary leads.
+      if (/robot joint/.test(lower) && /(dfm|manufactur|oem)/.test(lower)) {
+        intent.inquiry_type = "joint_dfm_oem";
+      } else if (/(custom robot joint|robot joint r&d|joint development|robot joint engineering)/.test(lower)) {
+        intent.inquiry_type = "joint_rd";
+      } else if (/custom planetary gear(?:box|head)/.test(lower)) {
+        intent.inquiry_type = "custom_planetary_oem";
+      } else if (/custom precision gear|precision gear inquiry|gear prototyp/.test(lower)) {
+        intent.inquiry_type = "precision_gear_oem";
+      } else if (/siggear custom industry project|custom industry project/.test(lower)) {
+        intent.inquiry_type = "industry_oem";
+      } else if (/\bgear(?:box|head)[ -]only\b/i.test(lower)) {
         intent.inquiry_type = "gearbox_only";
       } else if (/\bmotor\s*(?:\+|and|[-–])\s*gear(?:box|head)\b/i.test(lower)) {
         intent.inquiry_type = "motor_gearbox";
@@ -410,9 +422,15 @@
       // Preserve the existing event for historical continuity.
       sendEvent("email_click", emailParams);
 
-      // Add a dedicated conversion event when the mailto link represents a
-      // structured planetary inquiry rather than a generic contact email.
-      if (intent.inquiry_type !== "general_email") {
+      // An email click is intent, never proof a message was sent.
+      // Split OEM engineering intent from the historic planetary category
+      // without double-counting the same click as two specialized events.
+      if ([
+        "joint_rd", "joint_dfm_oem", "custom_planetary_oem",
+        "precision_gear_oem", "industry_oem"
+      ].indexOf(intent.inquiry_type) !== -1) {
+        sendEvent("oem_engineering_inquiry_click", emailParams);
+      } else if (intent.inquiry_type !== "general_email") {
         sendEvent("planetary_inquiry_click", emailParams);
       }
       return;
