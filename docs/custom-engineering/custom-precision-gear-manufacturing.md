@@ -1,6 +1,6 @@
 ---
-title: "Custom Precision Gear Manufacturing | SigGear"
-description: "Custom precision gears and transmission components from customer drawings, STEP models or samples. Review gear processing, inspection and prototype-to-volume manufacturing with SigGear."
+title: "Custom Precision Gear Manufacturing & Prototyping | SigGear"
+description: "Custom gear prototypes and OEM gear manufacturing from drawings or STEP. Review gear processing, material, heat treatment, inspection and volumes with SigGear."
 ---
 
 # Custom Precision Gear Manufacturing
@@ -34,8 +34,8 @@ Source: [Published manufacturing equipment](../company/manufacturing-equipment-i
 | Input | Useful details, if known |
 | --- | --- |
 | Geometry | Drawing, STEP, sample, module, tooth count and tooth geometry |
-| Requirements | Material, heat treatment, tolerance, operating load and speed |
-| Quantity | Prototype quantity and expected production volume |
+| Requirements | Material, heat treatment, gear accuracy grade, critical tolerances, inspection criteria and operating load |
+| Quantity | Prototype quantity, expected monthly or annual volume and target schedule |
 
 Incomplete inputs are acceptable for an initial engineering discussion. Arrange [confidentiality / NDA](confidential-engineering.md) before sharing protected files.
 

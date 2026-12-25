@@ -1,6 +1,6 @@
 ---
-title: "Custom Robot Joint R&D, Prototype Development & OEM Manufacturing | SigGear"
-description: "From robot joint mechanism concept to prototype testing and OEM production. Review joint transmission design, interfaces, motor integration, thermal duty and manufacturing with SigGear."
+title: "Custom Robot Joint Actuator Development | R&D to OEM | SigGear"
+description: "Custom planetary or cycloidal robot joint actuators from concept to OEM production. Review motor integration, torque duty, prototypes and manufacturing with SigGear."
 ---
 
 # Custom Robot Joint R&D: From Concept to Validated Hardware

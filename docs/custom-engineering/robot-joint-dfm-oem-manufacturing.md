@@ -1,6 +1,6 @@
 ---
-title: "Robot Joint Design for Manufacturing & OEM Production | SigGear"
-description: "Turn a custom robot joint prototype into a manufacturing-ready configuration: precision processing, assembly interfaces, critical inspection, pilot builds and controlled production."
+title: "Robot Joint DFM, Assembly & OEM Manufacturing | SigGear"
+description: "Robot joint manufacturing reviews for gear processing, precision fits, assembly, inspection, pilot builds and repeat OEM production with SigGear."
 ---
 
 # Robot Joint Design for Manufacturing & OEM Production
@@ -9,6 +9,8 @@ description: "Turn a custom robot joint prototype into a manufacturing-ready con
 
 [**Discuss Joint DFM & OEM Manufacturing**](mailto:luffy@siggear.com?subject=Robot%20Joint%20DFM%20and%20OEM%20Review){ .md-button .md-button--primary }
 [**View Original Factory & Inspection Photos**](../company/manufacturing-and-quality-evidence.md){ .md-button }
+
+**For an OEM review:** send an assembly STEP or drawing, critical interfaces, material and inspection requirements, sample quantity and estimated production volume. Preliminary figures are fine.
 
 ## What Must Be Reviewed Before Pilot Production?
 

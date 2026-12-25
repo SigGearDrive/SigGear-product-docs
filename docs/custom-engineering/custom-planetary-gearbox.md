@@ -1,6 +1,6 @@
 ---
-title: "Custom Planetary Gearhead Engineering | SigGear"
-description: Custom planetary gearhead engineering for special ratios, shafts, flanges, housings, compact envelopes and operating requirements. SigGear evaluates feasibility, prototypes and OEM manufacturing.
+title: "Custom Planetary Gearbox & Gearhead Manufacturing | SigGear"
+description: "Custom planetary gearboxes and precision gearheads for OEM projects: special ratios, shafts, motor interfaces, compact housings, prototypes and production."
 ---
 
 # Custom Planetary Gearbox Engineering — Special Requirements
@@ -14,6 +14,7 @@ Share what must change or remain fixed, including any known:
 - motor model, loaded operating speed, shaft dimensions and mounting pattern
 - target output speed, continuous and peak torque, available installation space
 - backlash, duty cycle, noise, lifetime or environmental requirements
+- approximate sample quantity and monthly or annual production forecast, when available
 
 The final reduction ratio is not required before contacting us. Estimate a preliminary ratio from loaded motor speed divided by target output speed, then check available stage ratios, rated torque and mechanical compatibility.
 
