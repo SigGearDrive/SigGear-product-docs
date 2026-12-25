@@ -119,7 +119,7 @@ A published backlash value does not mean zero backlash or guarantee system posit
 The **Original Full Assembly STEP** in the table is a public preliminary CAD reference; a separate simplified **4-stage STEP** is also available from the release center. A 4-stage simplified reference is not interchangeable with a 1-, 2- or 3-stage production configuration. Confirm the final ratio/stage, motor interface and controlled drawing.
 
 [**Full / Simplified STEP Files**](../engineering-resources/planetary-gearboxes/public-cad-release-v1.md){ .md-button .md-button--primary }
-[**26 Featured Industry Applications**](../applications/index.md){ .md-button }
+[**All 32 Application Guides**](../applications/index.md){ .md-button }
 
 ## What to Send for a First Review
 

@@ -1,6 +1,6 @@
 ---
-title: "Planetary Gearhead Applications | 8–42 mm OEM CAD Guide | SigGear"
-description: "Application-to-Gearhead sizing examples for OEM mechanisms. Review 8–42 mm references, PDF, 2D and STEP, and discuss custom interfaces and duty with SigGear."
+title: "Miniature Planetary Gearhead Applications | Device-to-Size Guide | SigGear"
+description: "SigGear OEM mechanism-to-size screening examples with direct 8P–42P planetary gearbox Datasheet PDF, 2D drawing and full STEP downloads. Check the stage and motor interface before design-in."
 ---
 
 # Application-to-Gearhead Size Guide
@@ -30,5 +30,5 @@ description: "Application-to-Gearhead sizing examples for OEM mechanisms. Review
 - **Custom shaft / housing:** share a STEP, 2D drawing or physical sample.
 - **Prototype to production:** include planned sample quantity and forecast volume.
 
-[**Discuss Your Custom OEM Gearhead Application**](mailto:luffy@siggear.com?subject=OEM%20Gearhead%20Application%20Engineering%20Review){ .md-button .md-button--primary }
-[**Browse 26 Featured Industry Applications**](index.md){ .md-button }
+[**Request Engineering Review**](../request-cad-sample-quote.md){ .md-button .md-button--primary }
+[**Browse All 32 Application Guides**](index.md){ .md-button }
